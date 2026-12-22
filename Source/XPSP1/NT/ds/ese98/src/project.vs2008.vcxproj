@@ -1,0 +1,264 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectName>ds_ese98_src_project</ProjectName>
+    <ProjectGuid>{815E6B17-CF91-421D-709C-E5F5019551CB}</ProjectGuid>
+    <SccProjectName />
+    <SccLocalPath />
+    <SccProvider />
+    <Keyword>MakeFileProj</Keyword>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Makefile</ConfigurationType>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Makefile</ConfigurationType>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.30319.1</_ProjectFileVersion>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">.\\Debug\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">.\\Debug\</IntDir>
+    <NMakeBuildCommandLine Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">build -Z -F -I -f project.mk</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">build -Z -F -I -c -f project.mk</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">build -Z -F -I -u -f project.mk</NMakeCleanCommandLine>
+    <NMakeOutput Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">ds\ese98\src\\project.bin</NMakeOutput>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">.\\Release\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">.\\Release\</IntDir>
+    <NMakeBuildCommandLine Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">build -Z -F -I -f project.mk</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">build -Z -F -I -c -f project.mk</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">build -Z -F -I -u -f project.mk</NMakeCleanCommandLine>
+    <NMakeOutput Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">ds\ese98\src\\project.bin</NMakeOutput>
+  </PropertyGroup>
+  <ItemDefinitionGroup>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="_esefile\checksum.cxx" />
+    <ClCompile Include="_esefile\status.cxx" />
+    <ClCompile Include="dht\dht.cxx" />
+    <ClCompile Include="ese\_cat.cxx" />
+    <ClCompile Include="ese\_log\log.cxx" />
+    <ClCompile Include="ese\_log\logread.cxx" />
+    <ClCompile Include="ese\_log\logredo.cxx" />
+    <ClCompile Include="ese\_log\logutil.cxx" />
+    <ClCompile Include="ese\_osu\configu.cxx" />
+    <ClCompile Include="ese\_osu\eventu.cxx" />
+    <ClCompile Include="ese\_osu\fileu.cxx" />
+    <ClCompile Include="ese\_osu\normu.cxx" />
+    <ClCompile Include="ese\_osu\osu.cxx" />
+    <ClCompile Include="ese\_osu\osustd.cxx" />
+    <ClCompile Include="ese\_osu\syncu.cxx" />
+    <ClCompile Include="ese\_osu\timeu.cxx" />
+    <ClCompile Include="ese\_oswinnt\config.cxx" />
+    <ClCompile Include="ese\_oswinnt\cprintf.cxx" />
+    <ClCompile Include="ese\_oswinnt\dllentry.cxx" />
+    <ClCompile Include="ese\_oswinnt\edbg.cxx" />
+    <ClCompile Include="ese\_oswinnt\error.cxx" />
+    <ClCompile Include="ese\_oswinnt\event.cxx" />
+    <ClCompile Include="ese\_oswinnt\library.cxx" />
+    <ClCompile Include="ese\_oswinnt\memory.cxx" />
+    <ClCompile Include="ese\_oswinnt\mpheap.cxx" />
+    <ClCompile Include="ese\_oswinnt\norm.cxx" />
+    <ClCompile Include="ese\_oswinnt\os.cxx" />
+    <ClCompile Include="ese\_oswinnt\osfile.cxx" />
+    <ClCompile Include="ese\_oswinnt\osfs.cxx" />
+    <ClCompile Include="ese\_oswinnt\osslv.cxx" />
+    <ClCompile Include="ese\_oswinnt\osstd.cxx" />
+    <ClCompile Include="ese\_oswinnt\perfmon.cxx" />
+    <ClCompile Include="ese\_oswinnt\string.cxx" />
+    <ClCompile Include="ese\_oswinnt\sysinfo.cxx" />
+    <ClCompile Include="ese\_oswinnt\task.cxx" />
+    <ClCompile Include="ese\_oswinnt\thread.cxx" />
+    <ClCompile Include="ese\_oswinnt\time.cxx" />
+    <ClCompile Include="ese\_oswinnt\trace.cxx" />
+    <ClCompile Include="ese\_oswinnt\uuid.cxx" />
+    <ClCompile Include="ese\_sfs\sfsfilename.cxx" />
+    <ClCompile Include="ese\bf.cxx" />
+    <ClCompile Include="ese\bt.cxx" />
+    <ClCompile Include="ese\callback.cxx" />
+    <ClCompile Include="ese\cat.cxx" />
+    <ClCompile Include="ese\comp.cxx" />
+    <ClCompile Include="ese\cpage.cxx" />
+    <ClCompile Include="ese\cres.cxx" />
+    <ClCompile Include="ese\db.cxx" />
+    <ClCompile Include="ese\dbtask.cxx" />
+    <ClCompile Include="ese\dbutil.cxx" />
+    <ClCompile Include="ese\dir.cxx" />
+    <ClCompile Include="ese\dump.cxx" />
+    <ClCompile Include="ese\esedump.cxx" />
+    <ClCompile Include="ese\fcb.cxx" />
+    <ClCompile Include="ese\fcreate.cxx" />
+    <ClCompile Include="ese\fileopen.cxx" />
+    <ClCompile Include="ese\fldenum.cxx" />
+    <ClCompile Include="ese\fldext.cxx" />
+    <ClCompile Include="ese\fldmod.cxx" />
+    <ClCompile Include="ese\fldnorm.cxx" />
+    <ClCompile Include="ese\fucb.cxx" />
+    <ClCompile Include="ese\info.cxx" />
+    <ClCompile Include="ese\io.cxx" />
+    <ClCompile Include="ese\jetapi.cxx" />
+    <ClCompile Include="ese\logapi.cxx" />
+    <ClCompile Include="ese\logdiff.cxx" />
+    <ClCompile Include="ese\lv.cxx" />
+    <ClCompile Include="ese\mem.cxx" />
+    <ClCompile Include="ese\node.cxx" />
+    <ClCompile Include="ese\old.cxx" />
+    <ClCompile Include="ese\oldslv.cxx" />
+    <ClCompile Include="ese\pib.cxx" />
+    <ClCompile Include="ese\rec.cxx" />
+    <ClCompile Include="ese\recupd.cxx" />
+    <ClCompile Include="ese\repair.cxx" />
+    <ClCompile Include="ese\scrub.cxx" />
+    <ClCompile Include="ese\slv.cxx" />
+    <ClCompile Include="ese\slvsp.cxx" />
+    <ClCompile Include="ese\sort.cxx" />
+    <ClCompile Include="ese\sortapi.cxx" />
+    <ClCompile Include="ese\space.cxx" />
+    <ClCompile Include="ese\stats.cxx" />
+    <ClCompile Include="ese\std.cxx" />
+    <ClCompile Include="ese\sysinit.cxx" />
+    <ClCompile Include="ese\tagfld.cxx" />
+    <ClCompile Include="ese\taskmgr.cxx" />
+    <ClCompile Include="ese\tm.cxx" />
+    <ClCompile Include="ese\ttmap.cxx" />
+    <ClCompile Include="ese\upgrade.cxx" />
+    <ClCompile Include="ese\util.cxx" />
+    <ClCompile Include="ese\ver.cxx" />
+    <ClCompile Include="eseperf\eseperf.cxx" />
+    <ClCompile Include="eseperf\perfutil.cxx" />
+    <ClCompile Include="eseutil\eseutil.cxx" />
+    <ClCompile Include="sync\sync.cxx" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="_esefile\esefile.hxx" />
+    <ClInclude Include="ese\_oswinnt\_osfile.hxx" />
+    <ClInclude Include="ese\_oswinnt\_osfs.hxx" />
+    <ClInclude Include="ese\_oswinnt\_osslv.hxx" />
+    <ClInclude Include="ese\_oswinnt\_tls.hxx" />
+    <ClInclude Include="ese\_oswinnt\mpheap.hxx" />
+    <ClInclude Include="ese\_oswinnt\osstd.hxx" />
+    <ClInclude Include="ese\server\std.hxx" />
+    <ClInclude Include="eseutil\_edbutil.hxx" />
+    <ClInclude Include="inc\_bf.hxx" />
+    <ClInclude Include="inc\_bt.hxx" />
+    <ClInclude Include="inc\_comp.hxx" />
+    <ClInclude Include="inc\_dump.hxx" />
+    <ClInclude Include="inc\_jet.hxx" />
+    <ClInclude Include="inc\_os\config.hxx" />
+    <ClInclude Include="inc\_os\cprintf.hxx" />
+    <ClInclude Include="inc\_os\edbg.hxx" />
+    <ClInclude Include="inc\_os\error.hxx" />
+    <ClInclude Include="inc\_os\event.hxx" />
+    <ClInclude Include="inc\_os\library.hxx" />
+    <ClInclude Include="inc\_os\memory.hxx" />
+    <ClInclude Include="inc\_os\norm.hxx" />
+    <ClInclude Include="inc\_os\os.hxx" />
+    <ClInclude Include="inc\_os\osfileapi.hxx" />
+    <ClInclude Include="inc\_os\osfs.hxx" />
+    <ClInclude Include="inc\_os\osfsapi.hxx" />
+    <ClInclude Include="inc\_os\osslv.hxx" />
+    <ClInclude Include="inc\_os\perfmon.hxx" />
+    <ClInclude Include="inc\_os\string.hxx" />
+    <ClInclude Include="inc\_os\sysinfo.hxx" />
+    <ClInclude Include="inc\_os\task.hxx" />
+    <ClInclude Include="inc\_os\thread.hxx" />
+    <ClInclude Include="inc\_os\time.hxx" />
+    <ClInclude Include="inc\_os\trace.hxx" />
+    <ClInclude Include="inc\_os\types.hxx" />
+    <ClInclude Include="inc\_os\uuid.hxx" />
+    <ClInclude Include="inc\_osu\configu.hxx" />
+    <ClInclude Include="inc\_osu\eventu.hxx" />
+    <ClInclude Include="inc\_osu\fileu.hxx" />
+    <ClInclude Include="inc\_osu\normu.hxx" />
+    <ClInclude Include="inc\_osu\osu.hxx" />
+    <ClInclude Include="inc\_osu\osustd.hxx" />
+    <ClInclude Include="inc\_osu\syncu.hxx" />
+    <ClInclude Include="inc\_osu\timeu.hxx" />
+    <ClInclude Include="inc\_osu\typesu.hxx" />
+    <ClInclude Include="inc\_space.hxx" />
+    <ClInclude Include="inc\_ver.hxx" />
+    <ClInclude Include="inc\bf.hxx" />
+    <ClInclude Include="inc\bt.hxx" />
+    <ClInclude Include="inc\btsplit.hxx" />
+    <ClInclude Include="inc\callback.hxx" />
+    <ClInclude Include="inc\cat.hxx" />
+    <ClInclude Include="inc\ccsr.hxx" />
+    <ClInclude Include="inc\cpage.hxx" />
+    <ClInclude Include="inc\cres.hxx" />
+    <ClInclude Include="inc\daeconst.hxx" />
+    <ClInclude Include="inc\daedef.hxx" />
+    <ClInclude Include="inc\dbapi.hxx" />
+    <ClInclude Include="inc\dbtask.hxx" />
+    <ClInclude Include="inc\dbutil.hxx" />
+    <ClInclude Include="inc\dir.hxx" />
+    <ClInclude Include="inc\fcb.hxx" />
+    <ClInclude Include="inc\file.hxx" />
+    <ClInclude Include="inc\fmp.hxx" />
+    <ClInclude Include="inc\fucb.hxx" />
+    <ClInclude Include="inc\hook.hxx" />
+    <ClInclude Include="inc\idb.hxx" />
+    <ClInclude Include="inc\io.hxx" />
+    <ClInclude Include="inc\isamapi.hxx" />
+    <ClInclude Include="inc\log.hxx" />
+    <ClInclude Include="inc\logapi.hxx" />
+    <ClInclude Include="inc\node.hxx" />
+    <ClInclude Include="inc\old.hxx" />
+    <ClInclude Include="inc\perfctrs.hxx" />
+    <ClInclude Include="inc\perfutil.hxx" />
+    <ClInclude Include="inc\pib.hxx" />
+    <ClInclude Include="inc\rec.hxx" />
+    <ClInclude Include="inc\regenv.hxx" />
+    <ClInclude Include="inc\repair.hxx" />
+    <ClInclude Include="inc\scb.hxx" />
+    <ClInclude Include="inc\scrub.hxx" />
+    <ClInclude Include="inc\slv.hxx" />
+    <ClInclude Include="inc\sortapi.hxx" />
+    <ClInclude Include="inc\space.hxx" />
+    <ClInclude Include="inc\stats.hxx" />
+    <ClInclude Include="inc\std.hxx" />
+    <ClInclude Include="inc\sysinit.hxx" />
+    <ClInclude Include="inc\tagfld.hxx" />
+    <ClInclude Include="inc\taskmgr.hxx" />
+    <ClInclude Include="inc\tdb.hxx" />
+    <ClInclude Include="inc\tls.hxx" />
+    <ClInclude Include="inc\ttmap.hxx" />
+    <ClInclude Include="inc\upgrade.hxx" />
+    <ClInclude Include="inc\ver.hxx" />
+    <ClInclude Include="inc\view.hxx" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="ese\server\esent.def" />
+    <None Include="eseperf\esentprf.def" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="ese\server\res.rc" />
+    <ResourceCompile Include="eseperf\res.rc" />
+    <ResourceCompile Include="eseutil\eseutil.rc" />
+    <ResourceCompile Include="eseutil\res.rc" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

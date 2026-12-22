@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="Windows-1252"?>
+<VisualStudioProject
+  ProjectType="Visual C++"
+  Version="7.00"
+  Name="multimedia_media_avi_bin.16_project"
+  ProjectGUID="{AA6606E9-2FB3-9175-AB8A-011B8B6D6876}"
+  SccProjectName=""
+  SccLocalPath=""
+  SccProvider=""
+  Keyword="MakeFileProj"
+>
+  <Platforms>
+    <Platform Name="Win32" />
+  </Platforms>
+  <Configurations>
+    <Configuration
+      Name="Debug|Win32"
+      OutputDirectory=".\\Debug"
+      IntermediateDirectory=".\\Debug"
+      ConfigurationType="0"
+      UseOfMFC="0"
+      ATLMinimizesCRunTimeLibraryUsage="FALSE">
+      <Tool
+        Name="VCNMakeTool"
+        BuildCommandLine="build -Z -F -I -f project.mk"
+        ReBuildCommandLine="build -Z -F -I -c -f project.mk"
+        CleanCommandLine="build -Z -F -I -u -f project.mk"
+        Output="multimedia\media\avi\bin.16\\project.bin"
+      />
+    </Configuration>
+    <Configuration
+      Name="Release|Win32"
+      OutputDirectory=".\\Release"
+      IntermediateDirectory=".\\Release"
+      ConfigurationType="0"
+      UseOfMFC="0"
+      ATLMinimizesCRunTimeLibraryUsage="FALSE">
+      <Tool
+        Name="VCNMakeTool"
+        BuildCommandLine="build -Z -F -I -f project.mk"
+        ReBuildCommandLine="build -Z -F -I -c -f project.mk"
+        CleanCommandLine="build -Z -F -I -u -f project.mk"
+        Output="multimedia\media\avi\bin.16\\project.bin"
+      />
+    </Configuration>
+  </Configurations>
+  <Files>
+    <Filter Name="Source" Filter="">
+      <File RelativePath="cl.def" />
+    </Filter>
+  </Files>
+</VisualStudioProject>
+

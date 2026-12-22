@@ -1,0 +1,1627 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source">
+      <UniqueIdentifier>{eab3d31b-780b-49b2-b509-ff68b88be00d}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="halacpi\amd64\8259.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="intfilter\src\config\addfiltr.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="processor\amdk6\amdk6.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="processor\amdk7\amdk7.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="halia64\ia64\check.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\chiphacks.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="processor\tools\cpuevent\cpuevent.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="processor\tools\cpuperf\cpuperf.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="processor\crusoe\crusoe.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="processor\lib\dbgsys.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="halia64\ia64\dsdtaml.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="x86new\emulate.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="processor\lib\eventlog.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="processor\amdk7\fidvid.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="intfilter\src\filter\filter.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="processor\tools\finde980\finde980.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="halia64\ia64\fwglobal.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="halacpi\amd64\halcmn.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\hali.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="halx86\i386\halnls.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="halia64\ia64\halnls.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="halmps\i386\halnls.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="halacpi\halnls.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="halsp\i386\halnls.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="halia64\ia64\halp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="halssc\ia64\halp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="halmps\i386\halp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="halacpi\halp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="halx86\i386\halp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="halsp\i386\halp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="halia64\ia64\i64fw.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="halia64\ia64\ia64prof.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="mcasample\imca\sys\imca.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="halacpi\amd64\io_cmos.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="halia64\ia64\iosapic.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="halsp\i386\ixisa.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="halacpi\ixisa.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="halmps\i386\ixisa.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="halia64\ia64\ixisa.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="halx86\i386\ixisa.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="halmps\i386\ixmca.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="halx86\i386\ixpciir.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="halia64\ia64\ixsleep.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="halacpi\ixsleep.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="halx86\i386\ixsleep.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="halmps\i386\ixsleep.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="processor\amdk7\legacy.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="processor\viac3\legacy.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="pciirqmp\i386\local.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="halia64\ia64\merced.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="halacpi\mmtimer.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="intfilter\src\config\multisz.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="halia64\ia64\oemmca.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="halia64\ia64\osmca.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="processor\p3\p3.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="halx86\i386\pcip.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="halia64\ia64\pcip.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="halacpi\pcip.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="halmps\i386\pcip.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="halsp\i386\pcip.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="processor\lib\power.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="processor\lib\processor.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="intfilter\src\config\resource.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="halia64\ia64\setupnvr.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="halsp\i386\spacer.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="processor\viac3\viac3.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="processor\lib\wmi.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="x86new\x86new.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="x86new\xm86.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="halia64\ia64\xxacpi.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="halacpi\xxacpi.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="halacpi\xxtimer.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="acpidtct.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halia64\acpidtct.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halacpi\acpidtct.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halacpi\acpisetd.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="intfilter\src\config\addfiltr.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="x86new\addops.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="processor\amdk6\amdk6.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="processor\amdk6\amdk6msr.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="processor\amdk7\amdk7.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="x86new\asciiops.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halacpi\amd64\asmstub.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="processor\p3\bios.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="processor\amdk6\bios.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="x86new\bitops.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="bushnd.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halia64\bushnd.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halmps\bushnd.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="chiphacks.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halacpi\chiphacks.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halmps\chiphacks.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halacpi\cmosopregion.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="pciirqmp\i386\compaq3.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="x86new\condops.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="pciirqmp\i386\cpq1000.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="pciirqmp\i386\cpqosb.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="processor\tools\cpuevent\cpuevent.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="processor\tools\cpuperf\cpuperf.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="processor\crusoe\crusoe.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="processor\lib\ia64\cstate.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="processor\lib\axp64\cstate.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="processor\lib\amd64\cstate.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="processor\lib\i386\cstatec.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="x86new\ctrlops.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="pciirqmp\i386\cx5520.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="x86new\data.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="processor\lib\dbgsys.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="x86new\debug.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="x86new\divops.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halmps\drivesup.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halacpi\drivesup.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="drivesup.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halacpi\dynsysres.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="pciirqmp\i386\eagle.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="x86new\emulate.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="processor\lib\eventlog.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halacpi\amd64\fakeacpi.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="intfilter\src\filter\filter.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="processor\tools\finde980\finde980.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halia64\ia64\gbacpi.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="processor\generic\generic.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halia64\ia64\haldebug.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halsym\halsym.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halia64\ia64\i64bios.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halia64\ia64\i64bus.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halia64\ia64\i64cache.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halia64\ia64\i64clock.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halia64\ia64\i64dat.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halia64\ia64\i64dma.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halia64\ia64\i64efi.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halia64\ia64\i64fw.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halia64\ia64\i64generic.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halia64\ia64\i64ioacc.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halia64\ia64\i64kd.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halia64\ia64\i64krnl.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halia64\ia64\i64lock.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halia64\ia64\i64pcibus.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halia64\ia64\i64perfc.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halia64\ia64\i64prfle.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halia64\ia64\i64sapic.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halia64\ia64\i64sxint.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halia64\ia64\i64sysbus.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mcasample\imca\sys\imca.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="x86new\inoutops.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halacpi\amd64\interrupt.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="intfilter\src\config\intfiltr.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halacpi\amd64\irqlstub.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halmps\i386\ixaddr.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halacpi\amd64\ixbeep.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halx86\i386\ixbusdat.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halmps\i386\ixbusdat.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halsp\i386\ixbusdat.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halacpi\amd64\ixclock.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halacpi\amd64\ixcmos.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halmps\i386\ixdat.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halx86\i386\ixdat.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halsp\i386\ixdat.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halacpi\ixdat.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halsp\i386\ixenvirv.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halmps\i386\ixenvirv.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halx86\i386\ixenvirv.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halacpi\ixenvirv.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halmps\i386\ixfirm.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halx86\i386\ixfirm.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halsp\i386\ixfirm.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halacpi\ixfirm.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halacpi\ixhalt.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halia64\ia64\ixhalt.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halx86\i386\ixhibrnt.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halmps\i386\ixhwsup.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halsp\i386\ixhwsup.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halacpi\ixhwsup.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halia64\ia64\ixhwsup.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halx86\i386\ixhwsup.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halsp\i386\ixinfo.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halmps\i386\ixinfo.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halssc\ia64\ixinfo.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halacpi\ixinfo.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halia64\ia64\ixinfo.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halx86\i386\ixinfo.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halacpi\amd64\ixipi.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halx86\i386\ixirqarb.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halsp\i386\ixisabus.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halia64\ia64\ixisabus.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halx86\i386\ixisabus.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halacpi\ixisabus.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halmps\i386\ixisabus.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halia64\ia64\ixisasup.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halx86\i386\ixisasup.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halmps\i386\ixisasup.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halsp\i386\ixisasup.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halacpi\ixisasup.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halacpi\ixmca.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halsp\i386\ixmca.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halx86\i386\ixmca.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halmps\i386\ixmca.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halia64\ia64\ixmca.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halmps\i386\ixmcabus.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halmps\i386\ixmcasup.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halsp\i386\ixnmi.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halacpi\ixnmi.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halmps\i386\ixnmi.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halx86\i386\ixnmi.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halmps\i386\ixpcibrd.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halx86\i386\ixpcibrd.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halsp\i386\ixpcibrd.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halx86\i386\ixpcibus.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halsp\i386\ixpcibus.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halacpi\ixpcibus.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halmps\i386\ixpcibus.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halmps\i386\ixpciint.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halacpi\ixpciint.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halx86\i386\ixpciint.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halsp\i386\ixpciint.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halx86\i386\ixpciir.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halx86\i386\ixpcisup.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halsp\i386\ixpcisup.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halmps\i386\ixpcisup.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halsp\i386\ixphwsup.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halacpi\ixphwsup.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halmps\i386\ixphwsup.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halia64\ia64\ixphwsup.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halx86\i386\ixphwsup.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halacpi\ixpnpdrv.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halx86\i386\ixpnpdrv.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halia64\ia64\ixpnpdrv.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halmps\i386\ixpnpdrv.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halsp\i386\ixpnpdrv.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halacpi\ixproc.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halx86\i386\ixproc.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halacpi\amd64\ixprofil.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halx86\i386\ixqspin.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halsp\i386\ixqspin.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halx86\i386\ixreboot.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halsp\i386\ixreboot.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halmps\i386\ixreboot.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halacpi\ixreboot.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halia64\ia64\ixreboot.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halia64\ia64\ixslpsup.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halacpi\ixslpsup.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halmps\i386\ixslpsup.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halx86\i386\ixslpsup.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halacpi\amd64\ixsstate.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halacpi\amd64\ixswint.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halsp\i386\ixsysbus.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halacpi\ixsysbus.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halx86\i386\ixsysbus.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halacpi\ixthrotl.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halia64\ia64\ixthrotl.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halacpi\ixthunk.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halsp\i386\ixthunk.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halmps\i386\ixthunk.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halx86\i386\ixthunk.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halsp\i386\ixusage.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halx86\i386\ixusage.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halia64\ia64\ixusage.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halacpi\ixusage.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halmps\i386\ixusage.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="x86new\jmpops.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="processor\viac3\legacy.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="processor\amdk7\legacy.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="x86new\logops.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="processor\crusoe\longrun.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="pciirqmp\i386\m1523.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="pciirqmp\i386\m1533.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="x86new\main.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mcasample\imca\exe\mcalog.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halacpi\amd64\mcirql.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halacpi\amd64\mcsysint.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halia64\ia64\merced.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="pciirqmp\i386\mercury.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="processor\lib\method.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="pciirqmp\i386\misc.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="x86new\miscops.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halacpi\mmtimer.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="x86new\moveops.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halmps\i386\mpaddr.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halmps\i386\mpclockc.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halacpi\mpclockc.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halmps\i386\mpdat.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halacpi\mpdat.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halacpi\mpdebug.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halmps\i386\mpdebug.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halmps\i386\mpdetect.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halmps\i386\mphal.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halacpi\mphal.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halmps\i386\mphibrnt.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halmps\i386\mpinfo.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halacpi\mpinfo.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halacpi\amd64\mpipi.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halacpi\amd64\mpirql.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halmps\i386\mppciint.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halsp\i386\mpprocst.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halmps\i386\mpprocst.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halacpi\mpprocst.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halacpi\amd64\mpprofil.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halacpi\amd64\mpspin.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halacpi\mpsproc.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halmps\i386\mpsproc.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halacpi\amd64\mpsproca.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halacpi\amd64\mpswint.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halacpi\mpsys.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halmps\i386\mpsys.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halacpi\mpsysbus.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halmps\i386\mpsysbus.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halacpi\amd64\mpsysint.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halmps\i386\mpsyssup.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halacpi\mpsyssup.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="x86new\mulops.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="intfilter\src\config\multisz.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halx86\i386\ncrdetct.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="pciirqmp\i386\nec.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="pciirqmp\i386\ns87560.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halia64\ia64\oemmca.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="x86new\operand.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="pciirqmp\i386\optifire.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="pciirqmp\i386\optivip.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halia64\ia64\osinit.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halia64\ia64\osmca.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="processor\p3\p3.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="x86new\pcibios.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="pciirqmp\i386\pciirqmp.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halmps\i386\pcmpdtct.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halacpi\amd64\picinit.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halacpi\pmapic.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halia64\ia64\pmbus.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halacpi\pmbus.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halacpi\pmdata.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halia64\ia64\pmdata.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halia64\ia64\pmisabus.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halacpi\pmisabus.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halx86\i386\pmpcisup.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halsp\i386\pmpcisup.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halacpi\pmpcisup.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halia64\ia64\pmpcisup.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halmps\i386\pmpcisup.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halacpi\pmpic.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halacpi\amd64\pmrtc.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halia64\ia64\pmsapic.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halacpi\pmsleep.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halia64\ia64\pmsleep.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halacpi\amd64\pmstall.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halacpi\amd64\pmtimer.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halacpi\pmtimerc.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="intfilter\src\filter\pnp.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="intfilter\src\filter\power.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="processor\lib\power.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="processor\lib\processor.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="processor\procsym\procsym.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halmps\rangesup.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halacpi\rangesup.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halia64\rangesup.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rangesup.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="x86new\regmode.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="x86new\setops.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halia64\ia64\setupnvr.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="processor\lib\shared.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="x86new\shiftops.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halssc\ia64\simbus.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halssc\ia64\simdma.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halssc\ia64\simfw.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halssc\ia64\simio.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halssc\ia64\simkd.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halssc\ia64\simkrnl.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halssc\ia64\simperfc.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halssc\ia64\simswint.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halssc\ia64\simsxint.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halssc\ia64\simtimer.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="pciirqmp\i386\sis5503.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halsp\i386\spacer.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halsp\i386\spsproc.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halsp\i386\spsysbus.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halacpi\sratnuma.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halia64\ia64\sratnuma.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="x86new\stackops.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="x86new\stringop.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="processor\p3\tables.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="processor\lib\i386\throttle.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="pciirqmp\i386\toshiba.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="pciirqmp\i386\triton.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="intfilter\src\filter\util.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="processor\lib\i386\util.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="x86new\utility.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="pciirqmp\i386\vesuvius.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="processor\viac3\viac3.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="pciirqmp\i386\vlsi.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="pciirqmp\i386\vt586.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="processor\lib\wmi.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="x86new\x86bios.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halacpi\amd64\x86bios.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halssc\ia64\x86bios.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halacpi\xxacpi.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halia64\ia64\xxacpi.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halsp\i386\xxbiosc.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halia64\ia64\xxbiosc.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halmps\i386\xxbiosc.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halacpi\xxbiosc.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halx86\i386\xxbiosc.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halmps\i386\xxdisp.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halacpi\xxdisp.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halia64\ia64\xxdisp.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halsp\i386\xxdisp.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halx86\i386\xxdisp.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halmps\i386\xxflshbf.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halacpi\xxflshbf.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halx86\i386\xxflshbf.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halsp\i386\xxflshbf.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halx86\i386\xxhal.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halacpi\xxhal.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halia64\ia64\xxhal.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halsp\i386\xxhal.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halmps\i386\xxmemory.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halacpi\xxmemory.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halia64\ia64\xxmemory.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halsp\i386\xxmemory.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halx86\i386\xxmemory.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halx86\i386\xxstubs.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halmps\i386\xxstubs.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halsp\i386\xxstubs.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halacpi\xxstubs.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halia64\ia64\xxstubs.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halia64\ia64\xxtime.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halmps\i386\xxtime.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halacpi\xxtime.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halsp\i386\xxtime.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halx86\i386\xxtime.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="halacpi\xxtimer.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="halacpi\amd64\amd64s.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="processor\lib\i386\cstate.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="processor\lib\i386\cstate2.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halia64\ia64\i64efis.s">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halia64\ia64\i64fwasm.s">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halia64\ia64\i64itm.s">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halia64\ia64\i64prfls.s">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halmps\i386\ixbeep.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halx86\i386\ixbeep.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halacpi\i386\ixbeep.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halx86\i386\ixclock.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halacpi\i386\ixclock.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halx86\i386\ixcmos.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halsp\i386\ixcmos.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halmps\i386\ixcmos.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halacpi\i386\ixcmos.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halsp\i386\ixidle.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halmps\i386\ixidle.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halx86\i386\ixidle.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halacpi\i386\ixidle.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halacpi\i386\ixipi.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halx86\i386\ixipi.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halx86\i386\ixirql.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halx86\i386\ixlock.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halsp\i386\ixmcaa.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halx86\i386\ixmcaa.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halacpi\i386\ixmcaa.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halmps\i386\ixmcaa.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halsp\i386\ixmovnti.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halmps\i386\ixmovnti.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halacpi\i386\ixmovnti.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halx86\i386\ixmovnti.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halacpi\i386\ixprofil.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halx86\i386\ixprofil.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halx86\i386\ixslpctx.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halacpi\i386\ixslpctx.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halmps\i386\ixslpctx.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halacpi\i386\ixsstate.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halx86\i386\ixstall.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halsp\i386\ixstall.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halacpi\i386\ixswint.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halx86\i386\ixswint.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halx86\i386\ixsysint.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halacpi\i386\mcirql.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halacpi\i386\mcsysint.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halia64\ia64\miscs.s">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halmps\i386\mpclksup.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halacpi\i386\mpclksup.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halacpi\i386\mpclock.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halmps\i386\mpclock.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halmps\i386\mpconfig.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halacpi\i386\mpconfig.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halmps\i386\mpipi.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halacpi\i386\mpipi.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halmps\i386\mpirql.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halacpi\i386\mpirql.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halmps\i386\mpprofil.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halacpi\i386\mpprofil.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halmps\i386\mpspin.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halacpi\i386\mpspin.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halmps\i386\mpsproca.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halacpi\i386\mpsproca.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halmps\i386\mpswint.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halacpi\i386\mpswint.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halmps\i386\mpsysint.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halacpi\i386\mpsysint.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halia64\ia64\osinitchk.s">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halia64\ia64\osmchk.s">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halacpi\i386\pmrtc.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halacpi\i386\pmstall.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halacpi\i386\pmtimer.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halssc\ia64\simclk.s">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halsp\i386\spbeep.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halsp\i386\spclock.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halsp\i386\spdetect.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halsp\i386\spipi.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halsp\i386\spirql.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halsp\i386\spprofil.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halsp\i386\spreboot.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halsp\i386\spspin.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halsp\i386\spsproca.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halsp\i386\spswint.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halsp\i386\spsysint.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halacpi\amd64\xmstub.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halmps\i386\xxbiosa.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halx86\i386\xxbiosa.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halsp\i386\xxbiosa.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halacpi\i386\xxbiosa.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halx86\i386\xxioacc.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halacpi\i386\xxioacc.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halmps\i386\xxioacc.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="halsp\i386\xxioacc.asm">
+      <Filter>Source</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="processor\amdk6\amdk6.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="processor\amdk7\amdk7.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="processor\crusoe\crusoe.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="intfilter\src\filter\filter.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="processor\generic\generic.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="halacpi\picacpi\hal.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="halssc\hal.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="halx86\hal.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="halacpi\apic\hal.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="halmps\up\hal.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="halsp\hal.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="halmps\mp\hal.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="halia64\hal.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="halacpi\mpapic\hal.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="intfilter\src\config\intfiltr.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="processor\p3\p3.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="processor\viac3\viac3.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,614 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectName>base_hals_project</ProjectName>
+    <ProjectGuid>{4B72E94B-AB02-623E-32BA-953A3C5B9435}</ProjectGuid>
+    <Keyword>MakeFileProj</Keyword>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Makefile</ConfigurationType>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Makefile</ConfigurationType>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(VCTargetsPath)Microsoft.CPP.UpgradeFromVC70.props" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(VCTargetsPath)Microsoft.CPP.UpgradeFromVC70.props" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.30319.1</_ProjectFileVersion>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">.\\Debug\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">.\\Debug\</IntDir>
+    <NMakeBuildCommandLine Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">build -Z -F -I -f project.mk</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">build -Z -F -I -c -f project.mk</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">build -Z -F -I -u -f project.mk</NMakeCleanCommandLine>
+    <NMakeOutput Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">base\hals\\project.bin</NMakeOutput>
+    <NMakePreprocessorDefinitions Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">$(NMakePreprocessorDefinitions)</NMakePreprocessorDefinitions>
+    <NMakeIncludeSearchPath Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">$(NMakeIncludeSearchPath)</NMakeIncludeSearchPath>
+    <NMakeForcedIncludes Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">$(NMakeForcedIncludes)</NMakeForcedIncludes>
+    <NMakeAssemblySearchPath Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">$(NMakeAssemblySearchPath)</NMakeAssemblySearchPath>
+    <NMakeForcedUsingAssemblies Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">$(NMakeForcedUsingAssemblies)</NMakeForcedUsingAssemblies>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">.\\Release\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">.\\Release\</IntDir>
+    <NMakeBuildCommandLine Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">build -Z -F -I -f project.mk</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">build -Z -F -I -c -f project.mk</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">build -Z -F -I -u -f project.mk</NMakeCleanCommandLine>
+    <NMakeOutput Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">base\hals\\project.bin</NMakeOutput>
+    <NMakePreprocessorDefinitions Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">$(NMakePreprocessorDefinitions)</NMakePreprocessorDefinitions>
+    <NMakeIncludeSearchPath Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">$(NMakeIncludeSearchPath)</NMakeIncludeSearchPath>
+    <NMakeForcedIncludes Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">$(NMakeForcedIncludes)</NMakeForcedIncludes>
+    <NMakeAssemblySearchPath Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">$(NMakeAssemblySearchPath)</NMakeAssemblySearchPath>
+    <NMakeForcedUsingAssemblies Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">$(NMakeForcedUsingAssemblies)</NMakeForcedUsingAssemblies>
+  </PropertyGroup>
+  <ItemDefinitionGroup>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClInclude Include="halacpi\amd64\8259.h" />
+    <ClInclude Include="intfilter\src\config\addfiltr.h" />
+    <ClInclude Include="processor\amdk6\amdk6.h" />
+    <ClInclude Include="processor\amdk7\amdk7.h" />
+    <ClInclude Include="halia64\ia64\check.h" />
+    <ClInclude Include="inc\chiphacks.h" />
+    <ClInclude Include="processor\tools\cpuevent\cpuevent.h" />
+    <ClInclude Include="processor\tools\cpuperf\cpuperf.h" />
+    <ClInclude Include="processor\crusoe\crusoe.h" />
+    <ClInclude Include="processor\lib\dbgsys.h" />
+    <ClInclude Include="halia64\ia64\dsdtaml.h" />
+    <ClInclude Include="x86new\emulate.h" />
+    <ClInclude Include="processor\lib\eventlog.h" />
+    <ClInclude Include="processor\amdk7\fidvid.h" />
+    <ClInclude Include="intfilter\src\filter\filter.h" />
+    <ClInclude Include="processor\tools\finde980\finde980.h" />
+    <ClInclude Include="halia64\ia64\fwglobal.h" />
+    <ClInclude Include="halacpi\amd64\halcmn.h" />
+    <ClInclude Include="inc\hali.h" />
+    <ClInclude Include="halx86\i386\halnls.h" />
+    <ClInclude Include="halia64\ia64\halnls.h" />
+    <ClInclude Include="halmps\i386\halnls.h" />
+    <ClInclude Include="halacpi\halnls.h" />
+    <ClInclude Include="halsp\i386\halnls.h" />
+    <ClInclude Include="halia64\ia64\halp.h" />
+    <ClInclude Include="halssc\ia64\halp.h" />
+    <ClInclude Include="halmps\i386\halp.h" />
+    <ClInclude Include="halacpi\halp.h" />
+    <ClInclude Include="halx86\i386\halp.h" />
+    <ClInclude Include="halsp\i386\halp.h" />
+    <ClInclude Include="halia64\ia64\i64fw.h" />
+    <ClInclude Include="halia64\ia64\ia64prof.h" />
+    <ClInclude Include="mcasample\imca\sys\imca.h" />
+    <ClInclude Include="halacpi\amd64\io_cmos.h" />
+    <ClInclude Include="halia64\ia64\iosapic.h" />
+    <ClInclude Include="halsp\i386\ixisa.h" />
+    <ClInclude Include="halacpi\ixisa.h" />
+    <ClInclude Include="halmps\i386\ixisa.h" />
+    <ClInclude Include="halia64\ia64\ixisa.h" />
+    <ClInclude Include="halx86\i386\ixisa.h" />
+    <ClInclude Include="halmps\i386\ixmca.h" />
+    <ClInclude Include="halx86\i386\ixpciir.h" />
+    <ClInclude Include="halia64\ia64\ixsleep.h" />
+    <ClInclude Include="halacpi\ixsleep.h" />
+    <ClInclude Include="halx86\i386\ixsleep.h" />
+    <ClInclude Include="halmps\i386\ixsleep.h" />
+    <ClInclude Include="processor\amdk7\legacy.h" />
+    <ClInclude Include="processor\viac3\legacy.h" />
+    <ClInclude Include="pciirqmp\i386\local.h" />
+    <ClInclude Include="halia64\ia64\merced.h" />
+    <ClInclude Include="halacpi\mmtimer.h" />
+    <ClInclude Include="intfilter\src\config\multisz.h" />
+    <ClInclude Include="halia64\ia64\oemmca.h" />
+    <ClInclude Include="halia64\ia64\osmca.h" />
+    <ClInclude Include="processor\p3\p3.h" />
+    <ClInclude Include="halx86\i386\pcip.h" />
+    <ClInclude Include="halia64\ia64\pcip.h" />
+    <ClInclude Include="halacpi\pcip.h" />
+    <ClInclude Include="halmps\i386\pcip.h" />
+    <ClInclude Include="halsp\i386\pcip.h" />
+    <ClInclude Include="processor\lib\power.h" />
+    <ClInclude Include="processor\lib\processor.h" />
+    <ClInclude Include="intfilter\src\config\resource.h" />
+    <ClInclude Include="halia64\ia64\setupnvr.h" />
+    <ClInclude Include="halsp\i386\spacer.h" />
+    <ClInclude Include="processor\viac3\viac3.h" />
+    <ClInclude Include="processor\lib\wmi.h" />
+    <ClInclude Include="x86new\x86new.h" />
+    <ClInclude Include="x86new\xm86.h" />
+    <ClInclude Include="halia64\ia64\xxacpi.h" />
+    <ClInclude Include="halacpi\xxacpi.h" />
+    <ClInclude Include="halacpi\xxtimer.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="acpidtct.c" />
+    <ClCompile Include="halia64\acpidtct.c" />
+    <ClCompile Include="halacpi\acpidtct.c" />
+    <ClCompile Include="halacpi\acpisetd.c" />
+    <ClCompile Include="intfilter\src\config\addfiltr.c" />
+    <ClCompile Include="x86new\addops.c" />
+    <ClCompile Include="processor\amdk6\amdk6.c" />
+    <ClCompile Include="processor\amdk6\amdk6msr.c" />
+    <ClCompile Include="processor\amdk7\amdk7.c" />
+    <ClCompile Include="x86new\asciiops.c" />
+    <ClCompile Include="halacpi\amd64\asmstub.c" />
+    <ClCompile Include="processor\p3\bios.c" />
+    <ClCompile Include="processor\amdk6\bios.c" />
+    <ClCompile Include="x86new\bitops.c" />
+    <ClCompile Include="bushnd.c" />
+    <ClCompile Include="halia64\bushnd.c" />
+    <ClCompile Include="halmps\bushnd.c" />
+    <ClCompile Include="chiphacks.c" />
+    <ClCompile Include="halacpi\chiphacks.c" />
+    <ClCompile Include="halmps\chiphacks.c" />
+    <ClCompile Include="halacpi\cmosopregion.c" />
+    <ClCompile Include="pciirqmp\i386\compaq3.c" />
+    <ClCompile Include="x86new\condops.c" />
+    <ClCompile Include="pciirqmp\i386\cpq1000.c" />
+    <ClCompile Include="pciirqmp\i386\cpqosb.c" />
+    <ClCompile Include="processor\tools\cpuevent\cpuevent.c" />
+    <ClCompile Include="processor\tools\cpuperf\cpuperf.c" />
+    <ClCompile Include="processor\crusoe\crusoe.c" />
+    <ClCompile Include="processor\lib\ia64\cstate.c" />
+    <ClCompile Include="processor\lib\axp64\cstate.c" />
+    <ClCompile Include="processor\lib\amd64\cstate.c" />
+    <ClCompile Include="processor\lib\i386\cstatec.c" />
+    <ClCompile Include="x86new\ctrlops.c" />
+    <ClCompile Include="pciirqmp\i386\cx5520.c" />
+    <ClCompile Include="x86new\data.c" />
+    <ClCompile Include="processor\lib\dbgsys.c" />
+    <ClCompile Include="x86new\debug.c" />
+    <ClCompile Include="x86new\divops.c" />
+    <ClCompile Include="halmps\drivesup.c" />
+    <ClCompile Include="halacpi\drivesup.c" />
+    <ClCompile Include="drivesup.c" />
+    <ClCompile Include="halacpi\dynsysres.c" />
+    <ClCompile Include="pciirqmp\i386\eagle.c" />
+    <ClCompile Include="x86new\emulate.c" />
+    <ClCompile Include="processor\lib\eventlog.c" />
+    <ClCompile Include="halacpi\amd64\fakeacpi.c" />
+    <ClCompile Include="intfilter\src\filter\filter.c" />
+    <ClCompile Include="processor\tools\finde980\finde980.c" />
+    <ClCompile Include="halia64\ia64\gbacpi.c" />
+    <ClCompile Include="processor\generic\generic.c" />
+    <ClCompile Include="halia64\ia64\haldebug.c" />
+    <ClCompile Include="halsym\halsym.c" />
+    <ClCompile Include="halia64\ia64\i64bios.c" />
+    <ClCompile Include="halia64\ia64\i64bus.c" />
+    <ClCompile Include="halia64\ia64\i64cache.c" />
+    <ClCompile Include="halia64\ia64\i64clock.c" />
+    <ClCompile Include="halia64\ia64\i64dat.c" />
+    <ClCompile Include="halia64\ia64\i64dma.c" />
+    <ClCompile Include="halia64\ia64\i64efi.c" />
+    <ClCompile Include="halia64\ia64\i64fw.c" />
+    <ClCompile Include="halia64\ia64\i64generic.c" />
+    <ClCompile Include="halia64\ia64\i64ioacc.c" />
+    <ClCompile Include="halia64\ia64\i64kd.c" />
+    <ClCompile Include="halia64\ia64\i64krnl.c" />
+    <ClCompile Include="halia64\ia64\i64lock.c" />
+    <ClCompile Include="halia64\ia64\i64pcibus.c" />
+    <ClCompile Include="halia64\ia64\i64perfc.c" />
+    <ClCompile Include="halia64\ia64\i64prfle.c" />
+    <ClCompile Include="halia64\ia64\i64sapic.c" />
+    <ClCompile Include="halia64\ia64\i64sxint.c" />
+    <ClCompile Include="halia64\ia64\i64sysbus.c" />
+    <ClCompile Include="mcasample\imca\sys\imca.c" />
+    <ClCompile Include="x86new\inoutops.c" />
+    <ClCompile Include="halacpi\amd64\interrupt.c" />
+    <ClCompile Include="intfilter\src\config\intfiltr.c" />
+    <ClCompile Include="halacpi\amd64\irqlstub.c" />
+    <ClCompile Include="halmps\i386\ixaddr.c" />
+    <ClCompile Include="halacpi\amd64\ixbeep.c" />
+    <ClCompile Include="halx86\i386\ixbusdat.c" />
+    <ClCompile Include="halmps\i386\ixbusdat.c" />
+    <ClCompile Include="halsp\i386\ixbusdat.c" />
+    <ClCompile Include="halacpi\amd64\ixclock.c" />
+    <ClCompile Include="halacpi\amd64\ixcmos.c" />
+    <ClCompile Include="halmps\i386\ixdat.c" />
+    <ClCompile Include="halx86\i386\ixdat.c" />
+    <ClCompile Include="halsp\i386\ixdat.c" />
+    <ClCompile Include="halacpi\ixdat.c" />
+    <ClCompile Include="halsp\i386\ixenvirv.c" />
+    <ClCompile Include="halmps\i386\ixenvirv.c" />
+    <ClCompile Include="halx86\i386\ixenvirv.c" />
+    <ClCompile Include="halacpi\ixenvirv.c" />
+    <ClCompile Include="halmps\i386\ixfirm.c" />
+    <ClCompile Include="halx86\i386\ixfirm.c" />
+    <ClCompile Include="halsp\i386\ixfirm.c" />
+    <ClCompile Include="halacpi\ixfirm.c" />
+    <ClCompile Include="halacpi\ixhalt.c" />
+    <ClCompile Include="halia64\ia64\ixhalt.c" />
+    <ClCompile Include="halx86\i386\ixhibrnt.c" />
+    <ClCompile Include="halmps\i386\ixhwsup.c" />
+    <ClCompile Include="halsp\i386\ixhwsup.c" />
+    <ClCompile Include="halacpi\ixhwsup.c" />
+    <ClCompile Include="halia64\ia64\ixhwsup.c" />
+    <ClCompile Include="halx86\i386\ixhwsup.c" />
+    <ClCompile Include="halsp\i386\ixinfo.c" />
+    <ClCompile Include="halmps\i386\ixinfo.c" />
+    <ClCompile Include="halssc\ia64\ixinfo.c" />
+    <ClCompile Include="halacpi\ixinfo.c" />
+    <ClCompile Include="halia64\ia64\ixinfo.c" />
+    <ClCompile Include="halx86\i386\ixinfo.c" />
+    <ClCompile Include="halacpi\amd64\ixipi.c" />
+    <ClCompile Include="halx86\i386\ixirqarb.c" />
+    <ClCompile Include="halsp\i386\ixisabus.c" />
+    <ClCompile Include="halia64\ia64\ixisabus.c" />
+    <ClCompile Include="halx86\i386\ixisabus.c" />
+    <ClCompile Include="halacpi\ixisabus.c" />
+    <ClCompile Include="halmps\i386\ixisabus.c" />
+    <ClCompile Include="halia64\ia64\ixisasup.c" />
+    <ClCompile Include="halx86\i386\ixisasup.c" />
+    <ClCompile Include="halmps\i386\ixisasup.c" />
+    <ClCompile Include="halsp\i386\ixisasup.c" />
+    <ClCompile Include="halacpi\ixisasup.c" />
+    <ClCompile Include="halacpi\ixmca.c" />
+    <ClCompile Include="halsp\i386\ixmca.c" />
+    <ClCompile Include="halx86\i386\ixmca.c" />
+    <ClCompile Include="halmps\i386\ixmca.c" />
+    <ClCompile Include="halia64\ia64\ixmca.c" />
+    <ClCompile Include="halmps\i386\ixmcabus.c" />
+    <ClCompile Include="halmps\i386\ixmcasup.c" />
+    <ClCompile Include="halsp\i386\ixnmi.c" />
+    <ClCompile Include="halacpi\ixnmi.c" />
+    <ClCompile Include="halmps\i386\ixnmi.c" />
+    <ClCompile Include="halx86\i386\ixnmi.c" />
+    <ClCompile Include="halmps\i386\ixpcibrd.c" />
+    <ClCompile Include="halx86\i386\ixpcibrd.c" />
+    <ClCompile Include="halsp\i386\ixpcibrd.c" />
+    <ClCompile Include="halx86\i386\ixpcibus.c" />
+    <ClCompile Include="halsp\i386\ixpcibus.c" />
+    <ClCompile Include="halacpi\ixpcibus.c" />
+    <ClCompile Include="halmps\i386\ixpcibus.c" />
+    <ClCompile Include="halmps\i386\ixpciint.c" />
+    <ClCompile Include="halacpi\ixpciint.c" />
+    <ClCompile Include="halx86\i386\ixpciint.c" />
+    <ClCompile Include="halsp\i386\ixpciint.c" />
+    <ClCompile Include="halx86\i386\ixpciir.c" />
+    <ClCompile Include="halx86\i386\ixpcisup.c" />
+    <ClCompile Include="halsp\i386\ixpcisup.c" />
+    <ClCompile Include="halmps\i386\ixpcisup.c" />
+    <ClCompile Include="halsp\i386\ixphwsup.c" />
+    <ClCompile Include="halacpi\ixphwsup.c" />
+    <ClCompile Include="halmps\i386\ixphwsup.c" />
+    <ClCompile Include="halia64\ia64\ixphwsup.c" />
+    <ClCompile Include="halx86\i386\ixphwsup.c" />
+    <ClCompile Include="halacpi\ixpnpdrv.c" />
+    <ClCompile Include="halx86\i386\ixpnpdrv.c" />
+    <ClCompile Include="halia64\ia64\ixpnpdrv.c" />
+    <ClCompile Include="halmps\i386\ixpnpdrv.c" />
+    <ClCompile Include="halsp\i386\ixpnpdrv.c" />
+    <ClCompile Include="halacpi\ixproc.c" />
+    <ClCompile Include="halx86\i386\ixproc.c" />
+    <ClCompile Include="halacpi\amd64\ixprofil.c" />
+    <ClCompile Include="halx86\i386\ixqspin.c" />
+    <ClCompile Include="halsp\i386\ixqspin.c" />
+    <ClCompile Include="halx86\i386\ixreboot.c" />
+    <ClCompile Include="halsp\i386\ixreboot.c" />
+    <ClCompile Include="halmps\i386\ixreboot.c" />
+    <ClCompile Include="halacpi\ixreboot.c" />
+    <ClCompile Include="halia64\ia64\ixreboot.c" />
+    <ClCompile Include="halia64\ia64\ixslpsup.c" />
+    <ClCompile Include="halacpi\ixslpsup.c" />
+    <ClCompile Include="halmps\i386\ixslpsup.c" />
+    <ClCompile Include="halx86\i386\ixslpsup.c" />
+    <ClCompile Include="halacpi\amd64\ixsstate.c" />
+    <ClCompile Include="halacpi\amd64\ixswint.c" />
+    <ClCompile Include="halsp\i386\ixsysbus.c" />
+    <ClCompile Include="halacpi\ixsysbus.c" />
+    <ClCompile Include="halx86\i386\ixsysbus.c" />
+    <ClCompile Include="halacpi\ixthrotl.c" />
+    <ClCompile Include="halia64\ia64\ixthrotl.c" />
+    <ClCompile Include="halacpi\ixthunk.c" />
+    <ClCompile Include="halsp\i386\ixthunk.c" />
+    <ClCompile Include="halmps\i386\ixthunk.c" />
+    <ClCompile Include="halx86\i386\ixthunk.c" />
+    <ClCompile Include="halsp\i386\ixusage.c" />
+    <ClCompile Include="halx86\i386\ixusage.c" />
+    <ClCompile Include="halia64\ia64\ixusage.c" />
+    <ClCompile Include="halacpi\ixusage.c" />
+    <ClCompile Include="halmps\i386\ixusage.c" />
+    <ClCompile Include="x86new\jmpops.c" />
+    <ClCompile Include="processor\viac3\legacy.c" />
+    <ClCompile Include="processor\amdk7\legacy.c" />
+    <ClCompile Include="x86new\logops.c" />
+    <ClCompile Include="processor\crusoe\longrun.c" />
+    <ClCompile Include="pciirqmp\i386\m1523.c" />
+    <ClCompile Include="pciirqmp\i386\m1533.c" />
+    <ClCompile Include="x86new\main.c" />
+    <ClCompile Include="mcasample\imca\exe\mcalog.c" />
+    <ClCompile Include="halacpi\amd64\mcirql.c" />
+    <ClCompile Include="halacpi\amd64\mcsysint.c" />
+    <ClCompile Include="halia64\ia64\merced.c" />
+    <ClCompile Include="pciirqmp\i386\mercury.c" />
+    <ClCompile Include="processor\lib\method.c" />
+    <ClCompile Include="pciirqmp\i386\misc.c" />
+    <ClCompile Include="x86new\miscops.c" />
+    <ClCompile Include="halacpi\mmtimer.c" />
+    <ClCompile Include="x86new\moveops.c" />
+    <ClCompile Include="halmps\i386\mpaddr.c" />
+    <ClCompile Include="halmps\i386\mpclockc.c" />
+    <ClCompile Include="halacpi\mpclockc.c" />
+    <ClCompile Include="halmps\i386\mpdat.c" />
+    <ClCompile Include="halacpi\mpdat.c" />
+    <ClCompile Include="halacpi\mpdebug.c" />
+    <ClCompile Include="halmps\i386\mpdebug.c" />
+    <ClCompile Include="halmps\i386\mpdetect.c" />
+    <ClCompile Include="halmps\i386\mphal.c" />
+    <ClCompile Include="halacpi\mphal.c" />
+    <ClCompile Include="halmps\i386\mphibrnt.c" />
+    <ClCompile Include="halmps\i386\mpinfo.c" />
+    <ClCompile Include="halacpi\mpinfo.c" />
+    <ClCompile Include="halacpi\amd64\mpipi.c" />
+    <ClCompile Include="halacpi\amd64\mpirql.c" />
+    <ClCompile Include="halmps\i386\mppciint.c" />
+    <ClCompile Include="halsp\i386\mpprocst.c" />
+    <ClCompile Include="halmps\i386\mpprocst.c" />
+    <ClCompile Include="halacpi\mpprocst.c" />
+    <ClCompile Include="halacpi\amd64\mpprofil.c" />
+    <ClCompile Include="halacpi\amd64\mpspin.c" />
+    <ClCompile Include="halacpi\mpsproc.c" />
+    <ClCompile Include="halmps\i386\mpsproc.c" />
+    <ClCompile Include="halacpi\amd64\mpsproca.c" />
+    <ClCompile Include="halacpi\amd64\mpswint.c" />
+    <ClCompile Include="halacpi\mpsys.c" />
+    <ClCompile Include="halmps\i386\mpsys.c" />
+    <ClCompile Include="halacpi\mpsysbus.c" />
+    <ClCompile Include="halmps\i386\mpsysbus.c" />
+    <ClCompile Include="halacpi\amd64\mpsysint.c" />
+    <ClCompile Include="halmps\i386\mpsyssup.c" />
+    <ClCompile Include="halacpi\mpsyssup.c" />
+    <ClCompile Include="x86new\mulops.c" />
+    <ClCompile Include="intfilter\src\config\multisz.c" />
+    <ClCompile Include="halx86\i386\ncrdetct.c" />
+    <ClCompile Include="pciirqmp\i386\nec.c" />
+    <ClCompile Include="pciirqmp\i386\ns87560.c" />
+    <ClCompile Include="halia64\ia64\oemmca.c" />
+    <ClCompile Include="x86new\operand.c" />
+    <ClCompile Include="pciirqmp\i386\optifire.c" />
+    <ClCompile Include="pciirqmp\i386\optivip.c" />
+    <ClCompile Include="halia64\ia64\osinit.c" />
+    <ClCompile Include="halia64\ia64\osmca.c" />
+    <ClCompile Include="processor\p3\p3.c" />
+    <ClCompile Include="x86new\pcibios.c" />
+    <ClCompile Include="pciirqmp\i386\pciirqmp.c" />
+    <ClCompile Include="halmps\i386\pcmpdtct.c" />
+    <ClCompile Include="halacpi\amd64\picinit.c" />
+    <ClCompile Include="halacpi\pmapic.c" />
+    <ClCompile Include="halia64\ia64\pmbus.c" />
+    <ClCompile Include="halacpi\pmbus.c" />
+    <ClCompile Include="halacpi\pmdata.c" />
+    <ClCompile Include="halia64\ia64\pmdata.c" />
+    <ClCompile Include="halia64\ia64\pmisabus.c" />
+    <ClCompile Include="halacpi\pmisabus.c" />
+    <ClCompile Include="halx86\i386\pmpcisup.c" />
+    <ClCompile Include="halsp\i386\pmpcisup.c" />
+    <ClCompile Include="halacpi\pmpcisup.c" />
+    <ClCompile Include="halia64\ia64\pmpcisup.c" />
+    <ClCompile Include="halmps\i386\pmpcisup.c" />
+    <ClCompile Include="halacpi\pmpic.c" />
+    <ClCompile Include="halacpi\amd64\pmrtc.c" />
+    <ClCompile Include="halia64\ia64\pmsapic.c" />
+    <ClCompile Include="halacpi\pmsleep.c" />
+    <ClCompile Include="halia64\ia64\pmsleep.c" />
+    <ClCompile Include="halacpi\amd64\pmstall.c" />
+    <ClCompile Include="halacpi\amd64\pmtimer.c" />
+    <ClCompile Include="halacpi\pmtimerc.c" />
+    <ClCompile Include="intfilter\src\filter\pnp.c" />
+    <ClCompile Include="intfilter\src\filter\power.c" />
+    <ClCompile Include="processor\lib\power.c" />
+    <ClCompile Include="processor\lib\processor.c" />
+    <ClCompile Include="processor\procsym\procsym.c" />
+    <ClCompile Include="halmps\rangesup.c" />
+    <ClCompile Include="halacpi\rangesup.c" />
+    <ClCompile Include="halia64\rangesup.c" />
+    <ClCompile Include="rangesup.c" />
+    <ClCompile Include="x86new\regmode.c" />
+    <ClCompile Include="x86new\setops.c" />
+    <ClCompile Include="halia64\ia64\setupnvr.c" />
+    <ClCompile Include="processor\lib\shared.c" />
+    <ClCompile Include="x86new\shiftops.c" />
+    <ClCompile Include="halssc\ia64\simbus.c" />
+    <ClCompile Include="halssc\ia64\simdma.c" />
+    <ClCompile Include="halssc\ia64\simfw.c" />
+    <ClCompile Include="halssc\ia64\simio.c" />
+    <ClCompile Include="halssc\ia64\simkd.c" />
+    <ClCompile Include="halssc\ia64\simkrnl.c" />
+    <ClCompile Include="halssc\ia64\simperfc.c" />
+    <ClCompile Include="halssc\ia64\simswint.c" />
+    <ClCompile Include="halssc\ia64\simsxint.c" />
+    <ClCompile Include="halssc\ia64\simtimer.c" />
+    <ClCompile Include="pciirqmp\i386\sis5503.c" />
+    <ClCompile Include="halsp\i386\spacer.c" />
+    <ClCompile Include="halsp\i386\spsproc.c" />
+    <ClCompile Include="halsp\i386\spsysbus.c" />
+    <ClCompile Include="halacpi\sratnuma.c" />
+    <ClCompile Include="halia64\ia64\sratnuma.c" />
+    <ClCompile Include="x86new\stackops.c" />
+    <ClCompile Include="x86new\stringop.c" />
+    <ClCompile Include="processor\p3\tables.c" />
+    <ClCompile Include="processor\lib\i386\throttle.c" />
+    <ClCompile Include="pciirqmp\i386\toshiba.c" />
+    <ClCompile Include="pciirqmp\i386\triton.c" />
+    <ClCompile Include="intfilter\src\filter\util.c" />
+    <ClCompile Include="processor\lib\i386\util.c" />
+    <ClCompile Include="x86new\utility.c" />
+    <ClCompile Include="pciirqmp\i386\vesuvius.c" />
+    <ClCompile Include="processor\viac3\viac3.c" />
+    <ClCompile Include="pciirqmp\i386\vlsi.c" />
+    <ClCompile Include="pciirqmp\i386\vt586.c" />
+    <ClCompile Include="processor\lib\wmi.c" />
+    <ClCompile Include="x86new\x86bios.c" />
+    <ClCompile Include="halacpi\amd64\x86bios.c" />
+    <ClCompile Include="halssc\ia64\x86bios.c" />
+    <ClCompile Include="halacpi\xxacpi.c" />
+    <ClCompile Include="halia64\ia64\xxacpi.c" />
+    <ClCompile Include="halsp\i386\xxbiosc.c" />
+    <ClCompile Include="halia64\ia64\xxbiosc.c" />
+    <ClCompile Include="halmps\i386\xxbiosc.c" />
+    <ClCompile Include="halacpi\xxbiosc.c" />
+    <ClCompile Include="halx86\i386\xxbiosc.c" />
+    <ClCompile Include="halmps\i386\xxdisp.c" />
+    <ClCompile Include="halacpi\xxdisp.c" />
+    <ClCompile Include="halia64\ia64\xxdisp.c" />
+    <ClCompile Include="halsp\i386\xxdisp.c" />
+    <ClCompile Include="halx86\i386\xxdisp.c" />
+    <ClCompile Include="halmps\i386\xxflshbf.c" />
+    <ClCompile Include="halacpi\xxflshbf.c" />
+    <ClCompile Include="halx86\i386\xxflshbf.c" />
+    <ClCompile Include="halsp\i386\xxflshbf.c" />
+    <ClCompile Include="halx86\i386\xxhal.c" />
+    <ClCompile Include="halacpi\xxhal.c" />
+    <ClCompile Include="halia64\ia64\xxhal.c" />
+    <ClCompile Include="halsp\i386\xxhal.c" />
+    <ClCompile Include="halmps\i386\xxmemory.c" />
+    <ClCompile Include="halacpi\xxmemory.c" />
+    <ClCompile Include="halia64\ia64\xxmemory.c" />
+    <ClCompile Include="halsp\i386\xxmemory.c" />
+    <ClCompile Include="halx86\i386\xxmemory.c" />
+    <ClCompile Include="halx86\i386\xxstubs.c" />
+    <ClCompile Include="halmps\i386\xxstubs.c" />
+    <ClCompile Include="halsp\i386\xxstubs.c" />
+    <ClCompile Include="halacpi\xxstubs.c" />
+    <ClCompile Include="halia64\ia64\xxstubs.c" />
+    <ClCompile Include="halia64\ia64\xxtime.c" />
+    <ClCompile Include="halmps\i386\xxtime.c" />
+    <ClCompile Include="halacpi\xxtime.c" />
+    <ClCompile Include="halsp\i386\xxtime.c" />
+    <ClCompile Include="halx86\i386\xxtime.c" />
+    <ClCompile Include="halacpi\xxtimer.c" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="halacpi\amd64\amd64s.asm" />
+    <None Include="processor\lib\i386\cstate.asm" />
+    <None Include="processor\lib\i386\cstate2.asm" />
+    <None Include="halia64\ia64\i64efis.s" />
+    <None Include="halia64\ia64\i64fwasm.s" />
+    <None Include="halia64\ia64\i64itm.s" />
+    <None Include="halia64\ia64\i64prfls.s" />
+    <None Include="halmps\i386\ixbeep.asm" />
+    <None Include="halx86\i386\ixbeep.asm" />
+    <None Include="halacpi\i386\ixbeep.asm" />
+    <None Include="halx86\i386\ixclock.asm" />
+    <None Include="halacpi\i386\ixclock.asm" />
+    <None Include="halx86\i386\ixcmos.asm" />
+    <None Include="halsp\i386\ixcmos.asm" />
+    <None Include="halmps\i386\ixcmos.asm" />
+    <None Include="halacpi\i386\ixcmos.asm" />
+    <None Include="halsp\i386\ixidle.asm" />
+    <None Include="halmps\i386\ixidle.asm" />
+    <None Include="halx86\i386\ixidle.asm" />
+    <None Include="halacpi\i386\ixidle.asm" />
+    <None Include="halacpi\i386\ixipi.asm" />
+    <None Include="halx86\i386\ixipi.asm" />
+    <None Include="halx86\i386\ixirql.asm" />
+    <None Include="halx86\i386\ixlock.asm" />
+    <None Include="halsp\i386\ixmcaa.asm" />
+    <None Include="halx86\i386\ixmcaa.asm" />
+    <None Include="halacpi\i386\ixmcaa.asm" />
+    <None Include="halmps\i386\ixmcaa.asm" />
+    <None Include="halsp\i386\ixmovnti.asm" />
+    <None Include="halmps\i386\ixmovnti.asm" />
+    <None Include="halacpi\i386\ixmovnti.asm" />
+    <None Include="halx86\i386\ixmovnti.asm" />
+    <None Include="halacpi\i386\ixprofil.asm" />
+    <None Include="halx86\i386\ixprofil.asm" />
+    <None Include="halx86\i386\ixslpctx.asm" />
+    <None Include="halacpi\i386\ixslpctx.asm" />
+    <None Include="halmps\i386\ixslpctx.asm" />
+    <None Include="halacpi\i386\ixsstate.asm" />
+    <None Include="halx86\i386\ixstall.asm" />
+    <None Include="halsp\i386\ixstall.asm" />
+    <None Include="halacpi\i386\ixswint.asm" />
+    <None Include="halx86\i386\ixswint.asm" />
+    <None Include="halx86\i386\ixsysint.asm" />
+    <None Include="halacpi\i386\mcirql.asm" />
+    <None Include="halacpi\i386\mcsysint.asm" />
+    <None Include="halia64\ia64\miscs.s" />
+    <None Include="halmps\i386\mpclksup.asm" />
+    <None Include="halacpi\i386\mpclksup.asm" />
+    <None Include="halacpi\i386\mpclock.asm" />
+    <None Include="halmps\i386\mpclock.asm" />
+    <None Include="halmps\i386\mpconfig.asm" />
+    <None Include="halacpi\i386\mpconfig.asm" />
+    <None Include="halmps\i386\mpipi.asm" />
+    <None Include="halacpi\i386\mpipi.asm" />
+    <None Include="halmps\i386\mpirql.asm" />
+    <None Include="halacpi\i386\mpirql.asm" />
+    <None Include="halmps\i386\mpprofil.asm" />
+    <None Include="halacpi\i386\mpprofil.asm" />
+    <None Include="halmps\i386\mpspin.asm" />
+    <None Include="halacpi\i386\mpspin.asm" />
+    <None Include="halmps\i386\mpsproca.asm" />
+    <None Include="halacpi\i386\mpsproca.asm" />
+    <None Include="halmps\i386\mpswint.asm" />
+    <None Include="halacpi\i386\mpswint.asm" />
+    <None Include="halmps\i386\mpsysint.asm" />
+    <None Include="halacpi\i386\mpsysint.asm" />
+    <None Include="halia64\ia64\osinitchk.s" />
+    <None Include="halia64\ia64\osmchk.s" />
+    <None Include="halacpi\i386\pmrtc.asm" />
+    <None Include="halacpi\i386\pmstall.asm" />
+    <None Include="halacpi\i386\pmtimer.asm" />
+    <None Include="halssc\ia64\simclk.s" />
+    <None Include="halsp\i386\spbeep.asm" />
+    <None Include="halsp\i386\spclock.asm" />
+    <None Include="halsp\i386\spdetect.asm" />
+    <None Include="halsp\i386\spipi.asm" />
+    <None Include="halsp\i386\spirql.asm" />
+    <None Include="halsp\i386\spprofil.asm" />
+    <None Include="halsp\i386\spreboot.asm" />
+    <None Include="halsp\i386\spspin.asm" />
+    <None Include="halsp\i386\spsproca.asm" />
+    <None Include="halsp\i386\spswint.asm" />
+    <None Include="halsp\i386\spsysint.asm" />
+    <None Include="halacpi\amd64\xmstub.asm" />
+    <None Include="halmps\i386\xxbiosa.asm" />
+    <None Include="halx86\i386\xxbiosa.asm" />
+    <None Include="halsp\i386\xxbiosa.asm" />
+    <None Include="halacpi\i386\xxbiosa.asm" />
+    <None Include="halx86\i386\xxioacc.asm" />
+    <None Include="halacpi\i386\xxioacc.asm" />
+    <None Include="halmps\i386\xxioacc.asm" />
+    <None Include="halsp\i386\xxioacc.asm" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="processor\amdk6\amdk6.rc" />
+    <ResourceCompile Include="processor\amdk7\amdk7.rc" />
+    <ResourceCompile Include="processor\crusoe\crusoe.rc" />
+    <ResourceCompile Include="intfilter\src\filter\filter.rc" />
+    <ResourceCompile Include="processor\generic\generic.rc" />
+    <ResourceCompile Include="halacpi\picacpi\hal.rc" />
+    <ResourceCompile Include="halssc\hal.rc" />
+    <ResourceCompile Include="halx86\hal.rc" />
+    <ResourceCompile Include="halacpi\apic\hal.rc" />
+    <ResourceCompile Include="halmps\up\hal.rc" />
+    <ResourceCompile Include="halsp\hal.rc" />
+    <ResourceCompile Include="halmps\mp\hal.rc" />
+    <ResourceCompile Include="halia64\hal.rc" />
+    <ResourceCompile Include="halacpi\mpapic\hal.rc" />
+    <ResourceCompile Include="intfilter\src\config\intfiltr.rc" />
+    <ResourceCompile Include="processor\p3\p3.rc" />
+    <ResourceCompile Include="processor\viac3\viac3.rc" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

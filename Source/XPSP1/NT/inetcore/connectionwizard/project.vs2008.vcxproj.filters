@@ -1,0 +1,1236 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source">
+      <UniqueIdentifier>{d7ba47ae-b8cc-485c-932e-35bf11fd55a8}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="icfgnt5\cfgapi.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwconn\ccsv.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwconn\connect.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwconn\icwaprtc.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwconn\ispcsv.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwconn\pagefcns.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwconn\paycsv.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwconn\pre.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwconn\resource.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwconn\storage.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwconn\wizard.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwconn\wizdef.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwconn1\appwnd.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwconn1\button.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwconn1\connect.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwconn1\icwconn1.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwconn1\icwextsn.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwconn1\lookups.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwconn1\pagefcns.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwconn1\pre.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwconn1\resource.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwconn1\tutor.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwconn1\wizdef.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwconn2\bmp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwconn2\debug.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwconn2\globals.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwconn2\pch.hpp">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwconn2\ras2.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwconn2\resource.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwconn2\rnaapi.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwdial\dialutil.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwdial\dlapi.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwdial\globals.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwdial\pch.hpp">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwdial\resource.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwdial\support.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwdl\boyer.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwdl\download.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwdl\mydefs.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwdl\pch.hpp">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwdl\resource.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwhelp\cpicwhelp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwhelp\dialerr.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwhelp\enumodem.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwhelp\icwcfg.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwhelp\icwglob.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwhelp\import.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwhelp\inshandler.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwhelp\refdial.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwhelp\resource.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwhelp\smstart.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwhelp\stdafx.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwhelp\support.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwhelp\tapiloc.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwhelp\userinfo.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwhelp\webgate.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwphbk\bmp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwphbk\ccsv.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwphbk\icwsupport.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwphbk\misc.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwphbk\pch.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwphbk\pch.hpp">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwphbk\phbk.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwphbk\phbkex.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwphbk\phbkrc.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwphbk\rnaapi.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwphbk\suapi.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwphbk\win32fn.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwrmind\icwrmind.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwrmind\mcreg.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwrmind\regdata.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwrmind\resource.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwutil\factory.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwutil\gifcon.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwutil\icwutil.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwutil\icwwalk.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwutil\icwwebvw.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwutil\iocs.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwutil\ioipf.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwutil\ioips.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwutil\ispdata.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwutil\pre.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwutil\registry.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwutil\resource.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwutil\server.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwutil\site.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwutil\validate.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="icwutil\walker.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\appdefs.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\ccstock.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\cfgapi.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\debug.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\helpids.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\icwacct.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\icwcfg.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\icwcmn.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\icwconn.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\icwdial.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\icwdl.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\icwerr.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\icwhelp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\icwunicd.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\inetapi.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\inetcfg.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\mcreg.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\netmpr.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\occimpl.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\ocdb.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\ocdbid.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\oharestr.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\olebind.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\port32.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\ras2.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\rnaapi.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\semaphor.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\struct.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\tapi.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\validate.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\webview.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\webvwids.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\wizdebug.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\wizglob.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inet32\clsutil.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inet32\debug.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inet32\global.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inet32\ids.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inet32\pch.hpp">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inet32\strings.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inet32\tcpcmn.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inetcfg\clsutil.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inetcfg\icfgcall.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inetcfg\icwaprtc.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inetcfg\icwextsn.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inetcfg\ids.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inetcfg\ifcbase.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inetcfg\imnact.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inetcfg\imnext.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inetcfg\interwiz.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inetcfg\mapicall.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inetcfg\pagefcns.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inetcfg\registry.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inetcfg\rnacall.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inetcfg\strings.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inetcfg\tcpcmn.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inetcfg\wizard.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inetcfg\wizdef.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inetcfg\wizdll.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inetwiz\ids.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inetwiz\wizard.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="isign32\autodial.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="isign32\dialutil.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="isign32\enumodem.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="isign32\exdispid.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="isign32\extfunc.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="isign32\icw.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="isign32\isignole.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="isign32\isignup.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="isign32\rsrc.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="isignup\isignup.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="lib\proj.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="mapi\inc\inetprop.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="mapi\inc\mapicode.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="mapi\inc\mapidbg.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="mapi\inc\mapidefs.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="mapi\inc\mapiguid.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="mapi\inc\mapinls.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="mapi\inc\mapispi.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="mapi\inc\mapitags.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="mapi\inc\mapiutil.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="mapi\inc\mapiwin.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="mapi\inc\mapix.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="mapi\inc\msfs.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="mapi\inc\mspab.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="mapi\inc\mspst.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="trialoc\resource.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="trialoc\stdafx.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="trialoc\trialend.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="icfgnt5\icfg32.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icfgnt5\tapi.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwconn\acfgnoff.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwconn\billopt.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwconn\ccsv.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwconn\connect.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwconn\dialerr.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwconn\dllentry.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwconn\factory.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwconn\gendlg.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwconn\icwaprtc.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwconn\icwconn.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwconn\icwhelp.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwconn\icwres.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwconn\isdnnoff.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwconn\ispasel.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwconn\ispcsv.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwconn\ispdial.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwconn\isppage.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwconn\ispsel.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwconn\nooffer.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwconn\oemoffer.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwconn\ols.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwconn\paycsv.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwconn\payment.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwconn\serverr.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwconn\storage.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwconn\timeout.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwconn\userinfo.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwconn\util.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwconn1\appwnd.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwconn1\areacode.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwconn1\branded.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwconn1\button.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwconn1\connect.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwconn1\debug.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwconn1\desktop.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwconn1\dialerr.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwconn1\end.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwconn1\fdi.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwconn1\gendlg.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwconn1\icwconn1.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwconn1\icwdebug.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwconn1\icwext.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwconn1\icwextsn.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwconn1\icwhelp.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwconn1\icwsupr.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwconn1\intro.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwconn1\isperr.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwconn1\manual.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwconn1\multinum.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwconn1\reboot.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwconn1\refdial.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwconn1\sbsintro.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwconn1\serverr.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwconn1\tutor.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwconn1\util.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwconn2\debug.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwconn2\dialcan.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwconn2\dialdlg.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwconn2\dialerr.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwconn2\icwerr.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwconn2\main.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwconn2\rnaapi.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwconn2\rnawnd.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwdial\autodial.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwdial\dialdlg.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwdial\dialerr.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwdial\dialutil.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwdial\dlapi.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwdial\icwerr.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwdial\import.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwdial\mimedl.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwdial\rnaapi.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwdial\rnawnd.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwdl\boyer.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwdl\cabhandler.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwdl\download.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwhelp\debug.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwhelp\dialerr.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwhelp\enumodem.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwhelp\icwcfg.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwhelp\icwerr.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwhelp\icwhelp.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwhelp\import.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwhelp\inshandler.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwhelp\mcreg.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwhelp\misc.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwhelp\progress.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwhelp\refdial.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwhelp\rnaapi.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwhelp\smstart.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwhelp\stdatl.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwhelp\support.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwhelp\tapiloc.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwhelp\userinfo.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwhelp\webgate.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwphbk\bmp.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwphbk\ccsv.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwphbk\icwsupport.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwphbk\main.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwphbk\misc.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwphbk\phbk.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwphbk\rnaapi.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwphbk\suapi.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwphbk\win32fn.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwrmind\icwrmind.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwrmind\mcreg.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwrmind\regdata.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwtutor\icwtutor.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwutil\bkgndbmp.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwutil\dllentry.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwutil\factory.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwutil\gifcon.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwutil\icwwalk.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwutil\icwwebvw.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwutil\iocs.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwutil\ioipf.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwutil\ioips.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwutil\ispdata.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwutil\registry.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwutil\server.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwutil\site.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwutil\util.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwutil\validate.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwutil\walker.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="icwutil\weboc.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="inc\icwhelp_i.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="inet32\callout.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="inet32\cfgapi.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="inet32\cfgdll.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="inet32\cfgtcp.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="inet32\clsutil.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="inet32\debug.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="inet32\pch.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="inet32\strings.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="inet32\util.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="inetcfg\callout.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="inetcfg\clsutil.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="inetcfg\endui.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="inetcfg\export.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="inetcfg\factory.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="inetcfg\icfgcall.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="inetcfg\iclient.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="inetcfg\icwaprtc.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="inetcfg\icwextsn.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="inetcfg\ienews.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="inetcfg\imnext.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="inetcfg\inetapi.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="inetcfg\init.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="inetcfg\introui.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="inetcfg\ispupgui.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="inetcfg\mailui.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="inetcfg\mapicall.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="inetcfg\pch.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="inetcfg\propmgr.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="inetcfg\registry.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="inetcfg\rnacall.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="inetcfg\strings.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="inetcfg\tcpcfg.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="inetcfg\tcpui.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="inetcfg\uninstal.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="inetcfg\util.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="inetcfg\wizdll.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="inetwiz\init.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="inetwiz\reboot.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="isign32\autodial.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="isign32\client.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="isign32\custom.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="isign32\dialutil.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="isign32\enumodem.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="isign32\extfunc.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="isign32\icw.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="isign32\icwerr.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="isign32\iedde.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="isign32\impfile.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="isign32\import.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="isign32\isignole.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="isign32\isignup.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="isign32\logon.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="isign32\progress.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="isign32\splash.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="isign32\utils.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="isignup\isignupx.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="lib\debug.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="trialoc\debug.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="trialoc\stdatl.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="trialoc\trialend.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="trialoc\trialoc.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="icfgnt5\icfgnt5.def">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="icwconn\icwconn.def">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="icwconn\icwres.def">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="icwconn1\icwconn1.def">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="icwdial\icwdial.def">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="icwdl\icwdl.def">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="icwhelp\icwhelp.def">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="icwphbk\icwphbk.def">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="icwutil\icwutil.def">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="inet32\i386\wizthk.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="inet32\inet32.def">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="inetcfg\inetcfg.def">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="inetcfg\inetcfg2.def">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="inetcfg\inetris2.def">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="inetcfg\inetrisc.def">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="inetwiz\inetwiz.def">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="isign32\isignup.def">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="isign32\isignup2.def">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="isignup\isignup.def">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="trialoc\trialoc.def">
+      <Filter>Source</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="icfgnt5\version.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="icwconn\icwconn.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="icwconn1\icwconn1.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="icwconn2\icwconn2.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="icwdial\icwdial.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="icwdl\icwdl.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="icwhelp\icwhelp.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="icwphbk\icwphbk.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="icwrmind\icwrmind.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="icwtutor\icwtutor.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="icwutil\icwutil.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="inc\icwerr.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="inet32\cfgdll.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="inetcfg\wizard.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="inetwiz\inetwiz.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="isign32\isignup.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="isignup\isignup.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="trialoc\trialoc.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Midl Include="icwhelp\icwhelp.idl">
+      <Filter>Source</Filter>
+    </Midl>
+    <Midl Include="trialoc\trialoc.idl">
+      <Filter>Source</Filter>
+    </Midl>
+  </ItemGroup>
+</Project>

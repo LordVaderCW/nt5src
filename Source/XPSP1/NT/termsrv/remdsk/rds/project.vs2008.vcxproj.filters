@@ -1,0 +1,1401 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source">
+      <UniqueIdentifier>{ea495551-bb8d-46e6-961b-35d019cf0c6e}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="as\as16\as16.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="as\as16\globals.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="as\as16\winddi.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="as\cpi32.9x\global95.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="as\cpi32.9x\precomp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="as\cpi32.nt\globalnt.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="as\cpi32.nt\precomp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="as\cpi32\globals.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="as\cpi32\precomp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="as\dd\globals.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="as\dd\precomp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="as\h\acpi.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="as\h\as.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="as\h\asmaster.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="as\h\ast120.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="as\h\ba.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="as\h\bcd.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="as\h\bmc.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="as\h\ch.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="as\h\cm.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="as\h\control.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="as\h\datainit.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="as\h\dbgzones.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="as\h\dcg.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="as\h\dcs.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="as\h\drvdbg.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="as\h\fh.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="as\h\gdc.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="as\h\host.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="as\h\im.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="as\h\ndcgver.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="as\h\ntddvd40.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="as\h\oa.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="as\h\od.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="as\h\oe.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="as\h\oe2.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="as\h\osi.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="as\h\pm.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="as\h\rbc.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="as\h\resource.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="as\h\s20.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="as\h\sbc.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="as\h\sc.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="as\h\sch.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="as\h\shm.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="as\h\ssi.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="as\h\swl.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="as\h\t_share.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="as\h\usr.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="as\h\ut.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="as\h\view.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="as\h\winddi40.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="as\thk\asthk.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="cert\global.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="cert\nmpvkhlp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="cert\resource.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="cert\root.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="cert\rootasn.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="dev\inc16\conio.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="dev\inc16\ctype.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="dev\inc16\direct.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="dev\inc16\dos.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="dev\inc16\errno.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="dev\inc16\fstream.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="dev\inc16\io.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="dev\inc16\ios.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="dev\inc16\iostream.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="dev\inc16\istream.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="dev\inc16\limits.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="dev\inc16\malloc.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="dev\inc16\math.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="dev\inc16\memory.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="dev\inc16\mmsystem.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="dev\inc16\msvideo.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="dev\inc16\ostream.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="dev\inc16\print.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="dev\inc16\stdarg.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="dev\inc16\stddef.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="dev\inc16\stdio.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="dev\inc16\stdlib.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="dev\inc16\streamb.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="dev\inc16\string.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="dev\inc16\tchar.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="dev\inc16\time.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="dev\inc16\toolhelp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="dev\inc16\ver.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="dev\inc16\windows.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="dev\inc16\windowsx.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="dev\warning.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="h\bstring.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="h\common.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="h\confdbg.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="h\confguid.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="h\confreg.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="h\cstring.hpp">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="h\custring.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="h\databeam.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="h\debspew.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="h\fnobjs.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="h\gcc.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="h\ias.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="h\igccapp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="h\imcsapp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="h\inodecnt.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="h\it120app.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="h\it120nc.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="h\it120xprt.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="h\lst.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="h\mcatmcs.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="h\mcspdu.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="h\memtrack.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="h\mlzdbg.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="h\nmapptyp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="h\nmasn1.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="h\nmmkcert.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="h\oblist.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="h\olestock.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="h\os2.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="h\pmwinp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="h\refcount.hpp">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="h\referenc.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="h\regentry.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="h\resstr.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="h\service.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="h\standrd.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="h\stock.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="h\strutil.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="h\t120.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="h\t120type.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="h\utf8str.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="h\valid.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="h\version.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="nmutil\precomp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="samples\client\client.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="samples\client\clutil.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="samples\client\precomp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="samples\client\resource.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="samples\rdcert\precomp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="samples\server\clutil.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="samples\server\precomp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="samples\server\resource.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="samples\server\server.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="samples\service\cconf.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="samples\service\clutil.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="samples\service\nmmgr.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="samples\service\precomp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="samples\service\resource.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="samples\service\srvccall.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="samples\service\srvcutil.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="samples\service\taskbar.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\common\precomp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\h\alarm.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\h\appcap.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\h\appenrol.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\h\appldr.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\h\appsap.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\h\arost.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\h\arostmgr.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\h\arostmsg.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\h\attmnt.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\h\capid.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\h\channel.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\h\clists.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\h\cmdtar.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\h\cnpcoder.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\h\cntlist.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\h\conf.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\h\conflist.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\h\connect.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\h\control.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\h\crc.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\h\crost.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\h\crostmgr.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\h\crostmsg.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\h\csap.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\h\datapkt.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\h\domain.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\h\fclasses.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\h\framer.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\h\fsdiag.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\h\gccpdu.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\h\gcontrol.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\h\hash.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\h\imst123.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\h\invoklst.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\h\lportmsg.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\h\mcattprt.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\h\mcsdllif.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\h\mcsuser.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\h\memmgr.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\h\memory.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\h\mpdutype.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\h\mportmsg.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\h\ms_util.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\h\ncmcs.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\h\netaddr.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\h\objkey.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\h\ogcccode.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\h\omcscode.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\h\packet.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\h\password.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\h\pdutypes.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\h\pktcoder.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\h\privchnl.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\h\privlist.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\h\randchnl.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\h\random.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\h\registry.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\h\regitem.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\h\regkey.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\h\sap.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\h\sesskey.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\h\signatr.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\h\socket.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\h\spacket.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\h\t120qos.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\h\token.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\h\tprtsec.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\h\tptif.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\h\translat.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\h\user.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\h\userchnl.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\h\userdata.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\mst120\cncodes.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\mst120\cnppdu.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\mst120\connpnts.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\mst120\cuserdta.hpp">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\mst120\ernccm.hpp">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\mst120\erncconf.hpp">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\mst120\ernccons.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\mst120\erncpc.hpp">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\mst120\erncpcm.hpp">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\mst120\ernctrc.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\mst120\erncvrsn.hpp">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\mst120\events.hpp">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\mst120\gcclog.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\mst120\global.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\mst120\icall.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\mst120\icall_in.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\mst120\ichnldat.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\mst120\iconf.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\mst120\imanager.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\mst120\imember.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\mst120\mcslog.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\mst120\nccglbl.hpp">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\mst120\nmenum.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\mst120\plgxprt.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\mst120\precomp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\mst120\refcount.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\mst120\t120app.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\mst120\tprtctrl.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="t120\mst120\tprtntfy.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="as\as16\ba.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="as\as16\cm.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="as\as16\com.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="as\as16\globals.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="as\as16\het.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="as\as16\im.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="as\as16\oa.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="as\as16\oe.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="as\as16\osi.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="as\as16\sbc.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="as\as16\shm.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="as\as16\ssi.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="as\as16\trc.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="as\cpi32.9x\global95.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="as\cpi32.9x\im.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="as\cpi32.9x\osi.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="as\cpi32.nt\globalnt.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="as\cpi32.nt\im.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="as\cpi32.nt\osi.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="as\cpi32\asmaster.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="as\cpi32\awc.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="as\cpi32\ba.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="as\cpi32\bcd.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="as\cpi32\ch.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="as\cpi32\cm.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="as\cpi32\cmg.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="as\cpi32\control.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="as\cpi32\cpc.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="as\cpi32\cpi32dll.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="as\cpi32\dcs.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="as\cpi32\fh.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="as\cpi32\gdc.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="as\cpi32\globals.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="as\cpi32\host.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="as\cpi32\im.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="as\cpi32\mgc.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="as\cpi32\oa.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="as\cpi32\od.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="as\cpi32\od2.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="as\cpi32\oe.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="as\cpi32\oe2.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="as\cpi32\pm.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="as\cpi32\rbc.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="as\cpi32\s20.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="as\cpi32\sbc.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="as\cpi32\sc.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="as\cpi32\sch.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="as\cpi32\sdg.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="as\cpi32\sdp.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="as\cpi32\shm.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="as\cpi32\ssi.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="as\cpi32\swl.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="as\cpi32\up.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="as\cpi32\usr.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="as\cpi32\ut.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="as\cpi32\view.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="as\dd\ba.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="as\dd\cm.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="as\dd\com.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="as\dd\globals.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="as\dd\het.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="as\dd\oa.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="as\dd\oe.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="as\dd\osi.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="as\dd\sbc.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="as\dd\shm.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="as\dd\ssi.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="as\dd\trc.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="cert\nmmkcert.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="cert\pvkutil.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="nmutil\bstring.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="nmutil\cstring.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="nmutil\custring.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="nmutil\dbg.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="nmutil\debspew.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="nmutil\hash.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="nmutil\hextostr.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="nmutil\i386\seh.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="nmutil\memory.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="nmutil\mlzdbg.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="nmutil\oblist.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="nmutil\purecall.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="nmutil\referenc.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="nmutil\regentry.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="nmutil\resstr.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="nmutil\strtohex.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="nmutil\strutil.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="nmutil\utf8str.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="nmutil\valid.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="samples\client\client.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="samples\client\clutil.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="samples\client\dbg.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="samples\rdcert\rdcert.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="samples\server\clutil.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="samples\server\dbg.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="samples\server\server.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="samples\service\cconf.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="samples\service\clutil.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="samples\service\dbg.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="samples\service\nmmgr.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="samples\service\service.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="samples\service\srvccall.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="samples\service\srvcutil.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="samples\service\taskbar.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="t120\common\appcap.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="t120\common\appenrol.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="t120\common\capid.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="t120\common\cntlist.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="t120\common\hash.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="t120\common\memory.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="t120\common\ms_util.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="t120\common\objkey.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="t120\common\regkey.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="t120\common\sesskey.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="t120\common\t120dbg.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="t120\mst120\alarm.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="t120\mst120\appsap.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="t120\mst120\arost.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="t120\mst120\arostmgr.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="t120\mst120\arostmsg.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="t120\mst120\channel.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="t120\mst120\cnpcoder.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="t120\mst120\cnppdu.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="t120\mst120\conf.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="t120\mst120\conf2.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="t120\mst120\conflist.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="t120\mst120\connect.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="t120\mst120\connpnts.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="t120\mst120\control.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="t120\mst120\crost.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="t120\mst120\crostmgr.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="t120\mst120\crostmsg.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="t120\mst120\csap.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="t120\mst120\cuserdta.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="t120\mst120\datapkt.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="t120\mst120\domain.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="t120\mst120\ernccm.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="t120\mst120\erncconf.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="t120\mst120\erncgccc.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="t120\mst120\erncglbl.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="t120\mst120\erncvrsn.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="t120\mst120\events.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="t120\mst120\gcclog.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="t120\mst120\gccpdu.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="t120\mst120\gcontrol.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="t120\mst120\icall.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="t120\mst120\icall_in.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="t120\mst120\ichnldat.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="t120\mst120\iconf.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="t120\mst120\imanager.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="t120\mst120\imember.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="t120\mst120\invoklst.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="t120\mst120\mcsber.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="t120\mst120\mcsdllif.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="t120\mst120\mcslog.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="t120\mst120\mcspdu.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="t120\mst120\mcsuser.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="t120\mst120\memmgr.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="t120\mst120\netaddr.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="t120\mst120\ogcccode.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="t120\mst120\omcscode.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="t120\mst120\packet.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="t120\mst120\password.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="t120\mst120\pktcoder.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="t120\mst120\plgxprt.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="t120\mst120\privchnl.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="t120\mst120\privlist.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="t120\mst120\randchnl.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="t120\mst120\refcount.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="t120\mst120\registry.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="t120\mst120\regitem.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="t120\mst120\sap.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="t120\mst120\socket.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="t120\mst120\spacket.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="t120\mst120\t120app.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="t120\mst120\token.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="t120\mst120\tprtctrl.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="t120\mst120\tprtsec.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="t120\mst120\tptif.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="t120\mst120\translat.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="t120\mst120\user.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="t120\mst120\userchnl.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="t120\mst120\userdata.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="as\as16\rdas16.def">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="as\as16\ut.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="as\cpi32\nmas.def">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="as\dd\disp.def">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="cert\rdmkcert.def">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="dev\bin16\cl.def">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="nmutil\i386\procid.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="t120\mkcommon.def">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="t120\mst120\mst120.def">
+      <Filter>Source</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="as\as16\rdas16.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="as\cpi32\nmas.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="as\dd\disp.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="cert\nmmkcert.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="h\version.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="samples\client\client.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="samples\rdcert\rdcert.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="samples\server\server.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="samples\service\service.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="t120\mst120\mst120.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Midl Include="h\imsconf3.idl">
+      <Filter>Source</Filter>
+    </Midl>
+    <Midl Include="h\iplgxprt.idl">
+      <Filter>Source</Filter>
+    </Midl>
+    <Midl Include="samples\client\imsconf3.idl">
+      <Filter>Source</Filter>
+    </Midl>
+    <Midl Include="samples\server\imsconf3.idl">
+      <Filter>Source</Filter>
+    </Midl>
+    <Midl Include="samples\service\imsconf3.idl">
+      <Filter>Source</Filter>
+    </Midl>
+    <Midl Include="t120\mst120\imsconf3.idl">
+      <Filter>Source</Filter>
+    </Midl>
+    <Midl Include="t120\mst120\iplgxprt.idl">
+      <Filter>Source</Filter>
+    </Midl>
+  </ItemGroup>
+</Project>

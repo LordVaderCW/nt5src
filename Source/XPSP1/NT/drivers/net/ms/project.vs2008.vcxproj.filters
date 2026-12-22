@@ -1,0 +1,133 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source">
+      <UniqueIdentifier>{6b23e836-ab0b-473d-98ea-e2550d06ad70}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="e100bex\e100.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="e100bex\kd\e100kd.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="e100bex\testwmi\testwmi.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="ne2000\ne2000.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="e100bex\e100_557.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="e100bex\e100_def.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="e100bex\e100_equ.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="e100bex\e100_sup.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="e100bex\kd\e100kd.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="e100bex\mp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="e100bex\mp_cmn.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="e100bex\mp_dbg.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="e100bex\mp_def.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="e100bex\mp_nic.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="e100bex\offload.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="e100bex\precomp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="e100bex\testwmi\resource.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="e100bex\testwmi\testwmi.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ne2000\keywords.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ne2000\ne2000hw.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ne2000\ne2000sw.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ne2000\precomp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="e100bex\eeprom.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="e100bex\kd\e100kd.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="e100bex\mp_dbg.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="e100bex\mp_init.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="e100bex\mp_main.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="e100bex\mp_nic.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="e100bex\mp_req.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="e100bex\offload.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="e100bex\physet.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="e100bex\private\mp_pm.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="e100bex\routines.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="e100bex\testwmi\testwmi.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="e100bex\testwmi\wmicode.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ne2000\card.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ne2000\interrup.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ne2000\ne2000.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="e100bex\kd\e100kd.def">
+      <Filter>Source</Filter>
+    </None>
+  </ItemGroup>
+</Project>

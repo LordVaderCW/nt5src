@@ -1,0 +1,531 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectName>termsrv_remdsk_rds_project</ProjectName>
+    <ProjectGuid>{BE563DC9-4D55-30EB-4187-F0CAE2694E2A}</ProjectGuid>
+    <SccProjectName />
+    <SccLocalPath />
+    <SccProvider />
+    <Keyword>MakeFileProj</Keyword>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Makefile</ConfigurationType>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Makefile</ConfigurationType>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.30319.1</_ProjectFileVersion>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">.\\Debug\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">.\\Debug\</IntDir>
+    <NMakeBuildCommandLine Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">build -Z -F -I -f project.mk</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">build -Z -F -I -c -f project.mk</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">build -Z -F -I -u -f project.mk</NMakeCleanCommandLine>
+    <NMakeOutput Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">termsrv\remdsk\rds\\project.bin</NMakeOutput>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">.\\Release\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">.\\Release\</IntDir>
+    <NMakeBuildCommandLine Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">build -Z -F -I -f project.mk</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">build -Z -F -I -c -f project.mk</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">build -Z -F -I -u -f project.mk</NMakeCleanCommandLine>
+    <NMakeOutput Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">termsrv\remdsk\rds\\project.bin</NMakeOutput>
+  </PropertyGroup>
+  <ItemDefinitionGroup>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClInclude Include="as\as16\as16.h" />
+    <ClInclude Include="as\as16\globals.h" />
+    <ClInclude Include="as\as16\winddi.h" />
+    <ClInclude Include="as\cpi32.9x\global95.h" />
+    <ClInclude Include="as\cpi32.9x\precomp.h" />
+    <ClInclude Include="as\cpi32.nt\globalnt.h" />
+    <ClInclude Include="as\cpi32.nt\precomp.h" />
+    <ClInclude Include="as\cpi32\globals.h" />
+    <ClInclude Include="as\cpi32\precomp.h" />
+    <ClInclude Include="as\dd\globals.h" />
+    <ClInclude Include="as\dd\precomp.h" />
+    <ClInclude Include="as\h\acpi.h" />
+    <ClInclude Include="as\h\as.h" />
+    <ClInclude Include="as\h\asmaster.h" />
+    <ClInclude Include="as\h\ast120.h" />
+    <ClInclude Include="as\h\ba.h" />
+    <ClInclude Include="as\h\bcd.h" />
+    <ClInclude Include="as\h\bmc.h" />
+    <ClInclude Include="as\h\ch.h" />
+    <ClInclude Include="as\h\cm.h" />
+    <ClInclude Include="as\h\control.h" />
+    <ClInclude Include="as\h\datainit.h" />
+    <ClInclude Include="as\h\dbgzones.h" />
+    <ClInclude Include="as\h\dcg.h" />
+    <ClInclude Include="as\h\dcs.h" />
+    <ClInclude Include="as\h\drvdbg.h" />
+    <ClInclude Include="as\h\fh.h" />
+    <ClInclude Include="as\h\gdc.h" />
+    <ClInclude Include="as\h\host.h" />
+    <ClInclude Include="as\h\im.h" />
+    <ClInclude Include="as\h\ndcgver.h" />
+    <ClInclude Include="as\h\ntddvd40.h" />
+    <ClInclude Include="as\h\oa.h" />
+    <ClInclude Include="as\h\od.h" />
+    <ClInclude Include="as\h\oe.h" />
+    <ClInclude Include="as\h\oe2.h" />
+    <ClInclude Include="as\h\osi.h" />
+    <ClInclude Include="as\h\pm.h" />
+    <ClInclude Include="as\h\rbc.h" />
+    <ClInclude Include="as\h\resource.h" />
+    <ClInclude Include="as\h\s20.h" />
+    <ClInclude Include="as\h\sbc.h" />
+    <ClInclude Include="as\h\sc.h" />
+    <ClInclude Include="as\h\sch.h" />
+    <ClInclude Include="as\h\shm.h" />
+    <ClInclude Include="as\h\ssi.h" />
+    <ClInclude Include="as\h\swl.h" />
+    <ClInclude Include="as\h\t_share.h" />
+    <ClInclude Include="as\h\usr.h" />
+    <ClInclude Include="as\h\ut.h" />
+    <ClInclude Include="as\h\view.h" />
+    <ClInclude Include="as\h\winddi40.h" />
+    <ClInclude Include="as\thk\asthk.h" />
+    <ClInclude Include="cert\global.h" />
+    <ClInclude Include="cert\nmpvkhlp.h" />
+    <ClInclude Include="cert\resource.h" />
+    <ClInclude Include="cert\root.h" />
+    <ClInclude Include="cert\rootasn.h" />
+    <ClInclude Include="dev\inc16\conio.h" />
+    <ClInclude Include="dev\inc16\ctype.h" />
+    <ClInclude Include="dev\inc16\direct.h" />
+    <ClInclude Include="dev\inc16\dos.h" />
+    <ClInclude Include="dev\inc16\errno.h" />
+    <ClInclude Include="dev\inc16\fstream.h" />
+    <ClInclude Include="dev\inc16\io.h" />
+    <ClInclude Include="dev\inc16\ios.h" />
+    <ClInclude Include="dev\inc16\iostream.h" />
+    <ClInclude Include="dev\inc16\istream.h" />
+    <ClInclude Include="dev\inc16\limits.h" />
+    <ClInclude Include="dev\inc16\malloc.h" />
+    <ClInclude Include="dev\inc16\math.h" />
+    <ClInclude Include="dev\inc16\memory.h" />
+    <ClInclude Include="dev\inc16\mmsystem.h" />
+    <ClInclude Include="dev\inc16\msvideo.h" />
+    <ClInclude Include="dev\inc16\ostream.h" />
+    <ClInclude Include="dev\inc16\print.h" />
+    <ClInclude Include="dev\inc16\stdarg.h" />
+    <ClInclude Include="dev\inc16\stddef.h" />
+    <ClInclude Include="dev\inc16\stdio.h" />
+    <ClInclude Include="dev\inc16\stdlib.h" />
+    <ClInclude Include="dev\inc16\streamb.h" />
+    <ClInclude Include="dev\inc16\string.h" />
+    <ClInclude Include="dev\inc16\tchar.h" />
+    <ClInclude Include="dev\inc16\time.h" />
+    <ClInclude Include="dev\inc16\toolhelp.h" />
+    <ClInclude Include="dev\inc16\ver.h" />
+    <ClInclude Include="dev\inc16\windows.h" />
+    <ClInclude Include="dev\inc16\windowsx.h" />
+    <ClInclude Include="dev\warning.h" />
+    <ClInclude Include="h\bstring.h" />
+    <ClInclude Include="h\common.h" />
+    <ClInclude Include="h\confdbg.h" />
+    <ClInclude Include="h\confguid.h" />
+    <ClInclude Include="h\confreg.h" />
+    <ClInclude Include="h\cstring.hpp" />
+    <ClInclude Include="h\custring.h" />
+    <ClInclude Include="h\databeam.h" />
+    <ClInclude Include="h\debspew.h" />
+    <ClInclude Include="h\fnobjs.h" />
+    <ClInclude Include="h\gcc.h" />
+    <ClInclude Include="h\ias.h" />
+    <ClInclude Include="h\igccapp.h" />
+    <ClInclude Include="h\imcsapp.h" />
+    <ClInclude Include="h\inodecnt.h" />
+    <ClInclude Include="h\it120app.h" />
+    <ClInclude Include="h\it120nc.h" />
+    <ClInclude Include="h\it120xprt.h" />
+    <ClInclude Include="h\lst.h" />
+    <ClInclude Include="h\mcatmcs.h" />
+    <ClInclude Include="h\mcspdu.h" />
+    <ClInclude Include="h\memtrack.h" />
+    <ClInclude Include="h\mlzdbg.h" />
+    <ClInclude Include="h\nmapptyp.h" />
+    <ClInclude Include="h\nmasn1.h" />
+    <ClInclude Include="h\nmmkcert.h" />
+    <ClInclude Include="h\oblist.h" />
+    <ClInclude Include="h\olestock.h" />
+    <ClInclude Include="h\os2.h" />
+    <ClInclude Include="h\pmwinp.h" />
+    <ClInclude Include="h\refcount.hpp" />
+    <ClInclude Include="h\referenc.h" />
+    <ClInclude Include="h\regentry.h" />
+    <ClInclude Include="h\resstr.h" />
+    <ClInclude Include="h\service.h" />
+    <ClInclude Include="h\standrd.h" />
+    <ClInclude Include="h\stock.h" />
+    <ClInclude Include="h\strutil.h" />
+    <ClInclude Include="h\t120.h" />
+    <ClInclude Include="h\t120type.h" />
+    <ClInclude Include="h\utf8str.h" />
+    <ClInclude Include="h\valid.h" />
+    <ClInclude Include="h\version.h" />
+    <ClInclude Include="nmutil\precomp.h" />
+    <ClInclude Include="samples\client\client.h" />
+    <ClInclude Include="samples\client\clutil.h" />
+    <ClInclude Include="samples\client\precomp.h" />
+    <ClInclude Include="samples\client\resource.h" />
+    <ClInclude Include="samples\rdcert\precomp.h" />
+    <ClInclude Include="samples\server\clutil.h" />
+    <ClInclude Include="samples\server\precomp.h" />
+    <ClInclude Include="samples\server\resource.h" />
+    <ClInclude Include="samples\server\server.h" />
+    <ClInclude Include="samples\service\cconf.h" />
+    <ClInclude Include="samples\service\clutil.h" />
+    <ClInclude Include="samples\service\nmmgr.h" />
+    <ClInclude Include="samples\service\precomp.h" />
+    <ClInclude Include="samples\service\resource.h" />
+    <ClInclude Include="samples\service\srvccall.h" />
+    <ClInclude Include="samples\service\srvcutil.h" />
+    <ClInclude Include="samples\service\taskbar.h" />
+    <ClInclude Include="t120\common\precomp.h" />
+    <ClInclude Include="t120\h\alarm.h" />
+    <ClInclude Include="t120\h\appcap.h" />
+    <ClInclude Include="t120\h\appenrol.h" />
+    <ClInclude Include="t120\h\appldr.h" />
+    <ClInclude Include="t120\h\appsap.h" />
+    <ClInclude Include="t120\h\arost.h" />
+    <ClInclude Include="t120\h\arostmgr.h" />
+    <ClInclude Include="t120\h\arostmsg.h" />
+    <ClInclude Include="t120\h\attmnt.h" />
+    <ClInclude Include="t120\h\capid.h" />
+    <ClInclude Include="t120\h\channel.h" />
+    <ClInclude Include="t120\h\clists.h" />
+    <ClInclude Include="t120\h\cmdtar.h" />
+    <ClInclude Include="t120\h\cnpcoder.h" />
+    <ClInclude Include="t120\h\cntlist.h" />
+    <ClInclude Include="t120\h\conf.h" />
+    <ClInclude Include="t120\h\conflist.h" />
+    <ClInclude Include="t120\h\connect.h" />
+    <ClInclude Include="t120\h\control.h" />
+    <ClInclude Include="t120\h\crc.h" />
+    <ClInclude Include="t120\h\crost.h" />
+    <ClInclude Include="t120\h\crostmgr.h" />
+    <ClInclude Include="t120\h\crostmsg.h" />
+    <ClInclude Include="t120\h\csap.h" />
+    <ClInclude Include="t120\h\datapkt.h" />
+    <ClInclude Include="t120\h\domain.h" />
+    <ClInclude Include="t120\h\fclasses.h" />
+    <ClInclude Include="t120\h\framer.h" />
+    <ClInclude Include="t120\h\fsdiag.h" />
+    <ClInclude Include="t120\h\gccpdu.h" />
+    <ClInclude Include="t120\h\gcontrol.h" />
+    <ClInclude Include="t120\h\hash.h" />
+    <ClInclude Include="t120\h\imst123.h" />
+    <ClInclude Include="t120\h\invoklst.h" />
+    <ClInclude Include="t120\h\lportmsg.h" />
+    <ClInclude Include="t120\h\mcattprt.h" />
+    <ClInclude Include="t120\h\mcsdllif.h" />
+    <ClInclude Include="t120\h\mcsuser.h" />
+    <ClInclude Include="t120\h\memmgr.h" />
+    <ClInclude Include="t120\h\memory.h" />
+    <ClInclude Include="t120\h\mpdutype.h" />
+    <ClInclude Include="t120\h\mportmsg.h" />
+    <ClInclude Include="t120\h\ms_util.h" />
+    <ClInclude Include="t120\h\ncmcs.h" />
+    <ClInclude Include="t120\h\netaddr.h" />
+    <ClInclude Include="t120\h\objkey.h" />
+    <ClInclude Include="t120\h\ogcccode.h" />
+    <ClInclude Include="t120\h\omcscode.h" />
+    <ClInclude Include="t120\h\packet.h" />
+    <ClInclude Include="t120\h\password.h" />
+    <ClInclude Include="t120\h\pdutypes.h" />
+    <ClInclude Include="t120\h\pktcoder.h" />
+    <ClInclude Include="t120\h\privchnl.h" />
+    <ClInclude Include="t120\h\privlist.h" />
+    <ClInclude Include="t120\h\randchnl.h" />
+    <ClInclude Include="t120\h\random.h" />
+    <ClInclude Include="t120\h\registry.h" />
+    <ClInclude Include="t120\h\regitem.h" />
+    <ClInclude Include="t120\h\regkey.h" />
+    <ClInclude Include="t120\h\sap.h" />
+    <ClInclude Include="t120\h\sesskey.h" />
+    <ClInclude Include="t120\h\signatr.h" />
+    <ClInclude Include="t120\h\socket.h" />
+    <ClInclude Include="t120\h\spacket.h" />
+    <ClInclude Include="t120\h\t120qos.h" />
+    <ClInclude Include="t120\h\token.h" />
+    <ClInclude Include="t120\h\tprtsec.h" />
+    <ClInclude Include="t120\h\tptif.h" />
+    <ClInclude Include="t120\h\translat.h" />
+    <ClInclude Include="t120\h\user.h" />
+    <ClInclude Include="t120\h\userchnl.h" />
+    <ClInclude Include="t120\h\userdata.h" />
+    <ClInclude Include="t120\mst120\cncodes.h" />
+    <ClInclude Include="t120\mst120\cnppdu.h" />
+    <ClInclude Include="t120\mst120\connpnts.h" />
+    <ClInclude Include="t120\mst120\cuserdta.hpp" />
+    <ClInclude Include="t120\mst120\ernccm.hpp" />
+    <ClInclude Include="t120\mst120\erncconf.hpp" />
+    <ClInclude Include="t120\mst120\ernccons.h" />
+    <ClInclude Include="t120\mst120\erncpc.hpp" />
+    <ClInclude Include="t120\mst120\erncpcm.hpp" />
+    <ClInclude Include="t120\mst120\ernctrc.h" />
+    <ClInclude Include="t120\mst120\erncvrsn.hpp" />
+    <ClInclude Include="t120\mst120\events.hpp" />
+    <ClInclude Include="t120\mst120\gcclog.h" />
+    <ClInclude Include="t120\mst120\global.h" />
+    <ClInclude Include="t120\mst120\icall.h" />
+    <ClInclude Include="t120\mst120\icall_in.h" />
+    <ClInclude Include="t120\mst120\ichnldat.h" />
+    <ClInclude Include="t120\mst120\iconf.h" />
+    <ClInclude Include="t120\mst120\imanager.h" />
+    <ClInclude Include="t120\mst120\imember.h" />
+    <ClInclude Include="t120\mst120\mcslog.h" />
+    <ClInclude Include="t120\mst120\nccglbl.hpp" />
+    <ClInclude Include="t120\mst120\nmenum.h" />
+    <ClInclude Include="t120\mst120\plgxprt.h" />
+    <ClInclude Include="t120\mst120\precomp.h" />
+    <ClInclude Include="t120\mst120\refcount.h" />
+    <ClInclude Include="t120\mst120\t120app.h" />
+    <ClInclude Include="t120\mst120\tprtctrl.h" />
+    <ClInclude Include="t120\mst120\tprtntfy.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="as\as16\ba.c" />
+    <ClCompile Include="as\as16\cm.c" />
+    <ClCompile Include="as\as16\com.c" />
+    <ClCompile Include="as\as16\globals.c" />
+    <ClCompile Include="as\as16\het.c" />
+    <ClCompile Include="as\as16\im.c" />
+    <ClCompile Include="as\as16\oa.c" />
+    <ClCompile Include="as\as16\oe.c" />
+    <ClCompile Include="as\as16\osi.c" />
+    <ClCompile Include="as\as16\sbc.c" />
+    <ClCompile Include="as\as16\shm.c" />
+    <ClCompile Include="as\as16\ssi.c" />
+    <ClCompile Include="as\as16\trc.c" />
+    <ClCompile Include="as\cpi32.9x\global95.cpp" />
+    <ClCompile Include="as\cpi32.9x\im.cpp" />
+    <ClCompile Include="as\cpi32.9x\osi.cpp" />
+    <ClCompile Include="as\cpi32.nt\globalnt.cpp" />
+    <ClCompile Include="as\cpi32.nt\im.cpp" />
+    <ClCompile Include="as\cpi32.nt\osi.cpp" />
+    <ClCompile Include="as\cpi32\asmaster.cpp" />
+    <ClCompile Include="as\cpi32\awc.cpp" />
+    <ClCompile Include="as\cpi32\ba.cpp" />
+    <ClCompile Include="as\cpi32\bcd.cpp" />
+    <ClCompile Include="as\cpi32\ch.cpp" />
+    <ClCompile Include="as\cpi32\cm.cpp" />
+    <ClCompile Include="as\cpi32\cmg.cpp" />
+    <ClCompile Include="as\cpi32\control.cpp" />
+    <ClCompile Include="as\cpi32\cpc.cpp" />
+    <ClCompile Include="as\cpi32\cpi32dll.cpp" />
+    <ClCompile Include="as\cpi32\dcs.cpp" />
+    <ClCompile Include="as\cpi32\fh.cpp" />
+    <ClCompile Include="as\cpi32\gdc.cpp" />
+    <ClCompile Include="as\cpi32\globals.cpp" />
+    <ClCompile Include="as\cpi32\host.cpp" />
+    <ClCompile Include="as\cpi32\im.cpp" />
+    <ClCompile Include="as\cpi32\mgc.cpp" />
+    <ClCompile Include="as\cpi32\oa.cpp" />
+    <ClCompile Include="as\cpi32\od.cpp" />
+    <ClCompile Include="as\cpi32\od2.cpp" />
+    <ClCompile Include="as\cpi32\oe.cpp" />
+    <ClCompile Include="as\cpi32\oe2.cpp" />
+    <ClCompile Include="as\cpi32\pm.cpp" />
+    <ClCompile Include="as\cpi32\rbc.cpp" />
+    <ClCompile Include="as\cpi32\s20.cpp" />
+    <ClCompile Include="as\cpi32\sbc.cpp" />
+    <ClCompile Include="as\cpi32\sc.cpp" />
+    <ClCompile Include="as\cpi32\sch.cpp" />
+    <ClCompile Include="as\cpi32\sdg.cpp" />
+    <ClCompile Include="as\cpi32\sdp.cpp" />
+    <ClCompile Include="as\cpi32\shm.cpp" />
+    <ClCompile Include="as\cpi32\ssi.cpp" />
+    <ClCompile Include="as\cpi32\swl.cpp" />
+    <ClCompile Include="as\cpi32\up.cpp" />
+    <ClCompile Include="as\cpi32\usr.cpp" />
+    <ClCompile Include="as\cpi32\ut.cpp" />
+    <ClCompile Include="as\cpi32\view.cpp" />
+    <ClCompile Include="as\dd\ba.c" />
+    <ClCompile Include="as\dd\cm.c" />
+    <ClCompile Include="as\dd\com.c" />
+    <ClCompile Include="as\dd\globals.c" />
+    <ClCompile Include="as\dd\het.c" />
+    <ClCompile Include="as\dd\oa.c" />
+    <ClCompile Include="as\dd\oe.c" />
+    <ClCompile Include="as\dd\osi.c" />
+    <ClCompile Include="as\dd\sbc.c" />
+    <ClCompile Include="as\dd\shm.c" />
+    <ClCompile Include="as\dd\ssi.c" />
+    <ClCompile Include="as\dd\trc.c" />
+    <ClCompile Include="cert\nmmkcert.cpp" />
+    <ClCompile Include="cert\pvkutil.cpp" />
+    <ClCompile Include="nmutil\bstring.cpp" />
+    <ClCompile Include="nmutil\cstring.cpp" />
+    <ClCompile Include="nmutil\custring.cpp" />
+    <ClCompile Include="nmutil\dbg.cpp" />
+    <ClCompile Include="nmutil\debspew.cpp" />
+    <ClCompile Include="nmutil\hash.cpp" />
+    <ClCompile Include="nmutil\hextostr.cpp" />
+    <ClCompile Include="nmutil\i386\seh.c" />
+    <ClCompile Include="nmutil\memory.cpp" />
+    <ClCompile Include="nmutil\mlzdbg.cpp" />
+    <ClCompile Include="nmutil\oblist.cpp" />
+    <ClCompile Include="nmutil\purecall.cpp" />
+    <ClCompile Include="nmutil\referenc.cpp" />
+    <ClCompile Include="nmutil\regentry.cpp" />
+    <ClCompile Include="nmutil\resstr.cpp" />
+    <ClCompile Include="nmutil\strtohex.cpp" />
+    <ClCompile Include="nmutil\strutil.cpp" />
+    <ClCompile Include="nmutil\utf8str.cpp" />
+    <ClCompile Include="nmutil\valid.cpp" />
+    <ClCompile Include="samples\client\client.cpp" />
+    <ClCompile Include="samples\client\clutil.cpp" />
+    <ClCompile Include="samples\client\dbg.cpp" />
+    <ClCompile Include="samples\rdcert\rdcert.cpp" />
+    <ClCompile Include="samples\server\clutil.cpp" />
+    <ClCompile Include="samples\server\dbg.cpp" />
+    <ClCompile Include="samples\server\server.cpp" />
+    <ClCompile Include="samples\service\cconf.cpp" />
+    <ClCompile Include="samples\service\clutil.cpp" />
+    <ClCompile Include="samples\service\dbg.cpp" />
+    <ClCompile Include="samples\service\nmmgr.cpp" />
+    <ClCompile Include="samples\service\service.cpp" />
+    <ClCompile Include="samples\service\srvccall.cpp" />
+    <ClCompile Include="samples\service\srvcutil.cpp" />
+    <ClCompile Include="samples\service\taskbar.cpp" />
+    <ClCompile Include="t120\common\appcap.cpp" />
+    <ClCompile Include="t120\common\appenrol.cpp" />
+    <ClCompile Include="t120\common\capid.cpp" />
+    <ClCompile Include="t120\common\cntlist.cpp" />
+    <ClCompile Include="t120\common\hash.cpp" />
+    <ClCompile Include="t120\common\memory.cpp" />
+    <ClCompile Include="t120\common\ms_util.cpp" />
+    <ClCompile Include="t120\common\objkey.cpp" />
+    <ClCompile Include="t120\common\regkey.cpp" />
+    <ClCompile Include="t120\common\sesskey.cpp" />
+    <ClCompile Include="t120\common\t120dbg.cpp" />
+    <ClCompile Include="t120\mst120\alarm.cpp" />
+    <ClCompile Include="t120\mst120\appsap.cpp" />
+    <ClCompile Include="t120\mst120\arost.cpp" />
+    <ClCompile Include="t120\mst120\arostmgr.cpp" />
+    <ClCompile Include="t120\mst120\arostmsg.cpp" />
+    <ClCompile Include="t120\mst120\channel.cpp" />
+    <ClCompile Include="t120\mst120\cnpcoder.cpp" />
+    <ClCompile Include="t120\mst120\cnppdu.c" />
+    <ClCompile Include="t120\mst120\conf.cpp" />
+    <ClCompile Include="t120\mst120\conf2.cpp" />
+    <ClCompile Include="t120\mst120\conflist.cpp" />
+    <ClCompile Include="t120\mst120\connect.cpp" />
+    <ClCompile Include="t120\mst120\connpnts.cpp" />
+    <ClCompile Include="t120\mst120\control.cpp" />
+    <ClCompile Include="t120\mst120\crost.cpp" />
+    <ClCompile Include="t120\mst120\crostmgr.cpp" />
+    <ClCompile Include="t120\mst120\crostmsg.cpp" />
+    <ClCompile Include="t120\mst120\csap.cpp" />
+    <ClCompile Include="t120\mst120\cuserdta.cpp" />
+    <ClCompile Include="t120\mst120\datapkt.cpp" />
+    <ClCompile Include="t120\mst120\domain.cpp" />
+    <ClCompile Include="t120\mst120\ernccm.cpp" />
+    <ClCompile Include="t120\mst120\erncconf.cpp" />
+    <ClCompile Include="t120\mst120\erncgccc.cpp" />
+    <ClCompile Include="t120\mst120\erncglbl.cpp" />
+    <ClCompile Include="t120\mst120\erncvrsn.cpp" />
+    <ClCompile Include="t120\mst120\events.cpp" />
+    <ClCompile Include="t120\mst120\gcclog.cpp" />
+    <ClCompile Include="t120\mst120\gccpdu.c" />
+    <ClCompile Include="t120\mst120\gcontrol.cpp" />
+    <ClCompile Include="t120\mst120\icall.cpp" />
+    <ClCompile Include="t120\mst120\icall_in.cpp" />
+    <ClCompile Include="t120\mst120\ichnldat.cpp" />
+    <ClCompile Include="t120\mst120\iconf.cpp" />
+    <ClCompile Include="t120\mst120\imanager.cpp" />
+    <ClCompile Include="t120\mst120\imember.cpp" />
+    <ClCompile Include="t120\mst120\invoklst.cpp" />
+    <ClCompile Include="t120\mst120\mcsber.c" />
+    <ClCompile Include="t120\mst120\mcsdllif.cpp" />
+    <ClCompile Include="t120\mst120\mcslog.cpp" />
+    <ClCompile Include="t120\mst120\mcspdu.c" />
+    <ClCompile Include="t120\mst120\mcsuser.cpp" />
+    <ClCompile Include="t120\mst120\memmgr.cpp" />
+    <ClCompile Include="t120\mst120\netaddr.cpp" />
+    <ClCompile Include="t120\mst120\ogcccode.cpp" />
+    <ClCompile Include="t120\mst120\omcscode.cpp" />
+    <ClCompile Include="t120\mst120\packet.cpp" />
+    <ClCompile Include="t120\mst120\password.cpp" />
+    <ClCompile Include="t120\mst120\pktcoder.cpp" />
+    <ClCompile Include="t120\mst120\plgxprt.cpp" />
+    <ClCompile Include="t120\mst120\privchnl.cpp" />
+    <ClCompile Include="t120\mst120\privlist.cpp" />
+    <ClCompile Include="t120\mst120\randchnl.cpp" />
+    <ClCompile Include="t120\mst120\refcount.cpp" />
+    <ClCompile Include="t120\mst120\registry.cpp" />
+    <ClCompile Include="t120\mst120\regitem.cpp" />
+    <ClCompile Include="t120\mst120\sap.cpp" />
+    <ClCompile Include="t120\mst120\socket.cpp" />
+    <ClCompile Include="t120\mst120\spacket.cpp" />
+    <ClCompile Include="t120\mst120\t120app.cpp" />
+    <ClCompile Include="t120\mst120\token.cpp" />
+    <ClCompile Include="t120\mst120\tprtctrl.cpp" />
+    <ClCompile Include="t120\mst120\tprtsec.cpp" />
+    <ClCompile Include="t120\mst120\tptif.cpp" />
+    <ClCompile Include="t120\mst120\translat.cpp" />
+    <ClCompile Include="t120\mst120\user.cpp" />
+    <ClCompile Include="t120\mst120\userchnl.cpp" />
+    <ClCompile Include="t120\mst120\userdata.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="as\as16\rdas16.def" />
+    <None Include="as\as16\ut.asm" />
+    <None Include="as\cpi32\nmas.def" />
+    <None Include="as\dd\disp.def" />
+    <None Include="cert\rdmkcert.def" />
+    <None Include="dev\bin16\cl.def" />
+    <None Include="nmutil\i386\procid.asm" />
+    <None Include="t120\mkcommon.def" />
+    <None Include="t120\mst120\mst120.def" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="as\as16\rdas16.rc" />
+    <ResourceCompile Include="as\cpi32\nmas.rc" />
+    <ResourceCompile Include="as\dd\disp.rc" />
+    <ResourceCompile Include="cert\nmmkcert.rc" />
+    <ResourceCompile Include="h\version.rc" />
+    <ResourceCompile Include="samples\client\client.rc" />
+    <ResourceCompile Include="samples\rdcert\rdcert.rc" />
+    <ResourceCompile Include="samples\server\server.rc" />
+    <ResourceCompile Include="samples\service\service.rc" />
+    <ResourceCompile Include="t120\mst120\mst120.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <Midl Include="h\imsconf3.idl" />
+    <Midl Include="h\iplgxprt.idl" />
+    <Midl Include="samples\client\imsconf3.idl" />
+    <Midl Include="samples\server\imsconf3.idl" />
+    <Midl Include="samples\service\imsconf3.idl" />
+    <Midl Include="t120\mst120\imsconf3.idl" />
+    <Midl Include="t120\mst120\iplgxprt.idl" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="Windows-1252"?>
+<VisualStudioProject
+  ProjectType="Visual C++"
+  Version="7.00"
+  Name="drivers_net_ms_project"
+  ProjectGUID="{2501FEFB-E113-C81C-A049-AFD47518B469}"
+  SccProjectName=""
+  SccLocalPath=""
+  SccProvider=""
+  Keyword="MakeFileProj"
+>
+  <Platforms>
+    <Platform Name="Win32" />
+  </Platforms>
+  <Configurations>
+    <Configuration
+      Name="Debug|Win32"
+      OutputDirectory=".\\Debug"
+      IntermediateDirectory=".\\Debug"
+      ConfigurationType="0"
+      UseOfMFC="0"
+      ATLMinimizesCRunTimeLibraryUsage="FALSE">
+      <Tool
+        Name="VCNMakeTool"
+        BuildCommandLine="build -Z -F -I -f project.mk"
+        ReBuildCommandLine="build -Z -F -I -c -f project.mk"
+        CleanCommandLine="build -Z -F -I -u -f project.mk"
+        Output="drivers\net\ms\\project.bin"
+      />
+    </Configuration>
+    <Configuration
+      Name="Release|Win32"
+      OutputDirectory=".\\Release"
+      IntermediateDirectory=".\\Release"
+      ConfigurationType="0"
+      UseOfMFC="0"
+      ATLMinimizesCRunTimeLibraryUsage="FALSE">
+      <Tool
+        Name="VCNMakeTool"
+        BuildCommandLine="build -Z -F -I -f project.mk"
+        ReBuildCommandLine="build -Z -F -I -c -f project.mk"
+        CleanCommandLine="build -Z -F -I -u -f project.mk"
+        Output="drivers\net\ms\\project.bin"
+      />
+    </Configuration>
+  </Configurations>
+  <Files>
+    <Filter Name="Source" Filter="">
+      <File RelativePath="e100bex\e100.rc" />
+      <File RelativePath="e100bex\e100_557.h" />
+      <File RelativePath="e100bex\e100_def.h" />
+      <File RelativePath="e100bex\e100_equ.h" />
+      <File RelativePath="e100bex\e100_sup.h" />
+      <File RelativePath="e100bex\eeprom.c" />
+      <File RelativePath="e100bex\kd\e100kd.c" />
+      <File RelativePath="e100bex\kd\e100kd.def" />
+      <File RelativePath="e100bex\kd\e100kd.h" />
+      <File RelativePath="e100bex\kd\e100kd.rc" />
+      <File RelativePath="e100bex\mp.h" />
+      <File RelativePath="e100bex\mp_cmn.h" />
+      <File RelativePath="e100bex\mp_dbg.c" />
+      <File RelativePath="e100bex\mp_dbg.h" />
+      <File RelativePath="e100bex\mp_def.h" />
+      <File RelativePath="e100bex\mp_init.c" />
+      <File RelativePath="e100bex\mp_main.c" />
+      <File RelativePath="e100bex\mp_nic.c" />
+      <File RelativePath="e100bex\mp_nic.h" />
+      <File RelativePath="e100bex\mp_req.c" />
+      <File RelativePath="e100bex\offload.c" />
+      <File RelativePath="e100bex\offload.h" />
+      <File RelativePath="e100bex\physet.c" />
+      <File RelativePath="e100bex\precomp.h" />
+      <File RelativePath="e100bex\private\mp_pm.c" />
+      <File RelativePath="e100bex\routines.c" />
+      <File RelativePath="e100bex\testwmi\resource.h" />
+      <File RelativePath="e100bex\testwmi\testwmi.cpp" />
+      <File RelativePath="e100bex\testwmi\testwmi.h" />
+      <File RelativePath="e100bex\testwmi\testwmi.rc" />
+      <File RelativePath="e100bex\testwmi\wmicode.cpp" />
+      <File RelativePath="ne2000\card.c" />
+      <File RelativePath="ne2000\interrup.c" />
+      <File RelativePath="ne2000\keywords.h" />
+      <File RelativePath="ne2000\ne2000.c" />
+      <File RelativePath="ne2000\ne2000.rc" />
+      <File RelativePath="ne2000\ne2000hw.h" />
+      <File RelativePath="ne2000\ne2000sw.h" />
+      <File RelativePath="ne2000\precomp.h" />
+    </Filter>
+  </Files>
+</VisualStudioProject>
+

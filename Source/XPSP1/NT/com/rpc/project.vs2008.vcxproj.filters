@@ -1,0 +1,2412 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source">
+      <UniqueIdentifier>{7bc11572-9483-40bd-9b86-92d883281095}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="locator\client\autohand.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="locator\client\cbind.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="locator\client\mem.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="locator\client\nsiclnt.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="locator\client\nsimgmt.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="locator\client\nsisvr.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="locator\client\ntutil.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="locator\client\sbind.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="locator\client\startsvc.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="locator\client\util.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="locator\drt\c\drtc.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="locator\drt\c\drtc.orig.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="locator\drt\clean\main.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="locator\drt\clean\testclean.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="locator\drt\dynamic\exp.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="locator\drt\export\exp.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="locator\drt\inc\drtcom.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="locator\drt\lookup\lkp.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="locator\drt\s\drtp.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="locator\drt\s\drts.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="locator\drt\unexport\unexp.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="locator\nsserver\src\api.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="locator\nsserver\src\brodcast.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="locator\nsserver\src\debug.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="locator\nsserver\src\dsedit.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="locator\nsserver\src\dsqry.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="locator\nsserver\src\linklist.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="locator\nsserver\src\locator.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="locator\nsserver\src\mailslot.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="locator\nsserver\src\master.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="locator\nsserver\src\mutex.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="locator\nsserver\src\nt4confg.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="locator\nsserver\src\objects.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="locator\nsserver\src\respond.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="locator\nsserver\src\service.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="locator\nsserver\src\simplell.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="locator\nsserver\src\skiplist.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="locator\nsserver\src\switch.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="locator\nsserver\src\utils.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\analysis\analysis.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\analysis\arrayana.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\analysis\btana.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\analysis\opinfo.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\analysis\procana.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\analysis\ptrana.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\analysis\stana.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\analysis\typeana.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\codegen\arraygen.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\codegen\arrayndr.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\codegen\bindcls.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\codegen\bindndr.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\codegen\btgen.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\codegen\btndr.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\codegen\ccb.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\codegen\cgcls.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\codegen\cgdump.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\codegen\cgmain.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\codegen\cgobject.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\codegen\dtable.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\codegen\filecls.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\codegen\frmtreg.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\codegen\frmtstr.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\codegen\header.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\codegen\iid.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\codegen\ilanaly.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\codegen\ilbase.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\codegen\ilcore.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\codegen\ilctxt.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\codegen\ilreg.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\codegen\ilxlat.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\codegen\misccls.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\codegen\ndr64.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\codegen\ndrcls.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\codegen\netmon.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\codegen\output.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\codegen\output1.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\codegen\paddict.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\codegen\pickle.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\codegen\pipendr.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\codegen\proccls.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\codegen\procgen.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\codegen\procndr.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\codegen\ptrgen.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\codegen\ptrndr.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\codegen\pungent.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\codegen\resdict.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\codegen\resmgr.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\codegen\sdesc.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\codegen\stcls.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\codegen\stgen.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\codegen\stndr.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\codegen\szbuffer.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\codegen\treg.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\codegen\typegen.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\codegen\typendr.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\codegen\uniongen.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\codegen\unionndr.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\common\cmdutil.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\common\debug.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\common\errhndl.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\common\idict.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\common\mem.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\common\pragma.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\common\stream.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\driver\cmdana.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\driver\exec.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\driver\main.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\driver\ppcmd.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\expr\expr.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\expr\exprpr.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\expr\makexpr.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\front\acfattr.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\front\attrnode.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\front\copyto.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\front\data.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\front\dict.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\front\erep.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\front\filehndl.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\front\fldattr.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\front\gramutil.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\front\lex.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\front\lextable.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\front\lexutils.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\front\linenum.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\front\listhndl.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\front\main.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\front\mbcs.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\front\misc.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\front\miscnode.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\front\nkeyw.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\front\nodeskl.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\front\pass1.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\front\pass2.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\front\pass3.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\front\procnode.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\front\prttype.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\front\semantic.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\front\semutil.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\front\symtable.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\front\walkctxt.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\front\yypars.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\support\buffer.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\support\freelist.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\support\memory.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\typelib\implib.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\typelib\tlgen.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\typelib\tllist.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="midl\typelib\typelib.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndr20\amd64\stblsclt.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndr20\async.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndr20\asyncu.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndr20\attack.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndr20\auxilary.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndr20\bufsize.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndr20\cltcall.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndr20\cssup.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndr20\cvtf.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndr20\cvtg.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndr20\cvtglo.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndr20\cvtibm.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndr20\endian.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndr20\factory.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndr20\free.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndr20\fullptr.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndr20\global.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndr20\hndl.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndr20\i386\forward.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndr20\i386\stblsclt.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndr20\ia64\stblsclt.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndr20\iid.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndr20\memsize.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndr20\misc.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndr20\mrshl.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndr20\mrshlp.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndr20\mulsyntx.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndr20\pickle.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndr20\pipes.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndr20\pointerq.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndr20\proxy.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndr20\registry.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndr20\relmrl.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndr20\round.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndr20\rpcssm.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndr20\sh.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndr20\srvcall.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndr20\srvout.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndr20\stream.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndr20\stub.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndr20\testc.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndr20\tiutil.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndr20\typeinfo.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndr20\udt.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndr20\unmrshl.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndr20\unmrshlp.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndr64\async.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndr64\asyncu.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndr64\auxilary.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndr64\bufsize.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndr64\cltcall.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndr64\expr.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndr64\free.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndr64\global.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndr64\hndl.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndr64\memsize.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndr64\misc.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndr64\mrshl.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndr64\mulsyntx.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndr64\pickle64.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndr64\pipes.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndr64\pointer.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndr64\proxy.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndr64\relmrl.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndr64\srvcall.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndr64\srvout.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndr64\srvwrap.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndr64\unmrshl.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndrexts\jitdump\jitdump.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndrexts\ndrexts\basicinf.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndrexts\ndrexts\bufout.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndrexts\ndrexts\format.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndrexts\ndrexts\globals.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndrexts\ndrexts\ndrexts.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndrexts\ndrexts\orpcexts.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndrexts\ndrexts\orpcprt.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndrexts\ndrexts\print.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndrlib\ccontext.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndrlib\charconv.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndrlib\ctxcoll.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndrlib\dataconv.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndrlib\floatc.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndrlib\help.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndrlib\intconv.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndrlib\scontext.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndrmem\linklist.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndrmem\ndrmem.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ndrmem\rpcproxy.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="perf\common\async.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="perf\common\command.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="perf\common\io.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="perf\common\system.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="perf\context\context.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="perf\datatran\client\client.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="perf\datatran\dtcommon.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="perf\datatran\server\server.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="perf\local\local.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="perf\lpc\client\client.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="perf\lpc\server\server.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="perf\postmsg\client\client.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="perf\postmsg\server\server.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="perf\raw\client\client.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="perf\raw\common\dgnb.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="perf\raw\common\dgsccomn.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="perf\raw\common\nb.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="perf\raw\common\np.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="perf\raw\common\sccomn.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="perf\raw\common\scipx.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="perf\raw\common\sct.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="perf\raw\common\scudp.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="perf\raw\common\scx.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="perf\raw\server\server.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="perf\rawio\ioclnt.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="perf\rawio\iosvr.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="perf\rpcrt\client\client.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="perf\rpcrt\server\server.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="perf\scale\rtclnt.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="perf\scale\rtsvr.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="perf\splay\string.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="perf\splay\tstsplay.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="perf\syncmgr\syncclnt.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="perf\syncmgr\syncman.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="perf\workset\client\client.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="perf\workset\server\server.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rpccfg\rpccfg.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\charconv\charconv.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\charconv\convbvt.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\dbgcmd\dbgrpc.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\dbglib\cellutil.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\dbglib\dbginit.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\dbglib\dbgprint.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\dbglib\secname.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\dbglib\secutil.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\dbglib\svrutil.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\epmap\dbgsvr.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\epmap\epmap.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\epmap\mqmgr.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\epmap\util.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\epmap\worker.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\exts\nttrans.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\exts\rpcdbg.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\mtrt\async.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\mtrt\bcache.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\mtrt\binding.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\mtrt\bitset.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\mtrt\bufapi.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\mtrt\cellheap.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\mtrt\clntapip.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\mtrt\dcebind.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\mtrt\dcecclnt.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\mtrt\dcecmisc.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\mtrt\dcecmmn.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\mtrt\dcestrng.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\mtrt\dcesvr.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\mtrt\dcethunk.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\mtrt\dceuuid.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\mtrt\delaytab.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\mtrt\dgclnt.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\mtrt\dgpkt.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\mtrt\dgsvr.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\mtrt\dispatch.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\mtrt\dumpcert.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\mtrt\eeinfo.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\mtrt\epclnt.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\mtrt\epmapper.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\mtrt\epmgmt.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\mtrt\eventwrp.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\mtrt\gc.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\mtrt\handle.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\mtrt\hashtabl.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\mtrt\hndlsvr.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\mtrt\init.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\mtrt\linklist.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\mtrt\locks.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\mtrt\lpcclnt.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\mtrt\lpcsvr.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\mtrt\memory.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\mtrt\miscnt.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\mtrt\msgapi.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\mtrt\mutex.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\mtrt\osfclnt.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\mtrt\osfpcket.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\mtrt\osfsvr.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\mtrt\pipe.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\mtrt\principal.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\mtrt\protbind.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\mtrt\queue.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\mtrt\rpcobj.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\mtrt\rpcuuid.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\mtrt\sdict.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\mtrt\sdict2.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\mtrt\secclnt.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\mtrt\sinfoapi.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\mtrt\sset.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\mtrt\startsvc.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\mtrt\svrapip.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\mtrt\svrbind.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\mtrt\svrmgmt.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\mtrt\swmr.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\mtrt\testhlp.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\mtrt\threads.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\mtrt\tower.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\mtrt\uclnt.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\mtrt\usvr.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\mtrt\util.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\mtrt\uuidsup.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\trans\common\afd.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\trans\common\cmap.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\trans\common\complete.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\trans\common\cookie.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\trans\common\cotrans.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\trans\common\dgtrans.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\trans\common\hndlcach.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\trans\common\http2.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\trans\common\httpreg.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\trans\common\httprts.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\trans\common\httptran.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\trans\common\ipxname.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\trans\common\loader.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\trans\common\mq.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\trans\common\mqtrans.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\trans\common\muteximp.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\trans\common\nbtrans.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\trans\common\nptrans.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\trans\common\protocol.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\trans\common\regexp.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\trans\common\tower.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\trans\common\util.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\trans\common\whttpimp.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\trans\common\wsload.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\trans\common\wstrans.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\trans\rpcproxy\ecblist.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\trans\rpcproxy\filter.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\trans\rpcproxy\httpreg.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\trans\rpcproxy\memory.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\trans\rpcproxy\olist.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\trans\rpcproxy\regexp.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\trans\rpcproxy\registry.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\trans\rpcproxy\rpcisapi.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="runtime\trans\rpcproxy\server.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="tools\erec\ebase.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="tools\pg\gram.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="tools\pg\lexyy.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="tools\pg\main.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="tools\yacc\template\yypars.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="tools\yacc\util.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="tools\yacc\y1imp.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="tools\yacc\y2imp.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="tools\yacc\y3imp.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="tools\yacc\y4imp.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="tools\yacc\yacc.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="tools\yacc\yaoput.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="tools\yacc\yapack.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="tools\yacc\yarout.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="tools\yacc\yaryfl.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="tools\yacc\ycemty.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="tools\yacc\ychcpy.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="tools\yacc\ychfnd.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="tools\yacc\yclopt.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="tools\yacc\yclsur.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="tools\yacc\ycpact.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="tools\yacc\ycpfir.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="tools\yacc\ycpres.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="tools\yacc\ycpuni.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="tools\yacc\ycpycd.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="tools\yacc\ycstsh.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="tools\yacc\ydefin.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="tools\yacc\ydfout.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="tools\yacc\yerror.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="tools\yacc\yfdtyp.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="tools\yacc\yflset.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="tools\yacc\yfnact.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="tools\yacc\yg2gen.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="tools\yacc\yg2out.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="tools\yacc\ygin.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="tools\yacc\ygtnm.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="tools\yacc\ygttok.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="tools\yacc\yhdprd.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="tools\yacc\ynxti.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="tools\yacc\yosmry.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="tools\yacc\yothrs.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="tools\yacc\youtpt.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="tools\yacc\yprcft.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="tools\yacc\yprlok.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="tools\yacc\yptitm.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="tools\yacc\ysetup.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="tools\yacc\yskpcm.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="tools\yacc\ysmnam.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="tools\yacc\ystagn.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="tools\yacc\ystate.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="tools\yacc\ystin.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="tools\yacc\ystuni.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="tools\yacc\ysumry.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="tools\yacc\ywarry.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="tools\yacc\ywract.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="tools\yacc\ywritm.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="tools\yacc\ywstat.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="tools\yacc\yyless.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="tools\yacc\yypars.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="tools\yacc\yywrap.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="uuidgen\uuidfmt.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="uuidgen\uuidgen.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="locator\client\nsi.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="locator\client\nsiutil.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="locator\client\startsvc.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="locator\drt\inc\drt.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="locator\nsserver\inc\abstract.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="locator\nsserver\inc\api.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="locator\nsserver\inc\brodcast.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="locator\nsserver\inc\debug.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="locator\nsserver\inc\dsgbl.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="locator\nsserver\inc\globals.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="locator\nsserver\inc\linklist.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="locator\nsserver\inc\locator.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="locator\nsserver\inc\locquery.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="locator\nsserver\inc\mailslot.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="locator\nsserver\inc\master.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="locator\nsserver\inc\mutex.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="locator\nsserver\inc\objects.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="locator\nsserver\inc\simplell.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="locator\nsserver\inc\skiplist.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="locator\nsserver\inc\switch.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="locator\nsserver\inc\util.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="locator\nsserver\inc\var.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\analysis\allana.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\analysis\analysis.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\analysis\opinfo.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\analysis\optprop.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\codegen\allcls.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\codegen\arraycls.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\codegen\auxcls.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\codegen\becls.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\codegen\bindcls.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\codegen\btcls.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\codegen\ccb.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\codegen\cgcls.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\codegen\cgcommon.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\codegen\cgvisitor.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\codegen\dtable.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\codegen\filecls.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\codegen\fldcls.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\codegen\frmtreg.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\codegen\frmtstr.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\codegen\ilanaly.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\codegen\ilreg.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\codegen\ilxlat.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\codegen\misccls.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\codegen\ndrcls.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\codegen\output.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\codegen\paddict.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\codegen\pickle.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\codegen\proccls.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\codegen\ptrcls.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\codegen\resdef.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\codegen\resdict.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\codegen\resmgr.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\codegen\sdesc.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\codegen\stcls.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\codegen\treg.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\codegen\typecls.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\codegen\uact.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\codegen\unioncls.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\common\cmdana.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\common\common.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\common\errdb.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\common\errors.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\common\idict.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\common\midldebug.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\common\midlvers.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\common\nulldefs.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\common\stream.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\driver\cmdline.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\expr\expr.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\expr\makexpr.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\front\gramutil.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\front\lex.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\front\lextable.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\front\lexutils.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\front\mbcs.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\front\pragma.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\inc\acfattr.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\inc\acferr.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\inc\allnodes.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\inc\attrlist.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\inc\attrnode.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\inc\baduse.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\inc\buffer.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\inc\control.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\inc\dict.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\inc\ebase.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\inc\filehndl.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\inc\fldattr.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\inc\idlerr.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\inc\linenum.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\inc\listhndl.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\inc\mapset.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\inc\midl64types.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\inc\midlnode.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\inc\ndr64tkn.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\inc\ndrtypes.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\inc\nodeskl.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\inc\nulldefs.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\inc\operator.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\inc\prttype.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\inc\semantic.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\inc\stubgen.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\inc\symtable.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\inc\szbuffer.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\inc\textsub.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\inc\tlgen.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\inc\tokntbl.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\inc\walkctxt.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\support\freelist.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\typelib\tlcommon.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\typelib\tllist.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="midl\typelib\typelib.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ndr20\asyncndr.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ndr20\asyncu.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ndr20\attack.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ndr20\auxilary.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ndr20\bufsizep.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ndr20\cssup.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ndr20\cvt.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ndr20\cvtpvt.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ndr20\descrip.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ndr20\endianp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ndr20\fmtstr.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ndr20\freep.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ndr20\fullptr.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ndr20\hndl.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ndr20\interp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ndr20\interp2.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ndr20\memsizep.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ndr20\mrshlp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ndr20\mulsyntx.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ndr20\ndrole.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ndr20\ndrp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ndr20\ndrpall.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ndr20\picklep.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ndr20\pipendr.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ndr20\pointerq.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ndr20\rpcssm.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ndr20\tiutil.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ndr20\typegen.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ndr20\typeinfo.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ndr20\unmrshlp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ndr64\asyncu64.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ndr64\asyndr64.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ndr64\expr.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ndr64\hndl.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ndr64\ndrp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ndr64\pointer.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ndr64\precomp.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ndrexts\inc\ndrexts.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ndrexts\jitdump\jitdump.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ndrexts\ndrexts\basicinf.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ndrexts\ndrexts\bufout.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ndrexts\ndrexts\format.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ndrexts\ndrexts\ndrextsp.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ndrexts\ndrexts\ndrextsv.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ndrexts\ndrexts\orpcexts.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ndrexts\ndrexts\orpcprt.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ndrexts\ndrexts\print.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ndrlib\context.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ndrlib\ctxcoll.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ndrlib\ndrlibp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ndrlib\scontext.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ndrmem\linklist.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="perf\datatran\dtcommon.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="perf\inc\rpcperf.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="perf\lpc\lpctest.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="perf\postmsg\pmsgtest.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="perf\raw\client\client.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="perf\raw\inc\dgnb.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="perf\raw\inc\dgsccomn.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="perf\raw\inc\msipx.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="perf\raw\inc\nb.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="perf\raw\inc\np.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="perf\raw\inc\rawcom.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="perf\raw\inc\sccomn.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="perf\raw\inc\scipx.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="perf\raw\inc\sct.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="perf\raw\inc\scudp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="perf\raw\inc\scx.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="perf\raw\server\server.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="perf\rawio\ioclnt.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="perf\rawio\ioperf.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="perf\rawio\iosvr.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="perf\splay\splaytre.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="perf\splay\string.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\charconv\charconv.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\charconv\precomp.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\dbglib\dbglib.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\dbglib\precomp.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\epmap\dbgsvr.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\epmap\eptypes.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\epmap\local.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\epmap\mqcommon.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\exts\memory.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\exts\rpcexts.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\mtrt\align.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\mtrt\astub.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\mtrt\bcache.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\mtrt\binding.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\mtrt\bitset.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\mtrt\celldef.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\mtrt\cellheap.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\mtrt\compflag.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\mtrt\cryptimp.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\mtrt\dbgcomn.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\mtrt\delaytab.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\mtrt\dgclnt.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\mtrt\dgpkt.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\mtrt\dgsvr.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\mtrt\dispatch.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\mtrt\eeinfo.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\mtrt\epmap.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\mtrt\gc.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\mtrt\handle.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\mtrt\hashtabl.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\mtrt\hndlsvr.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\mtrt\interlck.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\mtrt\locks.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\mtrt\lpcclnt.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\mtrt\lpcpack.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\mtrt\lpcsvr.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\mtrt\mutex.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\mtrt\mutexwrp.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\mtrt\osfclnt.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\mtrt\osfpcket.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\mtrt\osfsvr.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\mtrt\pipe.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\mtrt\precomp.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\mtrt\protbind.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\mtrt\queue.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\mtrt\rpccfg.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\mtrt\rpcerr.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\mtrt\rpcerrp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\mtrt\rpcobj.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\mtrt\rpcqos.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\mtrt\rpcssp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\mtrt\rpctrans.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\mtrt\rpcuuid.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\mtrt\rpcx86.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\mtrt\sdict.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\mtrt\sdict2.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\mtrt\secclnt.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\mtrt\secsvr.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\mtrt\sset.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\mtrt\startsvc.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\mtrt\svrbind.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\mtrt\swmr.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\mtrt\sysinc.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\mtrt\testhlp.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\mtrt\thrdctx.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\mtrt\threads.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\mtrt\time.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\mtrt\twrproto.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\mtrt\twrtypes.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\mtrt\util.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\mtrt\uuidsup.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\mtrt\wmlum.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\trans\common\cookie.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\trans\common\cotrans.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\trans\common\dbg.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\trans\common\dgtrans.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\trans\common\hndlcach.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\trans\common\http2.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\trans\common\http2log.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\trans\common\httprts.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\trans\common\httptran.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\trans\common\ipxname.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\trans\common\loader.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\trans\common\mqtrans.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\trans\common\precomp.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\trans\common\protocol.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\trans\common\regexp.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\trans\common\tower.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\trans\common\trans.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\trans\common\util.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\trans\common\whttpimp.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\trans\common\wstrans.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\trans\common\wswrap.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\trans\rpcproxy\ecblist.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\trans\rpcproxy\filter.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\trans\rpcproxy\httpreg.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\trans\rpcproxy\olist.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\trans\rpcproxy\regexp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\trans\rpcproxy\registry.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="runtime\trans\rpcproxy\server.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="tools\erec\ebase.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="tools\pg\flexcom.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="tools\pg\flexskel.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="tools\pg\gram.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="tools\pg\lex.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="tools\yacc\dtxtrn.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="tools\yacc\fprot.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="tools\yacc\system.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="tools\yacc\y1.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="tools\yacc\y2.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="tools\yacc\y3.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="tools\yacc\y4.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="uuidgen\uuidfmt.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="locator\client\rpcns4.def">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ndr20\amd64\forward.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ndr20\amd64\stubless.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ndr20\i386\stubless.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ndr20\ia64\forward.s">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ndr20\ia64\stubless.s">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="perf\splay\splaytre.inl">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="runtime\exts\rpcdbg.def">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="runtime\trans\common\rpclt1.def">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="runtime\trans\rpcproxy\daytona\rpcproxy.def">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="runtime\trans\rpcproxy\rpcproxy.def">
+      <Filter>Source</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="locator\client\rpcns4.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="locator\nsserver\src\locator.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="midl\driver\midl.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="midl\front\midl.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="ndrexts\jitdump\jitdump.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="ndrexts\ndrexts\ndrexts.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="runtime\dbgcmd\dbgrpc.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="runtime\dll\rpcrt4.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="runtime\exts\rpcdbg.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="runtime\trans\common\rpclt1.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="runtime\trans\rpcproxy\rpcproxy.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="tools\erec\midleb.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="tools\pg\midlpg.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="tools\yacc\midlyacc.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="uuidgen\uuidgen.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Midl Include="locator\drt\idl\drt.idl">
+      <Filter>Source</Filter>
+    </Midl>
+    <Midl Include="locator\idl\loctoloc.idl">
+      <Filter>Source</Filter>
+    </Midl>
+    <Midl Include="locator\idl\nsiclt.idl">
+      <Filter>Source</Filter>
+    </Midl>
+    <Midl Include="locator\idl\nsicom.idl">
+      <Filter>Source</Filter>
+    </Midl>
+    <Midl Include="locator\idl\nsimgm.idl">
+      <Filter>Source</Filter>
+    </Midl>
+    <Midl Include="locator\idl\nsisvr.idl">
+      <Filter>Source</Filter>
+    </Midl>
+    <Midl Include="ndr20\oandr.idl">
+      <Filter>Source</Filter>
+    </Midl>
+    <Midl Include="perf\datatran\datatran.idl">
+      <Filter>Source</Filter>
+    </Midl>
+    <Midl Include="perf\rpcrt\rpcrt.idl">
+      <Filter>Source</Filter>
+    </Midl>
+    <Midl Include="perf\scale\rpcrt.idl">
+      <Filter>Source</Filter>
+    </Midl>
+    <Midl Include="perf\syncmgr\smgr.idl">
+      <Filter>Source</Filter>
+    </Midl>
+    <Midl Include="perf\workset\rpcws.idl">
+      <Filter>Source</Filter>
+    </Midl>
+    <Midl Include="runtime\rtifs\conv.idl">
+      <Filter>Source</Filter>
+    </Midl>
+    <Midl Include="runtime\rtifs\convc.idl">
+      <Filter>Source</Filter>
+    </Midl>
+    <Midl Include="runtime\rtifs\dbgidl.idl">
+      <Filter>Source</Filter>
+    </Midl>
+    <Midl Include="runtime\rtifs\eeinfo.idl">
+      <Filter>Source</Filter>
+    </Midl>
+    <Midl Include="runtime\rtifs\epmp.idl">
+      <Filter>Source</Filter>
+    </Midl>
+    <Midl Include="runtime\rtifs\mgmt.idl">
+      <Filter>Source</Filter>
+    </Midl>
+    <Midl Include="runtime\rtifs\mqmgr.idl">
+      <Filter>Source</Filter>
+    </Midl>
+    <Midl Include="runtime\rtifs\msconv.idl">
+      <Filter>Source</Filter>
+    </Midl>
+    <Midl Include="runtime\rtifs\nbase.idl">
+      <Filter>Source</Filter>
+    </Midl>
+  </ItemGroup>
+</Project>

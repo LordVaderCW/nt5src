@@ -1,0 +1,1233 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source">
+      <UniqueIdentifier>{82baedf7-1175-4d44-b195-5fbb337f3857}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="cdm\cdm.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="iuctl\detection.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="iuctl\evtmsgwnd.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="iuctl\iuctl.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="iuctl\iudl.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="iuctl\loadengine.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="iuctl\progresslistener.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="iuctl\selfupd.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="iuctl\stdafx.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="iuctl\update.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="iuctl\updatecompletelistener.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="iuengine\browse.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="iuengine\cdmi.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="iuengine\cdmp.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="iuengine\delexdl.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="iuengine\detect.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="iuengine\download.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="iuengine\engmain.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="iuengine\expression.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="iuengine\history.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="iuengine\install.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="iuengine\iuengine.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="iuengine\iuxml.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="iuengine\manifest.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="iuengine\setopsts.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="iuengine\sysspec.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="iuengine\v3applog.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="iuengine\wubios\acpi.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="iuengine\wubios\control.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="iuengine\wubios\debug.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="iuengine\wubios\smbios.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="lib\detect\findoem.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="lib\detect\osdet.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="lib\detect\osdetutl.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="lib\download\dlcache.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="lib\download\dlhttp.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="lib\download\dlutil.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="lib\download\download.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="lib\install\drvinst.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="lib\install\install.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="lib\logging\freelog.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="lib\logging\iulogger.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="lib\schemamisc\schemakeys.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="lib\schemamisc\schemamisc.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="lib\testkeys\wutestkeys.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="lib\trust\testtrust\testtrust.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="lib\trust\trust.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="lib\urlagent\urlagent.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="lib\urllogging\internet.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="lib\urllogging\test\testisconnected.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="lib\urllogging\urllogging.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="lib\util\bincompatible.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="lib\util\ensureacls.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="lib\util\fileutil.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="lib\util\memutil.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="lib\util\redirectutil.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="lib\util\regutil.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="lib\util\stringutil.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="lib\util\timeutil.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="lib\util\waitutil.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="lib\wusafefn\safecs.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="lib\wusafefn\safefile.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="lib\wusafefn\safelib.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="lib\wusafefn\safepath.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="lib\wusafefn\safereg.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="winupd\lib\sysinfo.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="winupd\wupdinfo\cathelp.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="winupd\wupdinfo\cruntime.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="winupd\wupdinfo\cwupd.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="winupd\wupdinfo\dlldatax.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="winupd\wupdinfo\stdafx.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="winupd\wupdinfo\wupdinfo.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="winupd\wupdmgr\wupdmgr.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuau\wuauclt\aucltcatalog.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuau\wuauclt\auinternals.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuau\wuauclt\cltdebug.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuau\wuauclt\customlb.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuau\wuauclt\customlbacc.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuau\wuauclt\dialogs.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuau\wuauclt\installcallback.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuau\wuauclt\promptuserdlg.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuau\wuauclt\reminder.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuau\wuauclt\settingsdlg.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuau\wuauclt\trayicon.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuau\wuauclt\wrkthread.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuau\wuauclt\wuauclt.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuau\wuaueng\aucatalog.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuau\wuaueng\aucpl.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuau\wuaueng\audownload.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuau\wuaueng\aueventlog.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuau\wuaueng\ausens.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuau\wuaueng\auservinternals.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuau\wuaueng\ausessions.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuau\wuaueng\auxml.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuau\wuaueng\caustate.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuau\wuaueng\muiutil.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuau\wuaueng\prsheet.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuau\wuaueng\register.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuau\wuaueng\selfupdate.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuau\wuaueng\service.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuau\wuaueng\statusping.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuau\wuaueng\tscompat.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuau\wuaueng\updates.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuau\wuaueng\wuaueng.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuau\wuaulib\aubasecatalog.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuau\wuaulib\aucompat.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuau\wuaulib\audirectory.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuau\wuaulib\auwait.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuau\wuaulib\cfreg.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuau\wuaulib\debug.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuau\wuaulib\helpers.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuau\wuaulib\itemlist.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuau\wuaulib\platform.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuau\wuaulib\xmllog.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuau\wuauserv\wuauserv.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuv3\cdm\cdm.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuv3\cdm\cdmau\cdmau.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuv3\cdm\cdmp.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuv3\cdm\testcdm\testcdm.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuv3\cdmlib\bucket.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuv3\cdmlib\calccrc.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuv3\cdmlib\diamond.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuv3\cdmlib\download.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuv3\cdmlib\drvinfo.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuv3\cdmlib\findoem.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuv3\cdmlib\log.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuv3\cdmlib\newtrust.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuv3\cdmlib\usecrc.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuv3\osdet\osdet.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuv3\wsdu\wsdu\fdi.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuv3\wsdu\wsdu\log.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuv3\wsdu\wsdu\wsdu.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuv3\wsdu\wsdueng\download.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuv3\wsdu\wsdueng\dudriver.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuv3\wsdu\wsdueng\fdi.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuv3\wsdu\wsdueng\log.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuv3\wsdu\wsdueng\multiszarray.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuv3\wsdu\wsdueng\v3server.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuv3\wsdu\wsdueng\wsdueng.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuv3\wudetect\40bitsecurity.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuv3\wudetect\atol.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuv3\wudetect\detection.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuv3\wudetect\expression.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuv3\wudetect\filever.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuv3\wudetect\regkeybinary.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuv3\wudetect\regkeyexists.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuv3\wudetect\regkeysubstr.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuv3\wudetect\regkeyversion.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuv3\wudetect\utils2.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuv3\wudetect\wudetect.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuv3\wuv3\applog.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuv3\wuv3\cbitmask.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuv3\wuv3\ccatalog.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuv3\wuv3\cstate.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuv3\wuv3\cwudload.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuv3\wuv3\debug.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuv3\wuv3\locstr.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuv3\wuv3\selection.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuv3\wuv3\speed.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuv3\wuv3\string.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuv3\wuv3\util.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuv3\wuv3\version.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuv3\wuv3\wufix.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuv3\wuv3\wuvar.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuv3\wuv3is\autoupd.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuv3\wuv3is\callback.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuv3\wuv3is\ccdm.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuv3\wuv3is\cv3.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuv3\wuv3is\detect.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuv3\wuv3is\history.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuv3\wuv3is\install.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuv3\wuv3is\printers.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuv3\wuv3is\progress.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuv3\wuv3is\safearr.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuv3\wuv3is\stdafx.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuv3\wuv3is\template.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuv3\wuv3is\testctl\testctl.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wuv3\wuv3is\wuv3is.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="cdm\cdm.def">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="iuctl\iuctl.def">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="iuengine\iuengine.def">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="iuengine\wubios\main.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="winupd\wupdinfo\wupdinfo.def">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="winupd\wupdinfo\wupdinfops.def">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="wuau\wuaueng\wuaueng.def">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="wuau\wuauserv\wuauserv.def">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="wuv3\cdm\cdm.def">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="wuv3\osdet\osdet.def">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="wuv3\wsdu\wsdu\wsdu.def">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="wuv3\wsdu\wsdueng\wsdueng.def">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="wuv3\wudetect\wudetect.def">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="wuv3\wuv3is\wuv3is.def">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="wuv3\wuv3is\wuv3isps.def">
+      <Filter>Source</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="cdm\cdm.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="cdm\version.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="iuctl\iuctl.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="iuctl\version.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="iuengine\iuengine.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="iuengine\version.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="lib\urllogging\test\testisconnected.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="lib\urllogging\test\version.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="winupd\wupdinfo\version.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="winupd\wupdinfo\wupdinfo.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="winupd\wupdmgr\infostub.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="winupd\wupdmgr\res.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="winupd\wupdmgr\version.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="wuau\wuauclt\contents.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="wuau\wuauclt\version.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="wuau\wuauclt\wuauclt.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="wuau\wuaueng\version.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="wuau\wuaueng\wuaueng.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="wuau\wuauserv\version.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="wuv3\cdm\cdm.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="wuv3\cdm\version.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="wuv3\osdet\osdet.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="wuv3\osdet\version.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="wuv3\wsdu\wsdu\version.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="wuv3\wsdu\wsdu\wsdu.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="wuv3\wsdu\wsdueng\version.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="wuv3\wsdu\wsdueng\wsdueng.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="wuv3\wudetect\version.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="wuv3\wuv3is\version.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="wuv3\wuv3is\wuv3is.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="inc\acpitabl.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\asptlb.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\diamond.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\dllite.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\download.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\fileutil.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\freelog.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\install.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\iu.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\iucommon.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\iuprogress.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\loadengine.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\logging.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\memutil.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\mistsafe.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\osdet.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\redirectutil.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\regutil.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\safefile.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\safefunc.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\safereg.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\schemakeys.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\schemamisc.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\smbios.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\stringutil.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\timeutil.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\trust.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\urlagent.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\urllogging.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\waitutil.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\wubios.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\wuiutest.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\wusafefn.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\wutestkeys.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\wuverp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="iuctl\detection.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="iuctl\evtmsgwnd.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="iuctl\iuctlcp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="iuctl\iudl.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="iuctl\progresslistener.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="iuctl\resource.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="iuctl\selfupd.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="iuctl\stdafx.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="iuctl\update.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="iuctl\updatecompletelistener.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="iuengine\browse.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="iuengine\cdmp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="iuengine\expression.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="iuengine\history.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="iuengine\iuengine.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="iuengine\iuxml.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="iuengine\v3applog.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="iuengine\wubios\inc\basedef.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="iuengine\wubios\inc\configmg.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="iuengine\wubios\inc\poppack.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="iuengine\wubios\inc\pshpack1.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="iuengine\wubios\inc\vmm.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="iuengine\wubios\inc\vmmreg.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="iuengine\wubios\inc\vwin32.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="iuengine\wubios\inc\vxdwraps.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="iuengine\wubios\wubiosp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="lib\download\dlcache.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="lib\download\dlutil.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="lib\trust\stdafx.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="lib\trust\trustpriv.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="lib\wusafefn\stdafx.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="winupd\include\sysinfo.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="winupd\wupdinfo\cathelpp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="winupd\wupdinfo\cruntime.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="winupd\wupdinfo\cwupd.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="winupd\wupdinfo\dlldatax.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="winupd\wupdinfo\resource.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="winupd\wupdinfo\stdafx.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="winupd\wupdmgr\resource.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="winupd\wupdmgr\stubexe.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuau\inc\aubasecatalog.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuau\inc\aucatitem.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuau\inc\aucompat.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuau\inc\aucomres.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuau\inc\audirectory.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuau\inc\aumsgs.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuau\inc\auregkeys.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuau\inc\ausvc.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuau\inc\auwait.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuau\inc\link.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuau\inc\wuaustate.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuau\wuauclt\aucltcatalog.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuau\wuauclt\auinternals.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuau\wuauclt\cltdebug.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuau\wuauclt\customlb.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuau\wuauclt\customlbacc.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuau\wuauclt\pch.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuau\wuauclt\promptuserdlg.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuau\wuauclt\resource.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuau\wuauclt\wrkthread.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuau\wuauclt\wuauclt.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuau\wuaueng\aucatalog.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuau\wuaueng\aucpl.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuau\wuaueng\audownload.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuau\wuaueng\aueventlog.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuau\wuaueng\ausens.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuau\wuaueng\auservinternals.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuau\wuaueng\ausessions.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuau\wuaueng\auxml.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuau\wuaueng\caustate.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuau\wuaueng\cauwait.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuau\wuaueng\muiutil.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuau\wuaueng\pch.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuau\wuaueng\prsheet.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuau\wuaueng\resource.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuau\wuaueng\service.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuau\wuaueng\tscompat.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuau\wuaueng\updates.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuau\wuaueng\wuaueng.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuau\wuaulib\criticalfixreg.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuau\wuaulib\pch.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuau\wuaulib\wuaulib.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuv3\cdm\cdmp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuv3\cdminc\ar.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuv3\cdminc\bucket.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuv3\cdminc\cdm.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuv3\cdminc\diamond.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuv3\cdminc\download.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuv3\cdminc\drvinfo.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuv3\cdminc\filecrc.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuv3\cdminc\findoem.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuv3\cdminc\log.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuv3\cdminc\newtrust.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuv3\cdminc\osdet.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuv3\cdminc\try_catch.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuv3\cdminc\wustl.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuv3\cdminc\wuv3cdm.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuv3\cdmlib\cdmlibp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuv3\inc\applog.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuv3\inc\autoupd.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuv3\inc\bstr.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuv3\inc\cbitmask.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuv3\inc\ccatalog.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuv3\inc\ccdm.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuv3\inc\cstate.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuv3\inc\cwudload.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuv3\inc\debug.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuv3\inc\locstr.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuv3\inc\selection.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuv3\inc\servpaus.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuv3\inc\speed.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuv3\inc\v3stdlib.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuv3\inc\varray.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuv3\inc\wuerror.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuv3\inc\wuv3.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuv3\inc\wuv3ctl.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuv3\inc\wuv3sys.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuv3\wsdu\wsdu\dynamic.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuv3\wsdu\wsdu\log.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuv3\wsdu\wsdu\wsdu.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuv3\wsdu\wsdueng\dudriver.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuv3\wsdu\wsdueng\dynamic.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuv3\wsdu\wsdueng\log.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuv3\wsdu\wsdueng\multiszarray.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuv3\wsdu\wsdueng\v3server.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuv3\wsdu\wsdueng\wsdueng.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuv3\wudetect\detdlls.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuv3\wudetect\detection.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuv3\wudetect\expression.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuv3\wudetect\utils2.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuv3\wudetect\wudetect.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuv3\wuv3is\callback.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuv3\wuv3is\cv3.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuv3\wuv3is\detect.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuv3\wuv3is\history.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuv3\wuv3is\install.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuv3\wuv3is\printers.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuv3\wuv3is\progress.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuv3\wuv3is\resource.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuv3\wuv3is\safearr.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuv3\wuv3is\stdafx.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuv3\wuv3is\template.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wuv3\wuv3is\winres.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <Midl Include="iuctl\iuctl.idl">
+      <Filter>Source</Filter>
+    </Midl>
+    <Midl Include="winupd\wupdinfo\wupdinfo.idl">
+      <Filter>Source</Filter>
+    </Midl>
+    <Midl Include="wuau\wuaueng\wuauengi.idl">
+      <Filter>Source</Filter>
+    </Midl>
+    <Midl Include="wuv3\wuv3is\wuv3is.idl">
+      <Filter>Source</Filter>
+    </Midl>
+  </ItemGroup>
+</Project>

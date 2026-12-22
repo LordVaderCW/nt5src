@@ -1,0 +1,1734 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source">
+      <UniqueIdentifier>{b0c51073-5dd4-4978-bc0a-738683b13a1a}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="breakin\breakin.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="condbg\conio.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="condbg\engine.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="condbg\ini.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="condbg\main.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="condbg\pch.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="dbg-common\cab.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="dbg-common\cmnutil.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="dbg-common\dhhelp.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="dbg-common\dllimp.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="dbg-common\float10.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="dbg-common\ntnative.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="dbg-common\pparse.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="dbgrpc\dbgrpc.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="dbgrpc\portio.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="dbgrpc\schan.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="dbgrpc\trans.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="dbgsrv\dbgsrv.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="dbgsvc\dbgsvc.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="drwatson\browse.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="drwatson\controls.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="drwatson\debug.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="drwatson\drwtsn32.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="drwatson\error.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="drwatson\eventlog.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="drwatson\log.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="drwatson\notify.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="drwatson\pch.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="drwatson\process.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="drwatson\registry.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="drwatson\ui.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="drwatson\util.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="dumpchk\dumpchk.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="dumpconv\exe\dumpconv.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="dumpconv\exe\parsetables.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="dumpconv\lib\convert.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="dumpconv\lib\data.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="dumpexam\dumpexam.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="excepmon\emshell\automaticsessdlg.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="excepmon\emshell\connectiondlg.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="excepmon\emshell\emlistctrl.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="excepmon\emshell\emoptions.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="excepmon\emshell\emshell.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="excepmon\emshell\emshelldoc.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="excepmon\emshell\emshellview.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="excepmon\emshell\genlistctrl.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="excepmon\emshell\mainfrm.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="excepmon\emshell\msinfodlg.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="excepmon\emshell\propertiesdlg.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="excepmon\emshell\proppagedumpfiles.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="excepmon\emshell\proppagegeneral.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="excepmon\emshell\proppagegenlogdump.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="excepmon\emshell\proppagelogfiles.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="excepmon\emshell\readlogsdlg.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="excepmon\emshell\remotesessdlg.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="excepmon\emshell\stdafx.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="excepmon\emsvc\email.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="excepmon\emsvc\emdebugsession.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="excepmon\emsvc\emfile.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="excepmon\emsvc\emmanager.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="excepmon\emsvc\emsvc.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="excepmon\emsvc\evenhand.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="excepmon\emsvc\genlog.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="excepmon\emsvc\kwa.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="excepmon\emsvc\notify.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="excepmon\emsvc\processes.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="excepmon\emsvc\rwfile.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="excepmon\emsvc\sessmgr.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="excepmon\emsvc\sessthrd.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="excepmon\emsvc\stdafx.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="excepmon\emsvc\trace.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="exts\eng\engexts\engexts.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="exts\eng\test\test.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="exts\extdll\ext.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="exts\extdll\extapis.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="exts\extsdll\atom.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="exts\extsdll\critsect.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="exts\extsdll\dlls.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="exts\extsdll\exts.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="exts\extsdll\gflagext.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="exts\extsdll\heap.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="exts\extsdll\heapfind.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="exts\extsdll\heapleak.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="exts\extsdll\heappagx.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="exts\extsdll\help.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="exts\extsdll\image.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="exts\extsdll\kuser.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="exts\extsdll\peb.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="exts\extsdll\psr.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="exts\extsdll\sddump.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="exts\extsdll\util.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="exts\extsdll\verifier.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="exts\kextdll\bugcheck.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="exts\kextdll\kext.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="exts\kextdll\mts.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="exts\kextdll\pci.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="exts\kextdll\physical.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="exts\kextdll\pooltag.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="exts\uextdll\handle.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="exts\uextdll\uext.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="exts\uextdll\vmem.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ia64tools\decem\build\tree_builder.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ia64tools\decem\decision_tree.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ia64tools\decem\decoder.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ia64tools\iel\iel.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ia64tools\iel\iel_glob.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ia64tools\iel\iel_ver.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="imagehlp\_qsort.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="imagehlp\amd64lib\fakeit.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="imagehlp\bind.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="imagehlp\bindi.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="imagehlp\binplace.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="imagehlp\certify.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="imagehlp\checkfix.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="imagehlp\checksum.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="imagehlp\copypdb.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="imagehlp\copypdbx.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="imagehlp\crt.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="imagehlp\dbgdump.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="imagehlp\dbgexts.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="imagehlp\dbh.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="imagehlp\debug.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="imagehlp\dia.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="imagehlp\dice.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="imagehlp\dload.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="imagehlp\dumpsym.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="imagehlp\editsym.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="imagehlp\ext.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="imagehlp\fecache.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="imagehlp\findreg.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="imagehlp\globals.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="imagehlp\imagecfg.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="imagehlp\imagechk.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="imagehlp\imagedir.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="imagehlp\imagehlp.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="imagehlp\imhlptst.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="imagehlp\impchk.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="imagehlp\linesym.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="imagehlp\map.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="imagehlp\mapdebug.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="imagehlp\mapdebugtst.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="imagehlp\msvcrtp.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="imagehlp\rebase.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="imagehlp\rebasei.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="imagehlp\removesym\removesym.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="imagehlp\smashlck.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="imagehlp\splitsym.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="imagehlp\splitsymi.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="imagehlp\splitsymx.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="imagehlp\stripcv.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="imagehlp\symbols.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="imagehlp\symchk.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="imagehlp\sympriv.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="imagehlp\symutil.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="imagehlp\symutilx.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="imagehlp\tracepdb.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="imagehlp\undname.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="imagehlp\upddbg.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="imagehlp\upddbgi.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="imagehlp\userdump.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="imagehlp\verfix.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="imagehlp\vwndia64.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="imagehlp\walk.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="imagehlp\walkalp.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="imagehlp\walkamd64.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="imagehlp\walki64.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="imagehlp\walkx86.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="imagehlp\whackdbg.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="imagehlp\wppfmt.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="minidump\gen.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="minidump\imagedir.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="minidump\impl.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="minidump\minidump.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="minidump\nt4.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="minidump\ntx.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="minidump\wce.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="minidump\win.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ntdbgsrv\dbgsrv.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ntsd64\addr.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ntsd64\alpha_asm.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ntsd64\alpha_dis.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ntsd64\alpha_optable.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ntsd64\alpha_reg.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ntsd64\amd64_dis.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ntsd64\amd64_reg.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ntsd64\brkpt.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ntsd64\callback.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ntsd64\dbgadv.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ntsd64\dbgclt.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ntsd64\dbgctrl.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ntsd64\dbgdata.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ntsd64\dbgkdapi.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ntsd64\dbgkdtrans.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ntsd64\dbgreg.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ntsd64\dbgsym.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ntsd64\dbgsys.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ntsd64\dump.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ntsd64\dumpwrite.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ntsd64\event.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ntsd64\exts.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ntsd64\i386_asm.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ntsd64\i386_asmexp.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ntsd64\i386_asmtpl.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ntsd64\i386_dis.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ntsd64\i386_reg.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ntsd64\ia64_asm.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ntsd64\ia64_dis.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ntsd64\ia64_reg.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ntsd64\instr.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ntsd64\machine.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ntsd64\mcache.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ntsd64\memcmd.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ntsd64\mmap.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ntsd64\ntalias.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ntsd64\ntcmd.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ntsd64\ntexpr.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ntsd64\ntsrc.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ntsd64\ntsym.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ntsd64\procthrd.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ntsd64\register.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ntsd64\rpc_dbgeng.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ntsd64\splay.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ntsd64\stepgo.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ntsd64\stkwalk.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ntsd64\symtype.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ntsd64\target.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ntsd64\util.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ntsd64\vdm.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtlist\rtlist.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="samples\adp_ext\adp_ext.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="samples\adp_ext\dbgexts.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="samples\dumpstk\dumpstk.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="samples\dumpstk\out.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="samples\exts\dbgexts.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="samples\exts\exts.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="samples\healer\healer.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="samples\healer\test\healtest.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="samples\simplext\exts.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="samples\simplext\simple.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="savedump\erdirty.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="savedump\erwatch.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="savedump\savedump.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="setup\msisetup.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="snapshot\snapshot.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="snapshot\test\testsnap.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="symsrv\symsrv\dload.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="symsrv\symsrv\globals.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="symsrv\symsrv\inet.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="symsrv\symsrv\symsrv.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="symsrv\symstore\msvcrtp.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="symsrv\symstore\symstore.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="symsrv\symstore\symutil.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="symtodbg\cvtodbg\cvtodbg.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="symtodbg\matchsym\matchsym.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="symtodbg\matchsym\symres.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="symtodbg\symcvt\cofftocv.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="symtodbg\symcvt\cvcommon.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="symtodbg\symcvt\file.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="symtodbg\symcvt\symcvt.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="symtodbg\symcvt\symtocv.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="symtodbg\symedit\symedit.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="windbg\arrange.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="windbg\callswin.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="windbg\cmdwin.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="windbg\cmnwin.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="windbg\cwcreate.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="windbg\docwin.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="windbg\dualwin.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="windbg\engine.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="windbg\format.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="windbg\memopts.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="windbg\memwin.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="windbg\menu.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="windbg\miscdbg.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="windbg\prcdlg.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="windbg\prcmain.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="windbg\statebuf.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="windbg\status.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="windbg\toolbar.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="windbg\util.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="windbg\windbg.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="windbg\wrkspace.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="breakin\breakin.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="condbg\cdb\cdb.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="condbg\i386kd\i386kd.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="condbg\ia64kd\ia64kd.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="condbg\kd\kd.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="condbg\ntsd\ntsd.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="dbgsrv\dbgsrv.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="drwatson\drwatson.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="dumpchk\dumpchk.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="dumpconv\exe\dumpconv.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="dumpexam\dumpexam.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="excepmon\emshell\emshell.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="excepmon\emsvc\emsvc.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="exts\extdll\ext.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="exts\extsdll\exts.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="exts\kextdll\kext.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="exts\uextdll\uext.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="ia64tools\decem\decoder.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="imagehlp\bind.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="imagehlp\binplace.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="imagehlp\certify.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="imagehlp\checkfix.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="imagehlp\dbgdump.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="imagehlp\dbghelp.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="imagehlp\dbh.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="imagehlp\dumpsym.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="imagehlp\editsym.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="imagehlp\imagecfg.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="imagehlp\imagechk.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="imagehlp\imagehlp.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="imagehlp\imhlptst.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="imagehlp\impchk.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="imagehlp\mapdebugtst.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="imagehlp\rebase.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="imagehlp\removesym\removesym.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="imagehlp\smashlck.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="imagehlp\splitsym.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="imagehlp\stripcv.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="imagehlp\symchk.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="imagehlp\tracepdb.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="imagehlp\undname.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="imagehlp\upddbg.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="imagehlp\verfix.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="minidump\minidump.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="ntdbgsrv\dbgsrv.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="ntsd64\dbgeng.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="rtlist\rtlist.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="samples\adp_ext\adp_ext.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="samples\exts\dbgexts.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="samples\simplext\simple.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="savedump\res.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="setup\msisetup.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="snapshot\snapshot.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="symsrv\symsrv\symsrv.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="symsrv\symstore\symstore.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="symtodbg\cvtodbg\cvtodbg.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="symtodbg\matchsym\matchsym.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="symtodbg\symcvt\symcvt.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="symtodbg\symedit\symedit.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="windbg\windbg.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="condbg\conio.hpp">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="condbg\engine.hpp">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="condbg\ini.hpp">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="condbg\main.hpp">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="dbg-common\cmnutil.hpp">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="dbg-common\cvconst.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="dbg-common\dbgimage.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="dbg-common\dbgver.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="dbg-common\dbhpriv.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="dbg-common\dhhelp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="dbg-common\dhtopics.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="dbg-common\dllimp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="dbg-common\emver.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="dbg-common\float10.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="dbg-common\ntnative.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="dbg-common\pch.hpp">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="dbg-common\pparse.hpp">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="dbg-common\wcecompat.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="dbgrpc\dbgrpc.hpp">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="dbgrpc\pch.hpp">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="dbgrpc\portio.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="dbgsvc\dbgsvc.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="dbgsvc\dbgsvc.hpp">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="dbgsvc\pch.hpp">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="drwatson\drwatson.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="drwatson\proto.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="drwatson\resource.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="excepmon\emshell\automaticsessdlg.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="excepmon\emshell\connectiondlg.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="excepmon\emshell\emlistctrl.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="excepmon\emshell\emobjdef.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="excepmon\emshell\emoptions.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="excepmon\emshell\emshell.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="excepmon\emshell\emshelldoc.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="excepmon\emshell\emshellview.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="excepmon\emshell\genlistctrl.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="excepmon\emshell\mainfrm.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="excepmon\emshell\msinfodlg.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="excepmon\emshell\propertiesdlg.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="excepmon\emshell\proppagedumpfiles.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="excepmon\emshell\proppagegeneral.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="excepmon\emshell\proppagegenlogdump.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="excepmon\emshell\proppagelogfiles.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="excepmon\emshell\readlogsdlg.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="excepmon\emshell\remotesessdlg.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="excepmon\emshell\resource.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="excepmon\emshell\stdafx.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="excepmon\emsvc\emdebugsession.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="excepmon\emsvc\emerr.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="excepmon\emsvc\emfile.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="excepmon\emsvc\emmanager.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="excepmon\emsvc\evenhand.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="excepmon\emsvc\genlog.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="excepmon\emsvc\notify.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="excepmon\emsvc\processes.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="excepmon\emsvc\resource.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="excepmon\emsvc\rwfile.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="excepmon\emsvc\stdafx.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="excepmon\emsvc\svcobjdef.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="excepmon\emsvc\trace.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="excepmon\include\gencriticalsection.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="excepmon\include\genlistctrl.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="excepmon\include\genobjdef.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="excepmon\include\genparse.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="excepmon\include\genthread.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="excepmon\include\sahlp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="exdi\exdi.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="exdi\exdi_x86_64.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="exts\eng\engexts\engexts.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="exts\extdll\precomp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="exts\extsdll\heap.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="exts\extsdll\precomp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="exts\kextdll\bugcheck.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="exts\kextdll\kextfn.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="exts\kextdll\pci.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="exts\kextdll\pcskthw.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="exts\kextdll\precomp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="exts\uextdll\precomp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ia64tools\decem\build\dec_priv_col.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ia64tools\decem\build\decision_tree.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ia64tools\decem\build\tree.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ia64tools\decem\decoder.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ia64tools\decem\decoder_priv.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ia64tools\decem\frmt_mac.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ia64tools\include\em.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ia64tools\include\em_perl.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ia64tools\include\em_tools.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ia64tools\include\emdb_types.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ia64tools\include\iel.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="imagehlp\checksum.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="imagehlp\ext.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="imagehlp\fecache.hpp">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="imagehlp\globals.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="imagehlp\pdbp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="imagehlp\private.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="imagehlp\splitsymx.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="imagehlp\symbols.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="imagehlp\symutil.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="imagehlp\vc\cvexefmt.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="imagehlp\vc\cvinfo.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="imagehlp\vc\cvtypes.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="imagehlp\vc\dia2.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="imagehlp\vc\diacreate.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="imagehlp\vc\diacreate_int.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="imagehlp\vc\exe_vxd.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="imagehlp\vc\pdb.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="imagehlp\vc\sapi.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="imagehlp\vc\shapi.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="imagehlp\vc\sherror.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="imagehlp\vc\types.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="imagehlp\wppfmt.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="minidump\dbghelp\mprivate.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="minidump\gen.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="minidump\impl.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="minidump\libonly\mprivate.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="minidump\mdump.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="minidump\minidump.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="minidump\nt4.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="minidump\nt4p.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="minidump\ntx.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="minidump\pch.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="minidump\platform.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="minidump\wce.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="minidump\win.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ntsd64\addr.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ntsd64\alpha_dis.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ntsd64\alpha_mach.hpp">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ntsd64\alpha_optable.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ntsd64\alpha_reg.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ntsd64\alpha_strings.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ntsd64\amd64_mach.hpp">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ntsd64\amd64_reg.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ntsd64\brkpt.hpp">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ntsd64\callback.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ntsd64\dbgclt.hpp">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ntsd64\dbgkdapi.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ntsd64\dbgkdtrans.hpp">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ntsd64\dbgsym.hpp">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ntsd64\dump.hpp">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ntsd64\event.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ntsd64\exts.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ntsd64\i386_asm.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ntsd64\i386_dis.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ntsd64\i386_mach.hpp">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ntsd64\i386_reg.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ntsd64\ia64_dis.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ntsd64\ia64_mach.hpp">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ntsd64\ia64_reg.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ntsd64\instr.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ntsd64\machine.hpp">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ntsd64\mcache.hpp">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ntsd64\memcmd.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ntsd64\mmap.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ntsd64\ntalias.hpp">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ntsd64\ntcmd.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ntsd64\ntexpr.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ntsd64\ntsdp.hpp">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ntsd64\ntsdtok.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ntsd64\ntsrc.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ntsd64\ntsym.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ntsd64\procthrd.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ntsd64\register.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ntsd64\stepgo.hpp">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ntsd64\stkwalk.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ntsd64\symtype.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ntsd64\target.hpp">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ntsd64\util.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ntsd64\vdm.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="samples\adp_ext\dbgexts.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="samples\dumpstk\out.hpp">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="samples\exts\dbgexts.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="samples\simplext\simple.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="savedump\erdirty.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="savedump\erwatch.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="savedump\savedump.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="setup\resource.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="symsrv\symsrv.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="symsrv\symsrv\symsrvp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="symsrv\symstore\inc\pdb.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="symsrv\symstore\symutil.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="symtodbg\include\cv.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="symtodbg\include\cvcommon.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="symtodbg\include\cvexefmt.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="symtodbg\include\cvinfo.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="symtodbg\include\strings.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="symtodbg\include\symcvt.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="symtodbg\matchsym\symdef.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="symtodbg\matchsym\symres.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="windbg\callswin.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="windbg\cmdwin.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="windbg\cmnwin.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="windbg\dialogs.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="windbg\docwin.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="windbg\dualwin.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="windbg\engine.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="windbg\fncdefs.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="windbg\format.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="windbg\memlist.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="windbg\memwin.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="windbg\menu.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="windbg\miscdbg.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="windbg\prcdlg.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="windbg\precomp.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="windbg\res_str.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="windbg\resource.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="windbg\statebuf.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="windbg\status.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="windbg\toolbar.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="windbg\util.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="windbg\windbg.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="windbg\wrkspace.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <Midl Include="excepmon\emsvc\emsvc.idl">
+      <Filter>Source</Filter>
+    </Midl>
+    <Midl Include="exdi\exdi.idl">
+      <Filter>Source</Filter>
+    </Midl>
+    <Midl Include="exdi\exdi_x86_64.idl">
+      <Filter>Source</Filter>
+    </Midl>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="exts\eng\test\test.def">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="exts\extdll\ext.def">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="exts\extsdll\exts.def">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="exts\kextdll\kext.def">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="exts\uextdll\uext.def">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ia64tools\decem\decoder.def">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="imagehlp\amd64\chksum.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="imagehlp\i386\chksum.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="imagehlp\ia64\chksum.s">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ntsd64\dbgeng.def">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="samples\adp_ext\adp_ext.def">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="samples\exts\dbgexts.def">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="samples\simplext\simple.def">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="snapshot\snapshot.def">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="symsrv\symsrv\symsrv.def">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="symtodbg\symcvt\symcvt.def">
+      <Filter>Source</Filter>
+    </None>
+  </ItemGroup>
+</Project>

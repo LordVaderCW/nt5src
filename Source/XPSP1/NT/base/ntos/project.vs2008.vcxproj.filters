@@ -1,0 +1,3799 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source">
+      <UniqueIdentifier>{73c29ead-37ba-450c-8f70-993b0e7795f6}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="init\i386\_excptlst.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ke\i386\abiosa.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ke\amd64\apcint.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ke\ia64\apcint.s">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ke\alpha\apcint.s">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ke\i386\biosa.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="rtl\ia64\bswapi64.s">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ke\alpha\byteme.s">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="rtl\i386\byteswap.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ke\i386\callout.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ke\amd64\callout.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ke\alpha\callout.s">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ke\ia64\callout.s">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="rtl\amd64\capture.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="rtl\ia64\capture.s">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="rtl\amd64\chkstk.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ke\alpha\clock.s">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ke\i386\clockint.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ke\amd64\clockint.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="config\cmkd\cmkd.def">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="rtl\ia64\convctx.s">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ke\i386\cpu.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ke\amd64\cpuid.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ke\alpha\ctxsw.s">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ke\i386\ctxswap.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ke\amd64\ctxswap.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ke\ia64\ctxswap.s">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="rtl\i386\debug2.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ke\ia64\debugctx.s">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="rtl\amd64\debugstb.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="rtl\ia64\debugstb.s">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ke\amd64\dpcint.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ke\i386\emv86.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ke\i386\emxcptn.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ex\alpha\evpair.s">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="rtl\ia64\fillmem.s">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ex\i386\fmutex.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ex\alpha\fmutex.s">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ex\ia64\fmutex.s">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ke\ia64\fpmisc.s">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="wmi\sample\mcahct\ia64\genmca.s">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ex\alpha\gettick.s">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ex\ia64\gettick.s">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ex\amd64\hifreqlk.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ex\alpha\hifreqlk.s">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ex\ia64\hifreqlk.s">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ke\i386\i386pcr.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ke\amd64\idle.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ke\i386\instemul.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ke\i386\int.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ke\amd64\intipi.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ex\i386\intrlfst.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ex\i386\intrlock.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ex\amd64\intrlock.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ex\alpha\intrlock.s">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ex\ia64\intrlock.s">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ke\i386\intsup.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ke\amd64\intsup.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ke\ia64\intsup.s">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ke\alpha\intsup.s">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="rtl\i386\ioaccess.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ke\ia64\irql.s">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ke\alpha\irql.s">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ke\ia64\irql2.s">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ke\ia64\ivtlog.s">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="rtl\i386\largeint.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="rtl\ia64\largeint.s">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ke\i386\ldtsup2.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="lpc\i386\lpcmove.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="lpc\amd64\lpcmove.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="lpc\alpha\lpcmove.s">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="rtl\i386\lzntx86.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ke\amd64\miscs.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ke\alpha\miscs.s">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ke\ia64\miscs.s">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="rtl\amd64\movemem.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="rtl\i386\movemem.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ke\alpha\mpipi.s">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ke\i386\mpipia.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ke\ia64\mpipis.s">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ke\i386\newsysbg.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="rtl\i386\ntcurteb.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ke\i386\p2w.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="io\pnpmgr\i386\pbiosa.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ke\alpha\pcr.s">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ke\ia64\processr.s">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ke\i386\procstat.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ke\amd64\procstat.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ke\amd64\profint.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ps\alpha\pswrap.s">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ps\ia64\pswrap.s">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="rtl\i386\raise.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ex\i386\raisests.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="config\test\regext.def">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ke\alpha\regsav.s">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="rtl\i386\slist.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="rtl\amd64\slist.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="rtl\ia64\slist.s">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ke\i386\spindbg.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ke\i386\spinlock.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ke\ia64\spinlock.s">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ke\alpha\spinlock.s">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ex\i386\splocks.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ke\amd64\start.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ke\alpha\start.s">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ke\ia64\start.s">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="rtl\i386\stkwalk.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="rtl\i386\stringsp.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ke\alpha\tb.s">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ke\ia64\tb.s">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ke\tests\x86div\i386\testa.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ke\i386\threadbg.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ke\amd64\threadbg.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ke\alpha\threadbg.s">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ke\ia64\threadbg.s">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ex\i386\tickcnt.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ke\i386\timindex.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ke\ia64\timindex.s">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ke\alpha\timindex.s">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="rtl\amd64\trampoln.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="rtl\ia64\trampoln.s">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ke\i386\trap.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ke\amd64\trap.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ke\ia64\trap.s">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ke\alpha\trap.s">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="rtl\i386\userdisp.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="po\tests\usermsg\usermsg.def">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="vdm\i386\vdmmisc.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="vdm\i386\vdmop0f.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="vdm\i386\vdmoprnd.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="wmi\kdexts\tracing\wmitrace.def">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="rtl\i386\xcptmisc.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="rtl\amd64\xcptmisc.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="rtl\ia64\xcptmisc.s">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="po\amd64\xsum.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="po\i386\xsum.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="po\ia64\xsum.s">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="po\alpha\xsum.s">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ke\alpha\xxalign.s">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ke\amd64\zero.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ke\i386\zero.asm">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="ke\ia64\zeropag.s">
+      <Filter>Source</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="ke\i386\abios.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="rtl\add2strt.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="se\adt.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="se\adtp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="se\adtutil.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\alpha.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\amd64.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="init\anim.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\apmlib.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\arbiter.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="arb\arbp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\axp21064.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\axp21066.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\axp21164.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\axp21264.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\cache.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="cache\cc.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="config\chkreg\chkreg.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\class.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\cm.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\cmdata.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="config\cmp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="config\cmpbug.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="config\cmplock.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\cpyuchr.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\dbgk.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="dbgk\dbgkp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\dockintf.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="fstub\drivesup.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="io\iomgr\dumpctl.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="config\utils\edithive.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\efi.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="fstub\efi.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\efi_nii.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\efiapi.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\efibind32.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\efibind64.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\efiboot.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\eficon.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\efidef.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\efidevp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\efierr.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\efifs.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\efinet.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\efiprot.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\efipxebc.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\efiser.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\eisa.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ke\ia64\em_prototypes.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ke\ia64\em_support.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ke\ia64\em_types.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ke\ia64\emfloat.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\ex.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="fstub\ex.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\exboosts.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\exlevels.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ex\exp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ke\ia64\fedefs.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ke\ia64\fehelper.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ke\ia64\feinstr.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ke\ia64\feproto.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ke\ia64\fepublic.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ke\ia64\festate.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ke\ia64\fesupprt.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ke\ia64\fetypes.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wmi\sample\wmifilt\filter.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ke\ia64\floatem.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ke\tests\npxstres\i386\fpexception.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ke\ia64\fpswa.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\fsrtl.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="fsrtl\fsrtlp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="fstub\fstub.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\fwcallbk.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="config\i386\geninst.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ke\genxx.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\hal.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\halalpha.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="fstub\haldisp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\halpnpp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="verifier\halverifier.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\heap.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\heappage.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="rtl\heappagi.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="rtl\heappriv.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="config\hive.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\hivedata.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\i386.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ke\ia64\ia32def.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\ia64.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\init.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\intrlk.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\io.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="io\pnpmgr\iofileutil.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="io\iomgr\iomgr.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="io\iop.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="io\iopcmn.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="io\pnpmgr\iopfileutil.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="io\ioverifier.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="io\iovputil.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="io\iovutil.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\kd.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\kddll.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wmi\kdexts\tracing\kdexts.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="kd64\kdp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\ke.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ke\ki.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ke\amd64\kiamd64.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ke\i386\kix86.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ke\tests\npxstres\i386\kmode.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ke\ia64\ktrace.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ke\ia64\ktracep.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\lfs.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\lpc.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="lpc\lpcp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\mca.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\memprint.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="mm\mi.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="mm\i386\mi386.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="mm\axp64\mialpha.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="mm\alpha\mialpha.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="mm\amd64\miamd.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="mm\ia64\miia64.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="mm\i386\mipae.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\mm.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ke\i386\mtrr.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\ncr53c94.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\nec98.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\nic1394.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="raw\nodetype.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ke\tests\npxstres\i386\npxstres.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ke\ia64\ntfpia64.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\ntos.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\ntosdef.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="rtl\i386\ntrtl386.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="rtl\amd64\ntrtlamd64.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="rtl\ia64\ntrtli64.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="rtl\ntrtlp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="vdm\ntvdmp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\ob.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ob\obp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ob\obvutil.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\par1284.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="config\i386\parseini.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ke\i386\pat.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\pbios.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="se\pch.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ke\tests\npxstres\i386\pch.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\pci.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\pciirqmp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\perf.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="perf\perfinfokrn.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="perf\perfp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="io\pnpmgr\picontrol.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="io\pnpmgr\pihandle.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="io\pnpmgr\pihotswap.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="io\pnpmgr\pilastgood.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="io\pnpmgr\pipagepath.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="io\pnpmgr\piprofile.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\pnp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\pnpcvrt.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="io\pnpmgr\pnpi.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="io\pnpmgr\pnpiop.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="io\pnpmgr\pnpmgrp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="io\pnpmgr\pnprlist.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\po.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\pool.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="po\pop.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="io\pnpmgr\ppdebug.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="io\pnpmgr\ppdrvdb.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="io\pnpmgr\pphandle.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="io\pnpmgr\pphotswap.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="io\pnpmgr\pplastgood.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="io\pnpmgr\ppmacro.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="io\pnpmgr\ppprofile.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="io\pnpmgr\ppvutil.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="cache\preftchp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\procpowr.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\ps.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ps\psp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="rtl\range.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="raw\rawprocs.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="raw\rawstruc.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="io\pnpmgr\regstrp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="config\utils\regutil.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="io\pnpmgr\remlock.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="rtl\remlock.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="po\tests\usermsg\resource.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="se\rmp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="config\i386\rules.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\se.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="se\sep.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="io\sessnirp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\shpc.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\smbios.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="rtl\stdtimep.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\stktrace.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="rtl\str2addt.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\tape.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="rtl\threads.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="se\tokenp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="rtl\tracedbp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wmi\tracep.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="io\trackirp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="rtl\triangle.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="lpc\ulpc.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="po\tests\usermsg\usermsg.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\v86emul.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\vdmntos.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="vdm\i386\vdmp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ke\i386\vdmp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\verifier.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="verifier\vfbugcheck.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="verifier\vfddi.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="verifier\vfdeadlock.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="verifier\vfdebug.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="verifier\vfdef.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="verifier\vfdevobj.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="verifier\vfdriver.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="verifier\vfgeneric.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="verifier\vfinit.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="verifier\vfipacket.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="verifier\vfirp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="verifier\vfirpdb.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="verifier\vfmacro.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="verifier\vfmajor.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="verifier\vfmessage.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="verifier\vfpacket.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="verifier\vfpnp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="verifier\vfpower.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="verifier\vfpragma.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="verifier\vfprint.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="verifier\vfrandom.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="verifier\vfsettings.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="verifier\vfstack.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="verifier\vfutil.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="verifier\vfwmi.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="init\vga.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="verifier\vibugcheck.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="verifier\viddi.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="verifier\vidriver.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="verifier\vihal.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="verifier\viirp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="verifier\viirpdb.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="verifier\vimajor.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="verifier\vipnp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="verifier\visettings.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\wmi.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wmi\wmikmp.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wmi\kdexts\tracing\wmitrace.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="wmi\wmiumds.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\xip.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\xpress.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="rtl\xprs.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="ke\i386\abiosc.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mm\acceschk.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="se\accessck.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\acledit.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\add2stra.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\add2strw.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mm\addrsup.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="se\adtinit.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="se\adtlog.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="se\adtutil.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="se\adtvars.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\ia64\alignem.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\alpha\alignem.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\amd64\alignem.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\aligntrk.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wmi\alloc.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mm\allocpag.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mm\allocvm.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\amd64\allproc.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\ia64\allproc.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\i386\allproc.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\alpha\allproc.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mm\ia64\altperm.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="init\anim.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\apcobj.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\apcsup.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\alpha\apcuser.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\ia64\apcuser.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\amd64\apcuser.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\i386\apcuser.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wmi\api.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="arb\arbiter.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="io\iomgr\arcsec.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\array.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\assert.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="io\pnpmgr\assign.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\atom.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="po\attrib.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\avltable.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\balmgr.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="po\tests\bfile\bfile.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\i386\biosc.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\bitmap.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\bootstatus.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="init\bootvid.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\bugcheck.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mm\buildmdl.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\alpha\buserror.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\alpha\byteem.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\byteswap.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="cache\cachedat.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="cache\cachesub.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\alpha\callback.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\i386\callback.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\ia64\callback.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ex\callback.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\amd64\callback.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wmi\callouts.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ex\callperf.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="io\iomgr\cancelapi.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="se\capture.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="cache\ccperf.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\ia64\chandler.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\channel.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mm\checkpfn.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mm\checkpte.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\checksum.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\test\chkreg.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wmi\chunk.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="raw\cleanup.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\ia64\clock.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="raw\close.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\cmalloc.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\cmapi.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\cmapi2.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\cmboot.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\cmchek.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\cmchek2.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\cmclose.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\cmconfig.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\cmcontrl.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\cmdat.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\cmdat2.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\cmdat3.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\cmdatini.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\cmdelay.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\cmdelete.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\cmdown.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\cmgquota.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\cmhook.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\cmhvlist.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\cmindex.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\cminit.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\cmkd\cmkd.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\cmmapvw.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\cmname.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\cmnotify.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\cmparse.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\cmparse2.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\cmquery.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\cmsavres.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\cmse.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\cmsecache.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\cmsubs.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\cmsubs2.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\cmsubs3.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\cmsysini.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\cmtrecpy.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\cmtredel.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\cmtree.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\cmvalue.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\cmwmi.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\cmworker.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\utils\cmwraper.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\cmwrapr.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\cmwrapr2.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\cnvint.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="io\iomgr\complete.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mm\compress.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\compress.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\config.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wmi\consumer.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\ia64\context.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\amd64\context.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\ia64\context.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\i386\context.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="io\pnpmgr\convert.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="cache\copysup.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mm\crashdmp.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mm\creasect.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="io\iomgr\create.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ps\create.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="raw\create.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="se\ctaccess.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="se\ctlnpqos.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="se\ctlpcqos.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="se\ctseacc.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="se\ctsertl.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="se\cttoken.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\i386\cyrix.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mm\i386\data386.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mm\amd64\dataamd.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mm\ia64\dataia64.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mm\alpha\datalpha.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wmi\dataprov.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mm\axp64\dataxp64.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="fsrtl\dbcsname.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ex\dbgctrl.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="dbgk\dbgkobj.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="dbgk\dbgkport.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="dbgk\dbgkproc.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\debug.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="arb\debug.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\debug.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\i386\debug3.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mm\alpha\debugsup.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mm\debugsup.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mm\axp64\debugsup.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ex\delay.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mm\deleteva.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="io\iomgr\dev2dos.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="io\iomgr\devctrl.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="io\pnpmgr\devices.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="io\pnpmgr\devintrf.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="io\pnpmgr\devnode.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\devquobj.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wmi\diags.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="io\iomgr\dir.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\i386\divlarge.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mm\dmpaddr.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="io\pnpmgr\dockhwp.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\dpcobj.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\amd64\dpcplt.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\dpcsup.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="fstub\drivesup.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wmi\ds.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="io\iomgr\dumpctl.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="se\dumpuser.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mm\dynmem.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\eballoc.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\utils\edithive.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\test\editreg.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="po\tests\ehib\ehib.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wmi\enabdisa.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\environ.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\error.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="io\iomgr\errorlog.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ex\event.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\eventobj.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ex\eventpr.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="fstub\ex.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ex\exatom.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\alpha\exceptn.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\ia64\exceptn.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\amd64\exceptn.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\i386\exceptn.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\excptdbg.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ex\exdata.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\amd64\exdsptch.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\ia64\exdsptch.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\i386\exdsptch.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ex\exinfo.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mm\extsect.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="fsrtl\fastio.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ob\fastref.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="fsrtl\faulttol.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\ia64\fehelper.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\ia64\feinstr.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\ia64\festate.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\ia64\fesupprt.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="kd64\file.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="raw\fileinfo.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="fsrtl\filelock.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="fsrtl\filter.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wmi\sample\wmifilt\filter.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="fsrtl\filtrctx.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\ia64\floatem.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\alpha\floatem.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\ia64\flush.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\amd64\flush.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\alpha\flush.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\i386\flush.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\ia64\flush2.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mm\flushbuf.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mm\flushsec.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\amd64\flushtb.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\ia64\flushtb.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\alpha\flushtb.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\i386\flushtb.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ex\amd64\fmutex.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mm\forksup.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\tests\npxstres\i386\fpexception.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mm\freevm.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="io\iomgr\fsctrl.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="raw\fsctrl.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="fsrtl\fsfilter.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="fsrtl\fsrtlpc.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="cache\fssup.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\i386\gdtsup.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\gen8dot3.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\generr.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\chkreg\geninst.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\cmkd\geninst.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\i386\geninst.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\amd64\geninst.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\gentable.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\i386\getcalr.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\ia64\getcalr.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\ia64\getsetrg.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\alpha\getsetrg.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ex\ia64\gettickc.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wmi\globalog.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\guid.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="fstub\halfnc.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ex\handle.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\handle.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ex\harderr.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ex\hdlsterm.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\heap.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\heapdbg.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\heapdll.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\heapleak.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\heaplowf.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\heappage.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="init\hello.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="po\hiber.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\hivebin.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\hivecell.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\hivechek.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\utils\hivedmp.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\hivefree.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\utils\hivehdr.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\hivehint.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\utils\hiveini.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\hiveinit.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\hiveload.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\hivemap.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\utils\hivestat.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\hivesum.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\hivesync.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="perf\hooks.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\hwprofil.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mm\hypermap.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mm\axp64\hypermap.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mm\alpha\hypermap.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\i386\i386init.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\ia64\ia32emul.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\ia64\ia32trap.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\ia64\iafptrap.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\i386\icecap.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="po\idle.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\imagedir.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wmi\sample\mcahct\imca.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mm\alpha\inialpha.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mm\axp64\iniaxp64.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\alpha\init.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="init\init.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\i386\init386.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mm\i386\init386.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\cmkd\init386.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\test\init386.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\chkreg\init386.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mm\amd64\initamd.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\amd64\initamd64.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\chkreg\initdat.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\amd64\initdat.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\test\initdat.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\i386\initdat.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\ia64\initdat.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\cmkd\initdat.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mm\ia64\initia64.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\ia64\initia64.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\alpha\initkr.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\ia64\initkr.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\amd64\initkr.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\intbits.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="io\iomgr\internal.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\interobj.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\alpha\intobj.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\amd64\intobj.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\i386\intobj.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\ia64\intobj.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\amd64\intplt.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ex\intrloc2.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\ia64\intsupc.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="io\iomgr\iodata.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="io\pnpmgr\iofileutil.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="io\ioguid.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="io\iomgr\ioinit.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="io\iomgr\ioperf.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\i386\iopm.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\amd64\iopm.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="io\iomgr\iosubs.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mm\iosup.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="io\iomgr\ioverifier.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="io\iovutil.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\amd64\ipi.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\alpha\ipi.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="kd64\kdapi.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="kd64\kdbreak.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="kd64\ia64\kdcmsup.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="kd64\amd64\kdcmsup.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="kd64\i386\kdcmsup.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="kd64\amd64\kdcpuapi.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="kd64\ia64\kdcpuapi.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="kd64\i386\kdcpuapi.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="kd64\kddata.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="kd64\kddbgio.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wmi\kdexts\tracing\kdexts.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wmi\kdexts\tracing\kdextsin.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="kd64\kdinit.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="kd64\kdlock.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="kd64\kdmove.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="kd64\ia64\kdtrap.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="kd64\i386\kdtrap.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="kd64\amd64\kdtrap.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\kernldat.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\i386\kernlini.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\kevutil.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ex\keyedevent.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\kiinit.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\tests\npxstres\i386\kmode.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\ia64\ktrace.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ps\kulokup2.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ps\kulookup.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="fsrtl\largemcb.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\i386\largepag.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="cache\lazyrite.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\ldrreloc.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\ldrrsrc.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\i386\ldtsup.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="io\iomgr\loadunld.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="io\iomgr\lock.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mm\lockvm.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ex\logger.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="perf\logging.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="cache\logsup.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ex\lookasid.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\lookasid.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\lookup.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="lpc\lpcclose.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="lpc\lpccompl.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="lpc\lpcconn.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="lpc\lpccreat.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="lpc\lpcinit.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="lpc\lpclistn.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="lpc\ia64\lpcmove.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="lpc\lpcpriv.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="lpc\lpcquery.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="lpc\lpcqueue.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="lpc\lpcrecv.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="lpc\lpcreply.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="lpc\lpcsend.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ex\luid.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\lznt1.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mm\mapcache.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="io\pnpmgr\mapper.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mm\mapview.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wmi\mca.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="cache\mdlsup.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ex\memprint.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\message.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mm\miglobal.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mm\ia64\mimisc.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mm\mirror.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\i386\misc.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="io\iomgr\misc.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\amd64\misc.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="po\misc.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\ia64\miscc.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\miscc.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mm\mmfault.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mm\mminit.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mm\mmquota.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mm\mmsup.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mm\modwrite.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\ia64\mpipi.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\mrcf.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\i386\mtrr.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\i386\mtrramd.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ex\mutant.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\mutntobj.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="fsrtl\name.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ex\nbqueue.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="io\netboot.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\nls.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\nlsxlat.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mm\nolowmem.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wmi\notify.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="po\notify.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="fsrtl\notify.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="io\pnpmgr\notify.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\tests\npxstres\i386\npxstres.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\ntapi.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="po\ntapi.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="init\ntkrnlmp.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="init\ntkrnlpa.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="init\ntkrpamp.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="init\ntoskrnl.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ntsym\ntsym.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ob\obclose.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ob\obcreate.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ob\obdevmap.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ob\obdir.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ob\obhandle.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ob\obinit.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ob\obinsert.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="io\iomgr\objsup.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ob\oblink.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ob\obperf.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ob\obquery.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ob\obref.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ob\obsdata.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ob\obse.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ob\obtype.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ob\obvutil.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ob\obwait.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="io\iomgr\open.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="fsrtl\oplock.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="po\paction.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mm\i386\paesup.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mm\pagfault.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="io\iomgr\parse.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\cmkd\parseini.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\chkreg\parseini.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\i386\parseini.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\amd64\parseini.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\amd64\pat.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\i386\pat.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="po\pbatt.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="io\pnpmgr\i386\pbiosc.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\tests\npxstres\i386\pch.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\pctohdr.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\peb.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="perf\perfdata.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\test\perform.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="perf\perfsup.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mm\pfndec.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mm\pfnlist.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mm\pfsup.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mm\physical.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mm\axp64\physsect.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mm\alpha\physsect.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="po\pidle.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="po\pinfo.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="cache\pinsup.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wmi\sample\wmifilt\pnp.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="fsrtl\pnp.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="io\pnpmgr\pnpbusno.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="io\pnpmgr\pnpcvrt.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="io\pnpmgr\pnpdata.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="io\pnpmgr\pnpdd.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="io\pnpmgr\pnpdel.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="io\pnpmgr\pnpdma.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="io\pnpmgr\pnpeisa.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="io\pnpmgr\pnpenum.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="io\pnpmgr\pnpevent.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="io\pnpmgr\pnpinit.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="io\pnpmgr\pnpioapi.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="io\pnpmgr\pnpirp.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="io\pnpmgr\pnpirq.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="io\pnpmgr\pnpmap.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="io\pnpmgr\pnpmemio.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="io\pnpmgr\pnppower.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="io\pnpmgr\pnpres.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="io\pnpmgr\pnprlist.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="io\pnpmgr\pnpstart.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="io\pnpmgr\pnpsubs.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="po\pocall.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="po\podata.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="po\poinit.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ex\pool.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="init\port.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="po\poshtdwn.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="po\postate.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wmi\sample\wmifilt\power.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="io\pnpmgr\ppcontrol.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="io\pnpmgr\ppdrvdb.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="io\pnpmgr\pphandle.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="io\pnpmgr\pphotswap.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="io\pnpmgr\pplastgood.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="io\pnpmgr\pppagepath.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="io\pnpmgr\ppprofile.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="io\pnpmgr\ppvutil.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="cache\prefboot.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="cache\prefetch.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\prefix.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="cache\prefparm.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="kd64\print.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="se\privileg.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ex\probe.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\procobj.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mm\procsup.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\amd64\procswap.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\prodtype.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ex\profile.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\profobj.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mm\protect.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ps\pscid.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ps\psctx.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ps\i386\psctx386.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ps\alpha\psctxalp.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ps\amd64\psctxamd64.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ps\ia64\psctxi64.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ps\psdelete.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ps\psenum.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ps\pshelper.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ps\psimpers.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ps\psinit.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ps\psjob.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ps\i386\psldt.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ps\ia64\psldt.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ps\amd64\psldt.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ps\alpha\psldt.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ps\psopen.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ps\psquery.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ps\psquota.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ps\psspnd.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ps\amd64\psvdm.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ps\ia64\psvdm.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ps\alpha\psvdm.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ps\i386\psvdm.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ex\pushlock.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="po\pwork.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\ia64\qlock.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="io\iomgr\qsea.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="io\iomgr\qsfs.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="io\iomgr\qsinfo.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="io\iomgr\qsquota.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="po\tests\qtime\qtime.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="kd64\query.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="io\iomgr\query.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mm\querysec.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mm\queryvm.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\amd64\queuelock.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\queueobj.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ex\raise.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\amd64\raise.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ex\alpha\raisests.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\i386\raisests.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\raisexcp.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\random.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\range.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="raw\rawdisp.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="raw\rawinit.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="vdm\i386\rdwr.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="io\iomgr\read.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="raw\readwrit.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mm\readwrt.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\recip.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\chkreg\regbin.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\chkreg\regcell.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\chkreg\regdmp.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\test\regext.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\ia64\region.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wmi\register.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\registry.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\chkreg\reglist.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\chkreg\reglog.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\chkreg\regmain.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\chkreg\regsav.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ex\regtest.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\regutil.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\utils\regutil.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\remlock.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="io\pnpmgr\remlock.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="io\pnpmgr\report.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ex\resource.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="se\rmaudit.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="se\rmlogon.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="se\rmmain.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="se\rmvars.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\test\rtbatcr.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\test\rtdelkey.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\test\rtdeltre.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\test\rtdelval.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\test\rtdmp.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\test\rtdmpb.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\test\rtdmpsec.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\test\rtdmpval.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\test\rtflush.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\rtlassig.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\rtldata.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\rtlexec.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\test\rtload.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\test\rtmisc1.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\test\rtnotify.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\test\rtqkey.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\test\rtqval.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\test\rtrenval.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\test\rtreplac.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\test\rtrest2.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\test\rtrestor.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\test\rtsave.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\test\rtsetopt.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\test\rtsetsec.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\test\rtsymlnk.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\test\rttrecpy.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\test\rtunload.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\test\rtvbatcr.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\i386\rules.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\cmkd\rules.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\amd64\rules.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\chkreg\rules.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ex\rundown.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\rxact.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="se\seassign.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="se\seastate.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="se\seaudit.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="se\seclient.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\secmem.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mm\sectsup.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wmi\secure.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ps\security.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="se\seglobal.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="se\seinit.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="se\semethod.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\semphobj.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ex\semphore.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="se\sep.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="se\sepaudit.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\sertl.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mm\session.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mm\sessload.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="io\sessnirp.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mm\alpha\setdirty.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mm\axp64\setdirty.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mm\i386\setmodfy.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="po\tests\shd\shd.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mm\shutdown.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="po\sidle.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\slistfunc.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wmi\smbios.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mm\specpool.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\amd64\spinlock.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ex\spintrac.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\splay.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ex\alpha\splocks.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ex\ia64\splocks.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="fsrtl\stackovf.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\stktrace.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\amd64\stkwalk.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\str2adda.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\str2addw.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\string.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="vdm\i386\strtexec.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="raw\strucsup.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="se\subject.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="po\suspend.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="po\switch.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="config\test\symtest.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="po\sys.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="po\sysdev.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ex\sysenv.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ex\sysinfo.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mm\sysload.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mm\sysptes.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\sysvol.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\tacl.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\tbitmap.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\tests\x86div\i386\test.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ex\tex.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\user\theap.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="po\thermal.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="po\tests\thrd\thrd.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\threads.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\amd64\thredini.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\i386\thredini.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\ia64\thredini.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\alpha\thredini.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\thredobj.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\thredsup.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="po\throttle.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\time.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\timer.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ex\timer.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\timerobj.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\timersup.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\amd64\timindex.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ex\tlock.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="fsrtl\tmcb.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\tnlsxlat.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ob\tob.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="se\token.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="se\tokenadj.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="se\tokendup.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="se\tokenopn.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="se\tokenqry.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="se\tokenset.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\tprefix.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ex\tprofile.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wmi\traceapi.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\tracedb.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wmi\tracelog.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wmi\tracesup.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="io\trackirp.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\trandom.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="fstub\translate.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\ia64\trapc.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\i386\trapc.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mm\triage.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="io\iomgr\triage.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\triangle.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\alpha\trigger.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\trtl.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="se\tse.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="se\tsecomm.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="se\tseum.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="se\tsevars.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\tsplay.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\ttime.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="se\ttokend.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\ttri.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="se\ttseacc.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="se\ttsertl.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="fsrtl\tunnel.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\ucli.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="lpc\uclient.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="dbgk\udbgk.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\uexec.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\uexec1.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\uexec2.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="se\uipers.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="se\uipriv.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mm\umapview.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="fsrtl\unc.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ob\uob.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\urtl.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="po\tests\usermsg\usermsg.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="lpc\userver.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="se\utaccess.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wmi\sample\wmifilt\util.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="se\utlnpqos.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="se\utlpcqos.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="se\utseacc.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="se\utseqos.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="se\utsertl.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="se\uttoken.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\utxcpt1.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\utxcpt2.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\utxcpt3.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\utxcpt4.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ex\uuid.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="cache\vacbsup.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mm\vadtree.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="vdm\vdm.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\i386\vdm.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\alpha\vdm.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="vdm\i386\vdmentry.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="vdm\i386\vdmfault.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="vdm\i386\vdminit.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\i386\vdmint21.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="vdm\i386\vdmints.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="vdm\i386\vdmldt.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="vdm\i386\vdmnpx.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="vdm\i386\vdmprint.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="vdm\i386\vdmtib.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="vdm\i386\vdmtrace.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="vdm\i386\vdmuserrefs.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mm\verifier.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\version.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="verifier\vfbugcheck.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="verifier\vfddi.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="verifier\vfdeadlock.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="verifier\vfdebug.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="verifier\vfdevobj.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="verifier\vfdriver.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="verifier\vffileio.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="verifier\vfgeneric.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="verifier\vfhal.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="verifier\vfinit.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="verifier\vfirp.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="verifier\vfirpdb.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="verifier\vfmajor.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="verifier\vfmessage.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="verifier\vfpacket.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="verifier\vfpnp.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="verifier\vfpower.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="verifier\vfprint.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="verifier\vfrandom.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="verifier\vfsettings.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="verifier\vfstack.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="verifier\vfutil.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="verifier\vfwmi.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="po\tests\vhib\vhib.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="raw\volinfo.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="po\volume.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\ia64\vunwind.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\wait.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\wait.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\waitsup.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ex\win32.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wmi\wmi.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wmi\wmidata.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wmi\sample\wmilib\wmisamp.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wmi\sample\wmifilt\wmisamp.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="wmi\kdexts\tracing\wmitrace.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ex\worker.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\worker.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ex\ia64\wowinfo.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ex\amd64\wowinfo.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="io\iomgr\write.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mm\wrtfault.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mm\wrtwatch.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mm\wslist.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mm\wsmanage.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mm\wstree.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="po\tests\wtime\wtime.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\tests\xcphnd\xcpt4.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\amd64\xcpt4.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\xdecode.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="rtl\xencode.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ex\xipdisp.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\xipi.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ke\yield.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="mm\zeropage.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ex\zone.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="config\chkreg\chkreg.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="config\cmkd\cmkd.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="wmi\sample\wmifilt\filter.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="config\utils\hiveini.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="wmi\sample\wmilib\mof.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="init\ntoskrnl.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="po\tests\shd\shd.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="po\tests\usermsg\usermsg.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="wmi\kdexts\tracing\wmitrace.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+</Project>

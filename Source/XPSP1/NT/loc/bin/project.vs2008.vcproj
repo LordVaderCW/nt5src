@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="Windows-1252"?>
+<VisualStudioProject
+  ProjectType="Visual C++"
+  Version="7.00"
+  Name="loc_bin_project"
+  ProjectGUID="{C93F2E8E-90A5-7725-F934-55E79CE3F986}"
+  SccProjectName=""
+  SccLocalPath=""
+  SccProvider=""
+  Keyword="MakeFileProj"
+>
+  <Platforms>
+    <Platform Name="Win32" />
+  </Platforms>
+  <Configurations>
+    <Configuration
+      Name="Debug|Win32"
+      OutputDirectory=".\\Debug"
+      IntermediateDirectory=".\\Debug"
+      ConfigurationType="0"
+      UseOfMFC="0"
+      ATLMinimizesCRunTimeLibraryUsage="FALSE">
+      <Tool
+        Name="VCNMakeTool"
+        BuildCommandLine="build -Z -F -I -f project.mk"
+        ReBuildCommandLine="build -Z -F -I -c -f project.mk"
+        CleanCommandLine="build -Z -F -I -u -f project.mk"
+        Output="loc\bin\\project.bin"
+      />
+    </Configuration>
+    <Configuration
+      Name="Release|Win32"
+      OutputDirectory=".\\Release"
+      IntermediateDirectory=".\\Release"
+      ConfigurationType="0"
+      UseOfMFC="0"
+      ATLMinimizesCRunTimeLibraryUsage="FALSE">
+      <Tool
+        Name="VCNMakeTool"
+        BuildCommandLine="build -Z -F -I -f project.mk"
+        ReBuildCommandLine="build -Z -F -I -c -f project.mk"
+        CleanCommandLine="build -Z -F -I -u -f project.mk"
+        Output="loc\bin\\project.bin"
+      />
+    </Configuration>
+  </Configurations>
+  <Files>
+    <Filter Name="Source" Filter="">
+    </Filter>
+  </Files>
+</VisualStudioProject>
+

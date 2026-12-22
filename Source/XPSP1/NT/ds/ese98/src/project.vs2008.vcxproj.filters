@@ -1,0 +1,604 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source">
+      <UniqueIdentifier>{a8e6ff8d-cfe4-4071-9e13-bde7a0eeb079}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="_esefile\checksum.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="_esefile\status.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="dht\dht.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\_cat.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\_log\log.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\_log\logread.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\_log\logredo.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\_log\logutil.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\_osu\configu.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\_osu\eventu.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\_osu\fileu.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\_osu\normu.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\_osu\osu.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\_osu\osustd.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\_osu\syncu.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\_osu\timeu.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\_oswinnt\config.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\_oswinnt\cprintf.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\_oswinnt\dllentry.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\_oswinnt\edbg.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\_oswinnt\error.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\_oswinnt\event.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\_oswinnt\library.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\_oswinnt\memory.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\_oswinnt\mpheap.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\_oswinnt\norm.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\_oswinnt\os.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\_oswinnt\osfile.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\_oswinnt\osfs.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\_oswinnt\osslv.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\_oswinnt\osstd.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\_oswinnt\perfmon.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\_oswinnt\string.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\_oswinnt\sysinfo.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\_oswinnt\task.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\_oswinnt\thread.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\_oswinnt\time.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\_oswinnt\trace.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\_oswinnt\uuid.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\_sfs\sfsfilename.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\bf.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\bt.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\callback.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\cat.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\comp.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\cpage.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\cres.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\db.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\dbtask.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\dbutil.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\dir.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\dump.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\esedump.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\fcb.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\fcreate.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\fileopen.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\fldenum.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\fldext.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\fldmod.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\fldnorm.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\fucb.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\info.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\io.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\jetapi.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\logapi.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\logdiff.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\lv.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\mem.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\node.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\old.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\oldslv.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\pib.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\rec.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\recupd.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\repair.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\scrub.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\slv.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\slvsp.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\sort.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\sortapi.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\space.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\stats.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\std.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\sysinit.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\tagfld.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\taskmgr.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\tm.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\ttmap.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\upgrade.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\util.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ese\ver.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="eseperf\eseperf.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="eseperf\perfutil.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="eseutil\eseutil.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="sync\sync.cxx">
+      <Filter>Source</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="_esefile\esefile.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ese\_oswinnt\_osfile.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ese\_oswinnt\_osfs.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ese\_oswinnt\_osslv.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ese\_oswinnt\_tls.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ese\_oswinnt\mpheap.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ese\_oswinnt\osstd.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="ese\server\std.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="eseutil\_edbutil.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\_bf.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\_bt.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\_comp.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\_dump.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\_jet.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\_os\config.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\_os\cprintf.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\_os\edbg.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\_os\error.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\_os\event.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\_os\library.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\_os\memory.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\_os\norm.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\_os\os.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\_os\osfileapi.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\_os\osfs.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\_os\osfsapi.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\_os\osslv.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\_os\perfmon.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\_os\string.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\_os\sysinfo.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\_os\task.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\_os\thread.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\_os\time.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\_os\trace.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\_os\types.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\_os\uuid.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\_osu\configu.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\_osu\eventu.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\_osu\fileu.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\_osu\normu.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\_osu\osu.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\_osu\osustd.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\_osu\syncu.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\_osu\timeu.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\_osu\typesu.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\_space.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\_ver.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\bf.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\bt.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\btsplit.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\callback.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\cat.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\ccsr.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\cpage.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\cres.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\daeconst.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\daedef.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\dbapi.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\dbtask.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\dbutil.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\dir.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\fcb.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\file.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\fmp.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\fucb.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\hook.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\idb.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\io.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\isamapi.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\log.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\logapi.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\node.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\old.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\perfctrs.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\perfutil.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\pib.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\rec.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\regenv.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\repair.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\scb.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\scrub.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\slv.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\sortapi.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\space.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\stats.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\std.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\sysinit.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\tagfld.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\taskmgr.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\tdb.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\tls.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\ttmap.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\upgrade.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\ver.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\view.hxx">
+      <Filter>Source</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="ese\server\esent.def">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="eseperf\esentprf.def">
+      <Filter>Source</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="ese\server\res.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="eseperf\res.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="eseutil\eseutil.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="eseutil\res.rc">
+      <Filter>Source</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+</Project>

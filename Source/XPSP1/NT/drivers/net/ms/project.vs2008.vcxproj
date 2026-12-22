@@ -1,0 +1,107 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectName>drivers_net_ms_project</ProjectName>
+    <ProjectGuid>{2501FEFB-E113-C81C-A049-AFD47518B469}</ProjectGuid>
+    <SccProjectName />
+    <SccLocalPath />
+    <SccProvider />
+    <Keyword>MakeFileProj</Keyword>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Makefile</ConfigurationType>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Makefile</ConfigurationType>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.30319.1</_ProjectFileVersion>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">.\\Debug\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">.\\Debug\</IntDir>
+    <NMakeBuildCommandLine Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">build -Z -F -I -f project.mk</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">build -Z -F -I -c -f project.mk</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">build -Z -F -I -u -f project.mk</NMakeCleanCommandLine>
+    <NMakeOutput Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">drivers\net\ms\\project.bin</NMakeOutput>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">.\\Release\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">.\\Release\</IntDir>
+    <NMakeBuildCommandLine Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">build -Z -F -I -f project.mk</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">build -Z -F -I -c -f project.mk</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">build -Z -F -I -u -f project.mk</NMakeCleanCommandLine>
+    <NMakeOutput Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">drivers\net\ms\\project.bin</NMakeOutput>
+  </PropertyGroup>
+  <ItemDefinitionGroup>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ResourceCompile Include="e100bex\e100.rc" />
+    <ResourceCompile Include="e100bex\kd\e100kd.rc" />
+    <ResourceCompile Include="e100bex\testwmi\testwmi.rc" />
+    <ResourceCompile Include="ne2000\ne2000.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="e100bex\e100_557.h" />
+    <ClInclude Include="e100bex\e100_def.h" />
+    <ClInclude Include="e100bex\e100_equ.h" />
+    <ClInclude Include="e100bex\e100_sup.h" />
+    <ClInclude Include="e100bex\kd\e100kd.h" />
+    <ClInclude Include="e100bex\mp.h" />
+    <ClInclude Include="e100bex\mp_cmn.h" />
+    <ClInclude Include="e100bex\mp_dbg.h" />
+    <ClInclude Include="e100bex\mp_def.h" />
+    <ClInclude Include="e100bex\mp_nic.h" />
+    <ClInclude Include="e100bex\offload.h" />
+    <ClInclude Include="e100bex\precomp.h" />
+    <ClInclude Include="e100bex\testwmi\resource.h" />
+    <ClInclude Include="e100bex\testwmi\testwmi.h" />
+    <ClInclude Include="ne2000\keywords.h" />
+    <ClInclude Include="ne2000\ne2000hw.h" />
+    <ClInclude Include="ne2000\ne2000sw.h" />
+    <ClInclude Include="ne2000\precomp.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="e100bex\eeprom.c" />
+    <ClCompile Include="e100bex\kd\e100kd.c" />
+    <ClCompile Include="e100bex\mp_dbg.c" />
+    <ClCompile Include="e100bex\mp_init.c" />
+    <ClCompile Include="e100bex\mp_main.c" />
+    <ClCompile Include="e100bex\mp_nic.c" />
+    <ClCompile Include="e100bex\mp_req.c" />
+    <ClCompile Include="e100bex\offload.c" />
+    <ClCompile Include="e100bex\physet.c" />
+    <ClCompile Include="e100bex\private\mp_pm.c" />
+    <ClCompile Include="e100bex\routines.c" />
+    <ClCompile Include="e100bex\testwmi\testwmi.cpp" />
+    <ClCompile Include="e100bex\testwmi\wmicode.cpp" />
+    <ClCompile Include="ne2000\card.c" />
+    <ClCompile Include="ne2000\interrup.c" />
+    <ClCompile Include="ne2000\ne2000.c" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="e100bex\kd\e100kd.def" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>
